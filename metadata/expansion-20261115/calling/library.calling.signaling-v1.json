@@ -1,0 +1,946 @@
+{
+  "schemaVersion": 1,
+  "id": "library.calling.signaling-v1",
+  "version": 1,
+  "file": "tests/expansion-20261115-calling.test.ts",
+  "contractFile": "contracts/expansion-20261115/calling/contract.ts",
+  "contractSha256": "a3da733110b264ebe57041d7602eb012fe9c8266f8b938650516a0ad8a40d2d0",
+  "testIds": [
+    "calling.library/latency-zero@1",
+    "calling.library/latency-one@1",
+    "calling.library/latency-below-wrap@1",
+    "calling.library/latency-wrap@1",
+    "calling.library/latency-max@1",
+    "calling.library/reject@1",
+    "calling.library/heartbeat@1",
+    "calling.library/mute@1",
+    "calling.library/terminate@1",
+    "calling.library/transport@1",
+    "calling.library/terminate-absent-0@1",
+    "calling.library/terminate-absent-1@1",
+    "calling.library/terminate-absent-2@1",
+    "calling.library/terminate-empty-0@1",
+    "calling.library/terminate-empty-1@1",
+    "calling.library/terminate-empty-2@1",
+    "calling.library/terminate-timeout-0@1",
+    "calling.library/terminate-timeout-1@1",
+    "calling.library/terminate-timeout-2@1",
+    "calling.library/terminate-rejected-0@1",
+    "calling.library/terminate-rejected-1@1",
+    "calling.library/terminate-rejected-2@1",
+    "calling.library/transport-absent-absent@1",
+    "calling.library/transport-absent-empty@1",
+    "calling.library/transport-absent-AQID@1",
+    "calling.library/transport-empty-absent@1",
+    "calling.library/transport-empty-empty@1",
+    "calling.library/transport-empty-AQID@1",
+    "calling.library/transport-0-absent@1",
+    "calling.library/transport-0-empty@1",
+    "calling.library/transport-0-AQID@1",
+    "calling.library/transport-9-absent@1",
+    "calling.library/transport-9-empty@1",
+    "calling.library/transport-9-AQID@1",
+    "calling.library/transport-09-absent@1",
+    "calling.library/transport-09-empty@1",
+    "calling.library/transport-09-AQID@1",
+    "calling.library/offer-options-0@1",
+    "calling.library/offer-options-1@1",
+    "calling.library/offer-options-2@1",
+    "calling.library/offer-options-3@1",
+    "calling.library/offer-options-4@1",
+    "calling.library/offer-options-5@1",
+    "calling.library/offer-options-6@1",
+    "calling.library/offer-options-7@1",
+    "calling.library/offer-options-8@1",
+    "calling.library/offer-options-9@1",
+    "calling.library/offer-options-10@1",
+    "calling.library/offer-options-11@1",
+    "calling.library/offer-options-12@1",
+    "calling.library/offer-options-13@1",
+    "calling.library/offer-options-14@1",
+    "calling.library/offer-options-15@1",
+    "calling.library/offer-options-16@1",
+    "calling.library/offer-options-17@1",
+    "calling.library/offer-options-18@1",
+    "calling.library/offer-options-19@1",
+    "calling.library/offer-options-20@1",
+    "calling.library/offer-options-21@1",
+    "calling.library/offer-options-22@1",
+    "calling.library/offer-options-23@1",
+    "calling.library/offer-options-24@1",
+    "calling.library/offer-options-25@1",
+    "calling.library/offer-options-26@1",
+    "calling.library/offer-options-27@1",
+    "calling.library/offer-options-28@1",
+    "calling.library/offer-options-29@1",
+    "calling.library/offer-options-30@1",
+    "calling.library/offer-options-31@1",
+    "calling.library/preaccept-false-0@1",
+    "calling.library/preaccept-false-1@1",
+    "calling.library/preaccept-false-2@1",
+    "calling.library/preaccept-true-0@1",
+    "calling.library/preaccept-true-1@1",
+    "calling.library/preaccept-true-2@1"
+  ],
+  "operations": ["library.calling.encode-latency@1", "library.calling.build-stanza@1"],
+  "qualification": "source-characterization-only",
+  "gaps": [
+    "No actual original or library execution until admitted sandbox, exact source/provider/runtime pins and runtime lease exist.",
+    "Predicates classify supplied states; timelines do not execute a call state machine or establish valid network transitions.",
+    "Source-exact offer parsing depends on original JID/parser/provider closure. Missing closure is infrastructure, never a null observation.",
+    "C1/C3 engine, matching WASM/glue/imports, sixteen workers, browser realms, codecs, devices and media delivery remain unqualified.",
+    "Full caller/bootstrap/gate/provider closure and unknown or unbounded assignment domains remain open; no observed server/cohort claim.",
+    "Native stanza construction is library-only characterization; no server/peer acceptance, signaling transport or library lifecycle claim."
+  ],
+  "properties": [
+    "Exact original leaf characterization or explicitly library-only native API outputs",
+    "Strict role booleans and absent/null/zero distinctions",
+    "Deterministic full declared finite input products; no whole-program or gate completeness claim"
+  ],
+  "inputDomains": {
+    "seed": 1427985,
+    "obligations": [
+      {
+        "id": "calling.library/latency-zero@1",
+        "inputs": [
+          {
+            "operation": "library.calling.encode-latency@1",
+            "sha256": "eb2cfad187912e27ecbe7d8a716ef881600f8fa7c5877d766cdc3dae556707e8",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/latency-one@1",
+        "inputs": [
+          {
+            "operation": "library.calling.encode-latency@1",
+            "sha256": "c332d4a5d7c0826dc2aa1065a4bedb1878ec0165b1af583a0ff97b52ed6b73a2",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/latency-below-wrap@1",
+        "inputs": [
+          {
+            "operation": "library.calling.encode-latency@1",
+            "sha256": "2b3dd440c40c10e2b680f324c8462d0ebc42b0c1d40cec15ca91adb35ada3e52",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/latency-wrap@1",
+        "inputs": [
+          {
+            "operation": "library.calling.encode-latency@1",
+            "sha256": "ae28a600079bd1861f9fd430499cd7fad9c92ea7bd6e191be4cdfb65171bbf15",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/latency-max@1",
+        "inputs": [
+          {
+            "operation": "library.calling.encode-latency@1",
+            "sha256": "5a1b94228ff6ac8c4eff15faffeb2a14b398509b584a39fb82c3dc65cdb29fce",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/reject@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "e19aeb6c00197a61cb37208b2345553cc4c47076841edd320c67f59ca932b58f",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/heartbeat@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "3b0443de3057e518eebfcff856926dd3879bac4c543dc12fbda8ec9684b031b7",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/mute@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "1b09ae07ec70bf61493205d761de544e95d000e830c8a10ca0a666109a13186c",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/terminate@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "91ba3069f2ced6616760a00a04236c8360512bd02dc4a60f35260d63e22346ad",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/transport@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "9f2985725c1112ed13a977824e51489f799bcd967343a010f7d0435160bee74b",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/terminate-absent-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "501c30100732c089b71cb741fb9dc80ad52bf12d945bdb5e0d33caf2c64c8eb5",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/terminate-absent-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "1541a845a0f58e3544d80c37e43204be826d13515e9772bfc48b4bdaa0074eb9",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/terminate-absent-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "202354363c3f4b5d3688d663bca9db18e5b0f9967b9b6c6411711bb225283132",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/terminate-empty-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "4117a08faf65b9dae5404ca463010129128208041526279750f9d795a1bb49ab",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/terminate-empty-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "899f899eb527435b4982f4f5a6413c562402e255ab5682b0826c2ff73e9dfac4",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/terminate-empty-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "ee6e58d2024e2a54c54aac88aec7e503f508d1778691165a4cbabb87e3a1254a",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/terminate-timeout-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "c7e2260db89bb85fc93f0d5a5c896137ef7a4e26ac076f0bb6c543a5389068ee",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/terminate-timeout-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "14d6061faf1cc11e4bb77094d90dca8d9fdbf9dd376826aafa4ee7cfcde292c1",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/terminate-timeout-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "e3207edafdde1a22f002effe616e1d63774d11ca6d6eecd0b0e0426b0926f484",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/terminate-rejected-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "7bb38ef18f34e8c4382b64f3c572deeba3c143ddf48199e0405071afe3e732fb",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/terminate-rejected-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "3b794a6f44a00f412b487f8cde94d4de4b1dbb8ba382f4ba98f12c6a9a62af92",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/terminate-rejected-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "c36de96200f71db3bcc75931685a0157aad65f2f9d3ed6f6135474cb2ebb8773",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/transport-absent-absent@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "109a9e6b23793b52efbf0280adc61c0dac42220db34aa33b75b171bd3be662c8",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/transport-absent-empty@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "6171c3ea2ed329a5561cf399e836f076b49ebaebb3bdca819f735f9d4da1a61d",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/transport-absent-AQID@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "f8e16e4cd7c06084e01c1b1f95ae0c6744cd4c40dcdab840967e92296431437a",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/transport-empty-absent@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "15cf251454deb4914f2895b4b83c17a6ba970c47a1a5b5636a353d39acfdf021",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/transport-empty-empty@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "aec6fe08ac84de709c4a64aaea6b7130edf0a209f724490901723330c43ee315",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/transport-empty-AQID@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "673f70fa4e10dd814ad5ee1b9cc1d597f30819148fd50b7748e3bcbb022ce1a1",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/transport-0-absent@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "cdecbd8cc20a0700d25eed1a390e98014f9b1a228be0c87986b42d02289480c7",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/transport-0-empty@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "a8863d628458747483f7e3525029617177579ac4906bd3df97051253e04d92a6",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/transport-0-AQID@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "a91f456507478cd08c8ebb7495647889e12d6b6ba5c3c121f694be203e156a3e",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/transport-9-absent@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "45527ec3bb4a54a5d87b4a87df74df9b7b9ab41b24e738cb01fe50efbe57f16f",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/transport-9-empty@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "e89d535fa34d875d8327f127e26fe90a5cb1d835322a7f1564570a8581952f42",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/transport-9-AQID@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "67484d9c8838fbb6f6ac7b1ddebe418aa6be7653a0da9c45f010decfb779749d",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/transport-09-absent@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "8623b0b76487d2c43427e49f41686ed2a416335a922dc43a7238bb16427a7351",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/transport-09-empty@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "c47e582a8e5fda3d492bb36cfcbe783e62d23407773f8cf31175617570b22605",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/transport-09-AQID@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "1c29a94deac1cc92907c332b16baa35b6b42117445722a1bbf8342b02762e63b",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/offer-options-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "f8506ead9924a0792564fb390b4cc8a97fcce1455cdae989bbba91e656c5dc11",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/offer-options-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "33284c857316f828026a1392fc93843e516e4d5abcd87ff398406600203261d7",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/offer-options-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "e5333db0d39de6746a47786a2b0868ff0b25ad05aefd551a0221cdc1ecc906a2",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/offer-options-3@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "2563785d012e2ec69d47368dea05ffc11c305333e88fe04427ddb7eb05dd5e6d",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/offer-options-4@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "3b546349c0faa73b6c9247975a65826e748aa5d57c319541065b4d67b53f2860",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/offer-options-5@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "ba8799cd6da7de07a54a2f143207c13a8ab68af0222e45cc87ed03af8e47fc9f",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/offer-options-6@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "0691b6c632d2e31f9572dea87bf237bc3dd304f48f17e8d437b9e742e0cc0e43",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/offer-options-7@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "09187c7a11d916256d732bb7ea175871b0fc673ab597264e83b0aeb50e00f267",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/offer-options-8@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "2fd2cb96c35bd917a2d35a1f8dbac3964e3ae2d33b84965786055d2fad3ea733",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/offer-options-9@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "8172994df98d5fb0f9fadd16b14ea5a82627976d526ce7f21227bc4df6d42628",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/offer-options-10@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "e64befa156db2bc2796fb1074cdbda82cb7fe5d7ca6c7ca962d286c69efcc082",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/offer-options-11@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "4d698e060e0293dcea388c490d1525290fd89fc79a5b68193db6e986de892387",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/offer-options-12@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "77cb7aa233121b090dbe087c50e6917937b45691efb066b51b4a0afa4cb3d84a",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/offer-options-13@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "dbf78d422266e6613a6f3790b3d5053239f5bc69053a81f12d7b738f25b6861b",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/offer-options-14@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "eaf8deb1f4c191569c07a9be81e65046e0ca14209124087c4b6fffd3d9925f2f",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/offer-options-15@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "1333ee31ae27996ac0ac0740672ae8270a8143795267eb39ca6cf938ea31dad0",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/offer-options-16@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "779ca6ac40b56f1054f8c879cad5d7fa0a0210848d9186c1aebca72c7a67bc2b",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/offer-options-17@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "a93c6e9855d5d83b18f2c0b19c3ff6caf8b1ff8e20e1e0e6dc4f733e5cb21bb4",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/offer-options-18@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "88580a7ab854d0fccc10c8efbe1ab471647ca383475b2808bd09ad4444a48794",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/offer-options-19@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "a7b9ad6617fde8c46cc9d232c930647ffdb04b311bbeaee7c04748a413086be4",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/offer-options-20@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "d6ed7f8de4589ccdab22559257a463cd0565268311ce1a41cda7f04cb9c79736",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/offer-options-21@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "051751987c6a215052b3bf265a9e132a1ad3912fe36e2e7d5561dee0fad0cde6",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/offer-options-22@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "6e80377f308106fab9c89bd400412d22922f2ac2eba167b5caa88f7cc3cacb6d",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/offer-options-23@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "67424ff7cd0bc7d3e9b8a254395832cb6d9eace4d98b19f47574efa339fd2cdf",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/offer-options-24@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "b043a1ea6c48ae2d8e714526f18ef7500b520b70dd4018803a8ba2d10dae02e4",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/offer-options-25@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "11f96d110ce9f1eb90695c09ebabf9c6df677a239c6ce693cf341c9c44411951",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/offer-options-26@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "4dae646fe1391696fc126b733b695e8b7584ca7370590a09f318b7adcd7b683d",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/offer-options-27@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "617dc3b787b06652d0d85fc1d223ad1c8412c6cdd81d3422bd3852bd7a95532d",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/offer-options-28@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "b03b50a8d0e8a0fa9c620b444a63be3ad88bbd7a9489f0fd92dd5aabdd80e3b0",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/offer-options-29@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "c3e4194546c8b5b5899468fe862082167eaf4d60b806ae9d2910af00ce48897a",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/offer-options-30@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "40c8fa008add7f3ea2c2d2f7eefb33f0fee3eeb10cd5eb821fcddac760810672",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/offer-options-31@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "5439348c9fc7cfa69e3c4ca3afd0a825238e33287402c903d33cb3627fec10cc",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/preaccept-false-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "66dc332ec4987dd2dc392357362c5ab68ef9406070e4a0ac0d1e848d090f69bd",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/preaccept-false-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "2efef484acc63ca3a90349841f343aeeeceff4f47ed52f4db4364799ef95837a",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/preaccept-false-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "6a0a6759bea074b0109e0c5eb5c3bdae9d6435bb6d52c2f6a872bcadb4f90f23",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/preaccept-true-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "c81df187115227e40a73d55ec6c671743b6cfff5e892e4025417522ef354a313",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/preaccept-true-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "61bea67241f941c6dbe20db4dc1c1e56e0f3ac612b51bc9bf9605fa93c4fecf2",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/preaccept-true-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "1652c849b527c8c06ca1e69896f35b98dcb0d463de5e9e32e544b8bb6a668b78",
+            "batchSize": 1
+          }
+        ]
+      }
+    ]
+  },
+  "execution": {
+    "original": "pending-admitted-source-provider-runtime-and-lease",
+    "library": "pending-admitted-build-and-lease",
+    "server": "not-authorized",
+    "engine": "NOT_ADMITTED"
+  },
+  "cliIntegration": "pending trusted catalog selection; arbitrary module paths are not admitted",
+  "sourceAnchors": {
+    "revision": "1054085650",
+    "sourceForm": "pretty",
+    "targets": [
+      {
+        "module": "WAWebVoipCallLinkUrl",
+        "rawSha256": "6703db47d9df8c54ee2b330628b352f8d6ff1127f9cf34d994c856c8bab247e0",
+        "sourceSha256": "23edc44b5dc223d5d3c3f2810ddc2ed91c4bbdadc5656093e5acb413f6305de5",
+        "variant": "primary",
+        "lines": 10
+      },
+      {
+        "module": "WAWebVoipJsonParserNative",
+        "rawSha256": "f5d08a3f5beb61a13efebc43b2209757c2c36e51f1c9497e950c2580414244b2",
+        "sourceSha256": "6d1f70b049f48b261a66afab3fb1a2d38e0cff876800d776cea1b40276c2da9c",
+        "variant": "primary",
+        "lines": 12
+      },
+      {
+        "module": "WAWebVoipCallStateUtils",
+        "rawSha256": "dfa168cb9fcaebcccdcadff078d8833f474d47588a92f310262c4b55efdb8728",
+        "sourceSha256": "71bc9d0ec267c4d21f356d1af2aa0db87f4778438acacf78ae3be54cb1f0f194",
+        "variant": "primary",
+        "lines": 35
+      },
+      {
+        "module": "WAWebVoipVideoStateUtils",
+        "rawSha256": "6e0929cba8e373004740d841e5b976c5dfc059cd2ba894566255a255316c0f7f",
+        "sourceSha256": "9add9631bd9ce7890c649866f3d97679e33c9855a5082c7b95b7365715f854be",
+        "variant": "primary",
+        "lines": 26
+      },
+      {
+        "module": "WAWebVoipIncomingSignalingFromHeap",
+        "rawSha256": "622b4ddb9c9c4ee1d5cf0c0927dcb5d9f3eb2d21135b6c0d5b6286b23f9827c4",
+        "sourceSha256": "76adbcee748d9399e2cb7554aa348d1f2dd603df4bd51eb8adae0d080f585aa7",
+        "variant": "primary",
+        "lines": 17
+      },
+      {
+        "module": "WAWebVoipWasmHeapBuffer",
+        "rawSha256": "771220bcbc850df930f9cafc7b347f12e69505f8fede1b5144d6140f96e019c9",
+        "sourceSha256": "746d7494647ca660cac0a049ddcb3de62de6dedf82f5e5692cf9237f57053f9f",
+        "variant": "primary",
+        "lines": 22
+      },
+      {
+        "module": "WAWebVoipWorkerHandler",
+        "rawSha256": "9507647a7bf8105260a9b5ef14f690ff4451863842a666c5632e7bd9d20435d9",
+        "sourceSha256": "feeb633f9c2fd900ea68e1ddfad28e31238e8aa48a3f472f8f2c13e59cd863cf",
+        "variant": "primary",
+        "lines": 344
+      },
+      {
+        "module": "WAWebVoipJsWorkerMessageHandler",
+        "rawSha256": "253e9f363fb6b5fba94f68bc01ff16223caddd61c7c6dd2f7e056c0c6ddb2204",
+        "sourceSha256": "2c191e53dbd390b1dc10c1a3cbb45db304117e32104bcaa9188195f4e36a6e37",
+        "variant": "primary",
+        "lines": 464
+      },
+      {
+        "module": "WAWebVoipCallOfferStanzaParser",
+        "rawSha256": "9d1a5d7056f907d062714043f22c929882da90e167e450f53ec875e3d584142c",
+        "sourceSha256": "921f850c84d9797d0e5d78c934508fafb93ce1f04f00b0fcc503785adf3bb4a2",
+        "variant": "primary",
+        "lines": 27
+      }
+    ],
+    "originalRawBytesIncluded": false,
+    "bootstrapProviderRuntimePin": null
+  },
+  "libraryPin": {
+    "repository": "https://github.com/purpshell/meowcaller",
+    "commit": "c48c3e2a243c672c942cbf0c941d14161720d540"
+  },
+  "gateInventory": {
+    "scope": "library",
+    "status": "full-scenario-incomplete",
+    "fullFiniteCardinality": null,
+    "sourceExactDependencyInventorySha256": null,
+    "callerClosure": "not-analyzed",
+    "originalAssignmentRuns": 0,
+    "libraryGoAstClosure": "pending-compiler-lease"
+  }
+}

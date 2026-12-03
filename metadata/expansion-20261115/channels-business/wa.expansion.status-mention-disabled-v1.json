@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.expansion.status-mention-disabled-v1",
+  "version": 1,
+  "file": "tests/expansion-20261115-channels-business.test.ts",
+  "contractFile": "contracts/expansion-20261115/channels-business/channels-business.contract.ts",
+  "contractSha256": "3907b89a54780411bb9469b77004f22b3270900e5d9b395c810b0bf19e878353",
+  "testIds": [
+    "wa.status.mention/disabled-\"abc\"@1",
+    "wa.status.mention/disabled-\"abc__part__1\"@1",
+    "wa.status.mention/disabled-\"abc__part__1__part__2\"@1",
+    "wa.status.mention/disabled-\"__part__1\"@1",
+    "wa.status.mention/disabled-\"\"@1",
+    "wa.status.mention/disabled-\"🙂__part__0\"@1",
+    "wa.status.mention/disabled-absent-and-recovery@1"
+  ],
+  "operations": ["wa.status.mention-parse@1", "wa.status.normalize-id@1"],
+  "qualification": "authored-obligations-not-original-or-library-execution",
+  "sourceRevision": "1054085650",
+  "libraryCommit": null
+}

@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.mex-x.request-typed",
+  "version": 1,
+  "title": "Typed MEX request construction",
+  "file": "tests/expansion-20261115-mex.test.ts",
+  "contractFile": "contracts/expansion-20261115/mex/request-typed.contract.ts",
+  "contractSha256": "ca804286c2fd56d288129c8a7242d19c534ed288153e255ee1b2d3a9aadca55b",
+  "operations": ["wa.mex.request@1"],
+  "testIds": [
+    "wa.mex-x.request-typed/body-variables-argument-omitted@1",
+    "wa.mex-x.request-typed/body-variables-undefined@1",
+    "wa.mex-x.request-typed/body-member-undefined-dropped@1",
+    "wa.mex-x.request-typed/body-member-undefined-between@1",
+    "wa.mex-x.request-typed/body-array-undefined-null@1",
+    "wa.mex-x.request-typed/body-array-undefined-mixed@1",
+    "wa.mex-x.request-typed/body-nested-undefined@1",
+    "wa.mex-x.request-typed/body-nan-member@1",
+    "wa.mex-x.request-typed/body-infinity-member@1",
+    "wa.mex-x.request-typed/body-negative-infinity-member@1",
+    "wa.mex-x.request-typed/body-negative-zero-member@1",
+    "wa.mex-x.request-typed/body-nonfinite-array@1",
+    "wa.mex-x.request-typed/body-root-nan@1",
+    "wa.mex-x.request-typed/body-root-negative-zero@1",
+    "wa.mex-x.request-typed/body-lone-high@1",
+    "wa.mex-x.request-typed/body-lone-low@1",
+    "wa.mex-x.request-typed/body-reversed-pair@1",
+    "wa.mex-x.request-typed/body-embedded-lone@1",
+    "wa.mex-x.request-typed/body-double-high@1",
+    "wa.mex-x.request-typed/body-high-at-end@1",
+    "wa.mex-x.request-typed/body-valid-pair@1",
+    "wa.mex-x.request-typed/body-max-pair@1",
+    "wa.mex-x.request-typed/body-units-not-marker-with-extra-key@1",
+    "wa.mex-x.request-typed/reject-bigint-root@1",
+    "wa.mex-x.request-typed/reject-bigint-member@1",
+    "wa.mex-x.request-typed/reject-bigint-in-array@1",
+    "wa.mex-x.request-typed/reject-query-id-null@1",
+    "wa.mex-x.request-typed/reject-query-id-omitted@1",
+    "wa.mex-x.request-typed/query-id-empty@1",
+    "wa.mex-x.request-typed/query-id-zero@1",
+    "wa.mex-x.request-typed/query-id-persisted@1",
+    "wa.mex-x.request-typed/structure-iq-get@1"
+  ],
+  "properties": [
+    "undefined members are omitted, undefined array elements and non-finite numbers become null, and negative zero becomes 0 in the w:mex body.",
+    "Lone UTF-16 surrogates are emitted as lowercase \\uXXXX escapes; valid surrogate pairs are emitted as literal 4-byte UTF-8.",
+    "BigInt anywhere in the variables, and a null or missing persisted query ID, reject before any request is produced.",
+    "An empty-string or zero query ID is still attached as the query_id attribute; the IQ is a get to s.whatsapp.net in xmlns w:mex with one <query> child."
+  ],
+  "gaps": [
+    "The typed input grammar is a Sentinel operation contract, not a WhatsApp or GraphQL type system.",
+    "Variables are not validated against the persisted document argument definitions; no server acceptance is implied.",
+    "The IQ id format/lifetime is a separate operation.",
+    "Functions, symbols, cyclic values and toJSON hooks are not representable inputs."
+  ],
+  "inputDomains": {
+    "bodyCases": 23,
+    "rejectionCases": 5,
+    "queryIdCases": 3,
+    "structureCases": 1
+  },
+  "oracle": "Literal JSON texts from ECMA-262 SerializeJSONProperty/QuoteJSONString (ES2019 well-formed stringify) with an authored UTF-8 encoder. Rejection and query_id behavior is source characterization of WAWebMexRelayEnvironment.fetchFunc/sendMexIq (nullthrows on params.id, query_id when id != null) at 1052834804 and 1054085650.",
+  "waBoundary": "new-operation",
+  "caseAccounting": {
+    "tests": 32,
+    "groups": [
+      {
+        "prefix": "body-",
+        "class": "authored",
+        "tests": 23
+      },
+      {
+        "prefix": "reject-",
+        "class": "authored",
+        "tests": 5
+      },
+      {
+        "prefix": "query-id-",
+        "class": "authored",
+        "tests": 3
+      },
+      {
+        "prefix": "structure-",
+        "class": "authored",
+        "tests": 1
+      }
+    ],
+    "authored": 32,
+    "generated": 0,
+    "fieldRepetitions": 0,
+    "contextRepetitions": "separate per executed target; see coverage backlog"
+  },
+  "sourceIdentities": {
+    "characterizedRevisions": ["1052834804", "1054085650"],
+    "staticInventory": {
+      "revision": "1054085650",
+      "sourceForm": "cellar-pretty; raw SHA-256 recorded separately",
+      "roots": ["WAWebMexRelayEnvironment", "WABinary", "WAWap", "WAWebMexNativeClient"],
+      "rootRawSha256": {
+        "WAWebMexRelayEnvironment": "f1537f9688702bb7d7728f520c0e3bb65aeedc71ad60371aa7f20a1e7372272a",
+        "WABinary": "bf9bfee6dbcf637bf2ec2e028af3ba2ad237b71028e658e82a197a8190d74885",
+        "WAWap": "921e49649534d11764f3af5545268b9116f685152a1362d42cb72dc636c49da6",
+        "WAWebMexNativeClient": "0cfe8580e8adbd82c33762c51bae5a93b7a78f9abbc9a64d4bb412bf1c03c16d"
+      },
+      "closureModules": 101,
+      "missingModules": ["cr:6640", "cr:8712"],
+      "gateKeys": [
+        "gkx:26258:boolean",
+        "gkx:26259:boolean",
+        "gkx:27245:boolean",
+        "gkx:28506:boolean",
+        "gkx:6446:boolean",
+        "gkx:9841:boolean",
+        "knobs:1600:unknown",
+        "knobs:2451:unknown",
+        "knobs:7544:unknown"
+      ],
+      "unresolvedCodes": {
+        "missing-module": 2,
+        "unresolved-bootstrap-provider": 1
+      },
+      "complete": false,
+      "totalAssignments": null,
+      "analyzer": {
+        "version": 5,
+        "sourceSha256": "227dc637e157fb8708c4f58e3c7fd821d78fdff3fc3ad7ec48ff6b5818e54f82"
+      }
+    }
+  },
+  "referenceExecutionClass": "new-operation-context-not-yet-prepared",
+  "libraries": {
+    "baileys": {
+      "commit": "81345beb67ca3fb0eb79a2c20cd4ac24da517929",
+      "status": "adapter-authored-execution-pending-lease"
+    },
+    "zapo": {
+      "commit": "bceb268c846763a2cd0b494da830a54aacdc3818",
+      "status": "blocked-missing-generated-mex-module"
+    },
+    "hypermeow": {
+      "commit": "7852ff1c171870a1fe43ce366799a00385572fd9",
+      "status": "adapter-not-authored"
+    },
+    "whatsmeow": {
+      "commit": "2fc844fe169316190810ddc7983ce1ce53b99ab5",
+      "status": "adapter-not-authored"
+    }
+  },
+  "qualification": {
+    "serverAcceptance": false,
+    "wholeClientOrLibraryCompliance": false,
+    "gateDomainClosed": false,
+    "formalProof": false,
+    "controlSubject": "authored-fixture reference model and 20 named mutations"
+  }
+}

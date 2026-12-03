@@ -1,0 +1,837 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.wire.packed-grammar-v1",
+  "version": 1,
+  "title": "Finite packed-string selector and bounded framing contracts",
+  "file": "tests/critical-wire-breadth-packed.test.ts",
+  "contractFile": "contracts/critical-wire-breadth-packed.contract.ts",
+  "contractSha256": "5894f75b1b302223617f119c037a533205a944cda896e59d6df414eece23c454",
+  "operations": ["wa.node.encode@1", "wa.node.decode@1"],
+  "testIds": [
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-high-0@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-low-0@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-high-1@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-low-1@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-high-2@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-low-2@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-high-3@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-low-3@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-high-4@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-low-4@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-high-5@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-low-5@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-high-6@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-low-6@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-high-7@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-low-7@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-high-8@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-low-8@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-high-9@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-low-9@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-high-10@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-low-10@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-high-11@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-low-11@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/selector-numeric-high-12@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/selector-numeric-low-12@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/selector-numeric-high-13@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/selector-numeric-low-13@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/selector-numeric-high-14@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/selector-numeric-low-14@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/selector-numeric-high-15@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/selector-numeric-low-15@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-numeric-0@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-numeric-1@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-numeric-2@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-numeric-3@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-numeric-4@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-numeric-5@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-numeric-6@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-numeric-7@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-numeric-8@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-numeric-9@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-numeric-10@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-numeric-11@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-numeric-12@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-numeric-13@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-numeric-14@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/odd-padding-numeric-15@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/automatic-numeric-length-126@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/automatic-numeric-length-127@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/automatic-numeric-length-128@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/automatic-numeric-length-129@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/automatic-numeric-length-254@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/automatic-numeric-length-255@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/maximum-header-numeric-even@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/maximum-header-numeric-odd@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/malformed-numeric-missing-data@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/malformed-numeric-short-two@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/malformed-numeric-short-maximum-even@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/malformed-numeric-short-maximum-odd@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/malformed-numeric-odd-with-zero-data-count@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-high-0@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-low-0@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-high-1@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-low-1@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-high-2@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-low-2@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-high-3@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-low-3@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-high-4@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-low-4@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-high-5@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-low-5@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-high-6@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-low-6@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-high-7@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-low-7@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-high-8@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-low-8@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-high-9@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-low-9@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-high-10@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-low-10@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-high-11@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-low-11@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-high-12@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-low-12@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-high-13@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-low-13@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-high-14@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-low-14@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-high-15@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-low-15@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-hex-0@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-hex-1@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-hex-2@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-hex-3@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-hex-4@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-hex-5@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-hex-6@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-hex-7@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-hex-8@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-hex-9@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-hex-10@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-hex-11@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-hex-12@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-hex-13@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-hex-14@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/odd-padding-hex-15@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/automatic-hex-length-126@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/automatic-hex-length-127@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/automatic-hex-length-128@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/automatic-hex-length-129@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/automatic-hex-length-254@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/automatic-hex-length-255@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/maximum-header-hex-even@1",
+    "wa.wire.packed-grammar-v1/literal-grammar/maximum-header-hex-odd@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/malformed-hex-missing-data@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/malformed-hex-short-two@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/malformed-hex-short-maximum-even@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/malformed-hex-short-maximum-odd@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/malformed-hex-odd-with-zero-data-count@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/proper-prefix-0@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/proper-prefix-1@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/proper-prefix-2@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/proper-prefix-3@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/proper-prefix-4@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/proper-prefix-5@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/proper-prefix-6@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/proper-prefix-7@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/trailing-octet-0@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/trailing-octet-1@1",
+    "wa.wire.packed-grammar-v1/rejection-policy-characterization/trailing-octet-255@1"
+  ],
+  "inputDomains": {
+    "evenSelectorCells": 64,
+    "oddPaddingCells": 32,
+    "automaticPackingLengthValues": [126, 127, 128, 129, 254, 255],
+    "automaticPackingAlphabets": 2,
+    "maximumPackedHeaders": [127, 255],
+    "malformedShapesPerAlphabet": 5,
+    "properPrefixesOfFixedEightByteFrame": 8,
+    "trailingOctetValues": [0, 1, 255],
+    "maxInputBytes": 260,
+    "maxObservedTagCharacters": 255,
+    "seed": null
+  },
+  "oracle": {
+    "valid": "Manual WAP list/raw/packed token literals and high/low four-bit alphabet model; no target output supplies an expected value.",
+    "characterization": "Reserved numeric selectors, noncanonical odd padding and trailing-frame consumption use explicitly authored strict rejection policy. A disagreement is a local decoder policy observation, not established invalid server traffic or a security defect.",
+    "canonicalPadding": "The encoder grammar writes low nibble15 when the header odd bit removes one character; decoder acceptance of other low nibbles is recorded separately."
+  },
+  "caseScopes": [
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-high-0@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-low-0@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-high-1@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-low-1@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-high-2@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-low-2@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-high-3@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-low-3@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-high-4@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-low-4@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-high-5@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-low-5@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-high-6@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-low-6@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-high-7@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-low-7@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-high-8@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-low-8@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-high-9@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-low-9@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-high-10@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-low-10@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-high-11@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-numeric-low-11@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/selector-numeric-high-12@1",
+      "scope": "rejection-policy-characterization",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/selector-numeric-low-12@1",
+      "scope": "rejection-policy-characterization",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/selector-numeric-high-13@1",
+      "scope": "rejection-policy-characterization",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/selector-numeric-low-13@1",
+      "scope": "rejection-policy-characterization",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/selector-numeric-high-14@1",
+      "scope": "rejection-policy-characterization",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/selector-numeric-low-14@1",
+      "scope": "rejection-policy-characterization",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/selector-numeric-high-15@1",
+      "scope": "rejection-policy-characterization",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/selector-numeric-low-15@1",
+      "scope": "rejection-policy-characterization",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-numeric-0@1",
+      "scope": "rejection-policy-characterization",
+      "family": "odd-padding"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-numeric-1@1",
+      "scope": "rejection-policy-characterization",
+      "family": "odd-padding"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-numeric-2@1",
+      "scope": "rejection-policy-characterization",
+      "family": "odd-padding"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-numeric-3@1",
+      "scope": "rejection-policy-characterization",
+      "family": "odd-padding"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-numeric-4@1",
+      "scope": "rejection-policy-characterization",
+      "family": "odd-padding"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-numeric-5@1",
+      "scope": "rejection-policy-characterization",
+      "family": "odd-padding"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-numeric-6@1",
+      "scope": "rejection-policy-characterization",
+      "family": "odd-padding"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-numeric-7@1",
+      "scope": "rejection-policy-characterization",
+      "family": "odd-padding"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-numeric-8@1",
+      "scope": "rejection-policy-characterization",
+      "family": "odd-padding"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-numeric-9@1",
+      "scope": "rejection-policy-characterization",
+      "family": "odd-padding"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-numeric-10@1",
+      "scope": "rejection-policy-characterization",
+      "family": "odd-padding"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-numeric-11@1",
+      "scope": "rejection-policy-characterization",
+      "family": "odd-padding"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-numeric-12@1",
+      "scope": "rejection-policy-characterization",
+      "family": "odd-padding"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-numeric-13@1",
+      "scope": "rejection-policy-characterization",
+      "family": "odd-padding"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-numeric-14@1",
+      "scope": "rejection-policy-characterization",
+      "family": "odd-padding"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/odd-padding-numeric-15@1",
+      "scope": "literal-grammar",
+      "family": "odd-padding"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/automatic-numeric-length-126@1",
+      "scope": "literal-grammar",
+      "family": "automatic-packing-boundary"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/automatic-numeric-length-127@1",
+      "scope": "literal-grammar",
+      "family": "automatic-packing-boundary"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/automatic-numeric-length-128@1",
+      "scope": "literal-grammar",
+      "family": "automatic-packing-boundary"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/automatic-numeric-length-129@1",
+      "scope": "literal-grammar",
+      "family": "automatic-packing-boundary"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/automatic-numeric-length-254@1",
+      "scope": "literal-grammar",
+      "family": "automatic-packing-boundary"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/automatic-numeric-length-255@1",
+      "scope": "literal-grammar",
+      "family": "automatic-packing-boundary"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/maximum-header-numeric-even@1",
+      "scope": "literal-grammar",
+      "family": "maximum-packed-header"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/maximum-header-numeric-odd@1",
+      "scope": "literal-grammar",
+      "family": "maximum-packed-header"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/malformed-numeric-missing-data@1",
+      "scope": "rejection-policy-characterization",
+      "family": "malformed-packed-header"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/malformed-numeric-short-two@1",
+      "scope": "rejection-policy-characterization",
+      "family": "malformed-packed-header"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/malformed-numeric-short-maximum-even@1",
+      "scope": "rejection-policy-characterization",
+      "family": "malformed-packed-header"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/malformed-numeric-short-maximum-odd@1",
+      "scope": "rejection-policy-characterization",
+      "family": "malformed-packed-header"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/malformed-numeric-odd-with-zero-data-count@1",
+      "scope": "rejection-policy-characterization",
+      "family": "malformed-packed-header"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-high-0@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-low-0@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-high-1@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-low-1@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-high-2@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-low-2@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-high-3@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-low-3@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-high-4@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-low-4@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-high-5@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-low-5@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-high-6@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-low-6@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-high-7@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-low-7@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-high-8@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-low-8@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-high-9@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-low-9@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-high-10@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-low-10@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-high-11@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-low-11@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-high-12@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-low-12@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-high-13@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-low-13@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-high-14@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-low-14@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-high-15@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/selector-hex-low-15@1",
+      "scope": "literal-grammar",
+      "family": "selector-position"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-hex-0@1",
+      "scope": "rejection-policy-characterization",
+      "family": "odd-padding"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-hex-1@1",
+      "scope": "rejection-policy-characterization",
+      "family": "odd-padding"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-hex-2@1",
+      "scope": "rejection-policy-characterization",
+      "family": "odd-padding"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-hex-3@1",
+      "scope": "rejection-policy-characterization",
+      "family": "odd-padding"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-hex-4@1",
+      "scope": "rejection-policy-characterization",
+      "family": "odd-padding"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-hex-5@1",
+      "scope": "rejection-policy-characterization",
+      "family": "odd-padding"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-hex-6@1",
+      "scope": "rejection-policy-characterization",
+      "family": "odd-padding"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-hex-7@1",
+      "scope": "rejection-policy-characterization",
+      "family": "odd-padding"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-hex-8@1",
+      "scope": "rejection-policy-characterization",
+      "family": "odd-padding"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-hex-9@1",
+      "scope": "rejection-policy-characterization",
+      "family": "odd-padding"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-hex-10@1",
+      "scope": "rejection-policy-characterization",
+      "family": "odd-padding"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-hex-11@1",
+      "scope": "rejection-policy-characterization",
+      "family": "odd-padding"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-hex-12@1",
+      "scope": "rejection-policy-characterization",
+      "family": "odd-padding"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-hex-13@1",
+      "scope": "rejection-policy-characterization",
+      "family": "odd-padding"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/odd-padding-hex-14@1",
+      "scope": "rejection-policy-characterization",
+      "family": "odd-padding"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/odd-padding-hex-15@1",
+      "scope": "literal-grammar",
+      "family": "odd-padding"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/automatic-hex-length-126@1",
+      "scope": "literal-grammar",
+      "family": "automatic-packing-boundary"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/automatic-hex-length-127@1",
+      "scope": "literal-grammar",
+      "family": "automatic-packing-boundary"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/automatic-hex-length-128@1",
+      "scope": "literal-grammar",
+      "family": "automatic-packing-boundary"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/automatic-hex-length-129@1",
+      "scope": "literal-grammar",
+      "family": "automatic-packing-boundary"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/automatic-hex-length-254@1",
+      "scope": "literal-grammar",
+      "family": "automatic-packing-boundary"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/automatic-hex-length-255@1",
+      "scope": "literal-grammar",
+      "family": "automatic-packing-boundary"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/maximum-header-hex-even@1",
+      "scope": "literal-grammar",
+      "family": "maximum-packed-header"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/literal-grammar/maximum-header-hex-odd@1",
+      "scope": "literal-grammar",
+      "family": "maximum-packed-header"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/malformed-hex-missing-data@1",
+      "scope": "rejection-policy-characterization",
+      "family": "malformed-packed-header"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/malformed-hex-short-two@1",
+      "scope": "rejection-policy-characterization",
+      "family": "malformed-packed-header"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/malformed-hex-short-maximum-even@1",
+      "scope": "rejection-policy-characterization",
+      "family": "malformed-packed-header"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/malformed-hex-short-maximum-odd@1",
+      "scope": "rejection-policy-characterization",
+      "family": "malformed-packed-header"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/malformed-hex-odd-with-zero-data-count@1",
+      "scope": "rejection-policy-characterization",
+      "family": "malformed-packed-header"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/proper-prefix-0@1",
+      "scope": "rejection-policy-characterization",
+      "family": "proper-prefix"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/proper-prefix-1@1",
+      "scope": "rejection-policy-characterization",
+      "family": "proper-prefix"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/proper-prefix-2@1",
+      "scope": "rejection-policy-characterization",
+      "family": "proper-prefix"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/proper-prefix-3@1",
+      "scope": "rejection-policy-characterization",
+      "family": "proper-prefix"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/proper-prefix-4@1",
+      "scope": "rejection-policy-characterization",
+      "family": "proper-prefix"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/proper-prefix-5@1",
+      "scope": "rejection-policy-characterization",
+      "family": "proper-prefix"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/proper-prefix-6@1",
+      "scope": "rejection-policy-characterization",
+      "family": "proper-prefix"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/proper-prefix-7@1",
+      "scope": "rejection-policy-characterization",
+      "family": "proper-prefix"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/trailing-octet-0@1",
+      "scope": "rejection-policy-characterization",
+      "family": "complete-frame-consumption"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/trailing-octet-1@1",
+      "scope": "rejection-policy-characterization",
+      "family": "complete-frame-consumption"
+    },
+    {
+      "testId": "wa.wire.packed-grammar-v1/rejection-policy-characterization/trailing-octet-255@1",
+      "scope": "rejection-policy-characterization",
+      "family": "complete-frame-consumption"
+    }
+  ],
+  "gaps": [
+    "The complete byte-pair Cartesian product is not enumerated: each selector is varied in one position with the other fixed to zero.",
+    "Arbitrary packed strings, child lists, multi-attribute maps, dictionary contents, JID bindings, compression and general depth/resource exhaustion remain separate.",
+    "Only stated framing and packing length boundaries are checked, not all lengths or uint32 values.",
+    "Provider/bootstrap/caller and raw gate/environment domains are context-specific; source registration does not establish their execution.",
+    "Current primary bootstrap, browser-selected variants, server acceptance, statement/branch coverage and security/formal guarantees are unqualified."
+  ]
+}

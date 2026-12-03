@@ -1,0 +1,734 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.calling.boundaries-v1",
+  "version": 1,
+  "file": "tests/expansion-20261115-calling.test.ts",
+  "contractFile": "contracts/expansion-20261115/calling/contract.ts",
+  "contractSha256": "a3da733110b264ebe57041d7602eb012fe9c8266f8b938650516a0ad8a40d2d0",
+  "testIds": [
+    "calling.link/url-0-false@1",
+    "calling.link/url-0-true@1",
+    "calling.link/url-1-false@1",
+    "calling.link/url-1-true@1",
+    "calling.link/url-2-false@1",
+    "calling.link/url-2-true@1",
+    "calling.link/url-3-false@1",
+    "calling.link/url-3-true@1",
+    "calling.link/url-4-false@1",
+    "calling.link/url-4-true@1",
+    "calling.link/url-5-false@1",
+    "calling.link/url-5-true@1",
+    "calling.link/url-6-false@1",
+    "calling.link/url-6-true@1",
+    "calling.link/url-7-false@1",
+    "calling.link/url-7-true@1",
+    "calling.link/url-8-false@1",
+    "calling.link/url-8-true@1",
+    "calling.link/url-9-false@1",
+    "calling.link/url-9-true@1",
+    "calling.link/url-10-false@1",
+    "calling.link/url-10-true@1",
+    "calling.link/url-11-false@1",
+    "calling.link/url-11-true@1",
+    "calling.bridge/json-value-0@1",
+    "calling.bridge/json-value-1@1",
+    "calling.bridge/json-value-2@1",
+    "calling.bridge/json-value-3@1",
+    "calling.bridge/json-value-4@1",
+    "calling.bridge/json-value-5@1",
+    "calling.bridge/json-value-6@1",
+    "calling.bridge/json-value-7@1",
+    "calling.bridge/json-value-8@1",
+    "calling.bridge/json-value-9@1",
+    "calling.bridge/json-value-10@1",
+    "calling.bridge/json-value-11@1",
+    "calling.bridge/json-value-12@1",
+    "calling.bridge/json-value-13@1",
+    "calling.bridge/malformed-0@1",
+    "calling.bridge/malformed-1@1",
+    "calling.bridge/malformed-2@1",
+    "calling.bridge/malformed-3@1",
+    "calling.bridge/malformed-4@1",
+    "calling.bridge/malformed-5@1",
+    "calling.bridge/malformed-6@1",
+    "calling.bridge/malformed-7@1",
+    "calling.bridge/malformed-8@1",
+    "calling.bridge/malformed-9@1",
+    "calling.bridge/malformed-10@1",
+    "calling.bridge/malformed-11@1",
+    "calling.bridge/malformed-12@1",
+    "calling.bridge/malformed-13@1",
+    "calling.bridge/malformed-14@1",
+    "calling.bridge/duplicate-key-last-value@1",
+    "calling.bridge/reject-then-recover@1",
+    "calling.bridge/generated-structure-preservation@1"
+  ],
+  "operations": ["wa.calling.link-url@1", "wa.calling.native-json@1"],
+  "qualification": "source-characterization-only",
+  "gaps": [
+    "No actual original or library execution until admitted sandbox, exact source/provider/runtime pins and runtime lease exist.",
+    "Predicates classify supplied states; timelines do not execute a call state machine or establish valid network transitions.",
+    "Source-exact offer parsing depends on original JID/parser/provider closure. Missing closure is infrastructure, never a null observation.",
+    "C1/C3 engine, matching WASM/glue/imports, sixteen workers, browser realms, codecs, devices and media delivery remain unqualified.",
+    "Full caller/bootstrap/gate/provider closure and unknown or unbounded assignment domains remain open; no observed server/cohort claim.",
+    "Native stanza construction is library-only characterization; no server/peer acceptance, signaling transport or library lifecycle claim."
+  ],
+  "properties": [
+    "Exact original leaf characterization or explicitly library-only native API outputs",
+    "Strict role booleans and absent/null/zero distinctions",
+    "Deterministic full declared finite input products; no whole-program or gate completeness claim"
+  ],
+  "inputDomains": {
+    "seed": 1427985,
+    "obligations": [
+      {
+        "id": "calling.link/url-0-false@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.link-url@1",
+            "sha256": "0dbe2f9bfe8a13bd764fd33c45c02611fba087e0b05af49e46affd993877c1c7",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.link/url-0-true@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.link-url@1",
+            "sha256": "b83e1187be968c7c255a40d9f30acf250db9d518d95a728e0377657bbc83a77a",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.link/url-1-false@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.link-url@1",
+            "sha256": "b7a8ddbfcc0ff9e8578a94b19ff378312fbbcdda79029b774dc9ca7d1d9bb2fc",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.link/url-1-true@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.link-url@1",
+            "sha256": "6f1bdc921590d884c784ab72b5b3127d17cfd207315fe7dec6acfb66a64122a6",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.link/url-2-false@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.link-url@1",
+            "sha256": "8ac79a44732edbf27d0d297fbcc4227f3c7edacbd7ad9b6b406dcc5a7f8ac499",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.link/url-2-true@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.link-url@1",
+            "sha256": "3641a8b103db2aad4c630b16272730cd623d0c39a3889e5b58e847c238f1e9fa",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.link/url-3-false@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.link-url@1",
+            "sha256": "dddc027c902c927afbf17f68566ff2e10ff5b9e10f6b6509f4129554aaffeb37",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.link/url-3-true@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.link-url@1",
+            "sha256": "3e2f43b54122bedda4bb18db205d6ea2e0a6403fd968dc63717a0bb882cbf660",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.link/url-4-false@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.link-url@1",
+            "sha256": "bcae3d69ba1f3ddf92a8b23a93ac304a9529be6501d39cb432d43b0967434f14",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.link/url-4-true@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.link-url@1",
+            "sha256": "89012407bf74bfb0bedff39a9af6c6e772942b634bfdb93945bab830f6ec1d0f",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.link/url-5-false@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.link-url@1",
+            "sha256": "ecf99c951dcea15a5b97c210fa68dff7a8998c9cdd0dd0e5da7e775d7ba00444",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.link/url-5-true@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.link-url@1",
+            "sha256": "02294bdd56f8058368718ee18c021e858b27779e3d2245d2f16a48ae18ffac71",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.link/url-6-false@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.link-url@1",
+            "sha256": "c5583bb9b4bf68b09f793e240b5ff7ff8e535e549b2e89d5a1bdfaf74dd4905b",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.link/url-6-true@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.link-url@1",
+            "sha256": "00d305fa8ab4c3b83a67c856a1f337ed1459c9e3e9d08e35fac7ddd8d440c589",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.link/url-7-false@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.link-url@1",
+            "sha256": "737e8573ad3ef05075302df6628d7a3b7d4807171e396da33592da0951302905",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.link/url-7-true@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.link-url@1",
+            "sha256": "66153c83078325d7d8c7d43b213ea893a19b135df0367e4e2fce99ab4fc47f65",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.link/url-8-false@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.link-url@1",
+            "sha256": "989c4370940dc499a229b4058c5e4e024a4933197fb5580d32a2149375fa3986",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.link/url-8-true@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.link-url@1",
+            "sha256": "b8e5b07cdfddbd208210868b4a2e70833671b7ca0cbc267ec3b2fc163729b609",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.link/url-9-false@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.link-url@1",
+            "sha256": "ae46f28f797f281267507e5e52d4c30cb651f40a67b7ccb176f924adc0c16ba8",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.link/url-9-true@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.link-url@1",
+            "sha256": "800a6e0722ea095026eec8421b0860fe06f4f527f9f1a491f7c4dff9a9a85124",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.link/url-10-false@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.link-url@1",
+            "sha256": "6febe070d2821543b31928833d1e57262982f2d78a9ed27e860f539701d9c299",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.link/url-10-true@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.link-url@1",
+            "sha256": "1e8346e3274071d1033f0176246d54e9163f80036524765a706433915e5646ad",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.link/url-11-false@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.link-url@1",
+            "sha256": "8ff38d6d16c28639ad577300ab1353597c263e53f18bdf9bf6f14808fa6c4fdf",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.link/url-11-true@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.link-url@1",
+            "sha256": "e3cd5e6fc178399df7f57b307e3f5e2a64a08fc120cad3c1f263d2ab0016a50d",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.bridge/json-value-0@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.native-json@1",
+            "sha256": "d802fcec1f06db5dde356cf375cb09b64b3ca259c0a4b4716a7b98f6033a5222",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.bridge/json-value-1@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.native-json@1",
+            "sha256": "9a2ca1d2386c87374d58ccc3fc98bbdf8cd525e994444923835413f731b3292a",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.bridge/json-value-2@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.native-json@1",
+            "sha256": "82c7a1df1426a917eb999fa02e7688908d78fe5b8f452d36410a98e74c4162ad",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.bridge/json-value-3@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.native-json@1",
+            "sha256": "f95d6ef542a4e5dbb63c5ffd87f5fb11804ff0f0a034368bd121bc70f6a2b0f4",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.bridge/json-value-4@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.native-json@1",
+            "sha256": "d1dbdd3377a5a50c3e91bc835776c35f85478042893d3e19f911e93c517d6b3d",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.bridge/json-value-5@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.native-json@1",
+            "sha256": "6c7a2adfb309bc044dceeca305c29df084778a1189e1591ad6885b7ecc680efd",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.bridge/json-value-6@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.native-json@1",
+            "sha256": "61b7f3e05453c8f9851b6844663f1cc774b005ec9b84f26a8dad51c1be9d6cc5",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.bridge/json-value-7@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.native-json@1",
+            "sha256": "08b7b151e953d695c430bcc296631c0ad0002b5856e352c3c6335f0b99827ee1",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.bridge/json-value-8@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.native-json@1",
+            "sha256": "debb60bc99139fbac36cc699740d3252e0f8453d48fe1901c8c96947cc5b41d5",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.bridge/json-value-9@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.native-json@1",
+            "sha256": "dd8aa76996e44e147a739030720741098d3d005baa412210d16d0c23c215102f",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.bridge/json-value-10@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.native-json@1",
+            "sha256": "fd9be5a32ef3f3ed10bd793d9f7b5d1054d70197a5faafba2a3f0ec14a7374ac",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.bridge/json-value-11@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.native-json@1",
+            "sha256": "8fe63c4fea31498723038602b3d554b00eab6032c5c3cafb7aef9b7fef5a898a",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.bridge/json-value-12@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.native-json@1",
+            "sha256": "8cf04295809ac7b6bae7b3f9c6cd456fde6a8330316990c4620fc6469db94cc0",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.bridge/json-value-13@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.native-json@1",
+            "sha256": "f4f0fd2330f3030a28b9162660fb0bcdc4ee0c42bbd37e6120bc583ffc3ec0e5",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.bridge/malformed-0@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.native-json@1",
+            "sha256": "50a891a165a92380b89a5937c83f6a3f04483412d8683315068df57d2d668d0b",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.bridge/malformed-1@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.native-json@1",
+            "sha256": "b850f98ea88f75b25b486bea4dd200dcaadea0cc9dfe11bbe10f06248c341585",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.bridge/malformed-2@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.native-json@1",
+            "sha256": "7fe8131f68049c68c61fa9118e18ff311a823d4cb23f22be0b6a0377d3add29f",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.bridge/malformed-3@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.native-json@1",
+            "sha256": "4f8a2a97e090f78b0000ab48a4e2aae509806e585665f0d4a93c8da2ec6d15bb",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.bridge/malformed-4@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.native-json@1",
+            "sha256": "429aed3cfaba8ce28e40aa0dcaebee5a23f2efc28801d0eb8cfd6fbce6d4553c",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.bridge/malformed-5@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.native-json@1",
+            "sha256": "481fb03ae841a941b179966e73dc583e2445a4b5a0064f30a249f45147b593d4",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.bridge/malformed-6@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.native-json@1",
+            "sha256": "d8e672b458d7ae277fe98c1136f334f30fdb8c8bae89ce760c50bf2c7a8999c7",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.bridge/malformed-7@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.native-json@1",
+            "sha256": "75974200a2ec6a192dd7c16e76c644af4dfb542d1b362a8925d68e8cf1d10ffe",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.bridge/malformed-8@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.native-json@1",
+            "sha256": "2b6914be9beab05661e5cbf7698f4934e38f32eb1ea7e885cfca4b41bdbf36de",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.bridge/malformed-9@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.native-json@1",
+            "sha256": "e09ef73969c699078a08e740523502277436f39cadcaeeb16108fe3889faae94",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.bridge/malformed-10@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.native-json@1",
+            "sha256": "5708872462ed6a11859054244621725f2876ddd7b513c1cf08457a0194c7e4d9",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.bridge/malformed-11@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.native-json@1",
+            "sha256": "6f72a8187d9b758bbd74aa5183798e6882170051616ad664c939a0c2cd790d7c",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.bridge/malformed-12@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.native-json@1",
+            "sha256": "c2c4dc40d0fa74e577963caf660f32b66dc04661be49d8b208294ab83136a1ee",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.bridge/malformed-13@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.native-json@1",
+            "sha256": "a12a047c4df27ac5e64170d3ce5e50a5a954c16773633a5c6e9554267fac157b",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.bridge/malformed-14@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.native-json@1",
+            "sha256": "5024edb3a74976419ff4f490db2615d2ac0658148d3ad26f7eed596c58889e64",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.bridge/duplicate-key-last-value@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.native-json@1",
+            "sha256": "819d0ec5aa9e0049293618978c73ef784fada2f28819e68c18909ce153937342",
+            "batchSize": 2
+          }
+        ]
+      },
+      {
+        "id": "calling.bridge/reject-then-recover@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.native-json@1",
+            "sha256": "1bd630fa814363d9ed25e3bc10e004fefc8009b028b76436d0287aab4af7ca04",
+            "batchSize": 5
+          }
+        ]
+      },
+      {
+        "id": "calling.bridge/generated-structure-preservation@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.native-json@1",
+            "sha256": "f90e8af4b311375947c7f5dfc931683e6770c752ebfd4341ee3c3cbe01ad2c62",
+            "batchSize": 256
+          }
+        ]
+      }
+    ]
+  },
+  "execution": {
+    "original": "pending-admitted-source-provider-runtime-and-lease",
+    "library": "pending-admitted-build-and-lease",
+    "server": "not-authorized",
+    "engine": "NOT_ADMITTED"
+  },
+  "cliIntegration": "pending trusted catalog selection; arbitrary module paths are not admitted",
+  "sourceAnchors": {
+    "revision": "1054085650",
+    "sourceForm": "pretty",
+    "targets": [
+      {
+        "module": "WAWebVoipCallLinkUrl",
+        "rawSha256": "6703db47d9df8c54ee2b330628b352f8d6ff1127f9cf34d994c856c8bab247e0",
+        "sourceSha256": "23edc44b5dc223d5d3c3f2810ddc2ed91c4bbdadc5656093e5acb413f6305de5",
+        "variant": "primary",
+        "lines": 10
+      },
+      {
+        "module": "WAWebVoipJsonParserNative",
+        "rawSha256": "f5d08a3f5beb61a13efebc43b2209757c2c36e51f1c9497e950c2580414244b2",
+        "sourceSha256": "6d1f70b049f48b261a66afab3fb1a2d38e0cff876800d776cea1b40276c2da9c",
+        "variant": "primary",
+        "lines": 12
+      },
+      {
+        "module": "WAWebVoipCallStateUtils",
+        "rawSha256": "dfa168cb9fcaebcccdcadff078d8833f474d47588a92f310262c4b55efdb8728",
+        "sourceSha256": "71bc9d0ec267c4d21f356d1af2aa0db87f4778438acacf78ae3be54cb1f0f194",
+        "variant": "primary",
+        "lines": 35
+      },
+      {
+        "module": "WAWebVoipVideoStateUtils",
+        "rawSha256": "6e0929cba8e373004740d841e5b976c5dfc059cd2ba894566255a255316c0f7f",
+        "sourceSha256": "9add9631bd9ce7890c649866f3d97679e33c9855a5082c7b95b7365715f854be",
+        "variant": "primary",
+        "lines": 26
+      },
+      {
+        "module": "WAWebVoipIncomingSignalingFromHeap",
+        "rawSha256": "622b4ddb9c9c4ee1d5cf0c0927dcb5d9f3eb2d21135b6c0d5b6286b23f9827c4",
+        "sourceSha256": "76adbcee748d9399e2cb7554aa348d1f2dd603df4bd51eb8adae0d080f585aa7",
+        "variant": "primary",
+        "lines": 17
+      },
+      {
+        "module": "WAWebVoipWasmHeapBuffer",
+        "rawSha256": "771220bcbc850df930f9cafc7b347f12e69505f8fede1b5144d6140f96e019c9",
+        "sourceSha256": "746d7494647ca660cac0a049ddcb3de62de6dedf82f5e5692cf9237f57053f9f",
+        "variant": "primary",
+        "lines": 22
+      },
+      {
+        "module": "WAWebVoipWorkerHandler",
+        "rawSha256": "9507647a7bf8105260a9b5ef14f690ff4451863842a666c5632e7bd9d20435d9",
+        "sourceSha256": "feeb633f9c2fd900ea68e1ddfad28e31238e8aa48a3f472f8f2c13e59cd863cf",
+        "variant": "primary",
+        "lines": 344
+      },
+      {
+        "module": "WAWebVoipJsWorkerMessageHandler",
+        "rawSha256": "253e9f363fb6b5fba94f68bc01ff16223caddd61c7c6dd2f7e056c0c6ddb2204",
+        "sourceSha256": "2c191e53dbd390b1dc10c1a3cbb45db304117e32104bcaa9188195f4e36a6e37",
+        "variant": "primary",
+        "lines": 464
+      },
+      {
+        "module": "WAWebVoipCallOfferStanzaParser",
+        "rawSha256": "9d1a5d7056f907d062714043f22c929882da90e167e450f53ec875e3d584142c",
+        "sourceSha256": "921f850c84d9797d0e5d78c934508fafb93ce1f04f00b0fcc503785adf3bb4a2",
+        "variant": "primary",
+        "lines": 27
+      }
+    ],
+    "originalRawBytesIncluded": false,
+    "bootstrapProviderRuntimePin": null
+  },
+  "libraryPin": null,
+  "gateInventory": {
+    "scope": "boundaries",
+    "status": "full-scenario-incomplete",
+    "fullFiniteCardinality": null,
+    "sourceExactDependencyInventorySha256": "c152568329b4c15664bd441bdcf3aa8ec9809efbb3ce19819e0aec54469d9119",
+    "callerClosure": "not-analyzed",
+    "originalAssignmentRuns": 0,
+    "libraryGoAstClosure": null
+  }
+}

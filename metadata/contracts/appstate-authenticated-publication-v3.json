@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.app-state-authenticated-publication-v3",
+  "version": 2,
+  "title": "Authenticated app-state unit publication and cold-state conservation",
+  "file": "tests/appstate-authenticated-publication-v3.test.ts",
+  "contractFile": "contracts/appstate-authenticated-publication-v3.contract.ts",
+  "contractFactory": "authenticatedPublicationV3SuiteV2",
+  "contractSha256": "6ba42d98d7af3746f4a0ee53e4a5e6d6c1510a0ea36a25140ecf6ef44bdb56ec",
+  "testIds": [
+    "wa.app-state.authenticated-publication/two-mute-rows-snapshot@3",
+    "wa.app-state.authenticated-publication/two-mute-rows-patch@3",
+    "wa.app-state.authenticated-publication/snapshot-record-permutation@3",
+    "wa.app-state.authenticated-publication/patch-record-order-authentication@3",
+    "wa.app-state.authenticated-publication/second-value-mac-snapshot-recovery@3",
+    "wa.app-state.authenticated-publication/second-value-mac-patch-recovery@3",
+    "wa.app-state.authenticated-publication/second-ciphertext-stale-mac-snapshot-recovery@3",
+    "wa.app-state.authenticated-publication/second-ciphertext-stale-mac-patch-recovery@3",
+    "wa.app-state.authenticated-publication/second-index-mac-snapshot-recovery@3",
+    "wa.app-state.authenticated-publication/second-index-mac-patch-recovery@3",
+    "wa.app-state.authenticated-publication/lower-version-snapshot-publication-conservation@3",
+    "wa.app-state.authenticated-publication/lower-version-patch-publication-conservation@3"
+  ],
+  "operations": ["wa.app-state.authenticated-publication@3"],
+  "inputDomains": {
+    "collection": "regular_high",
+    "actionTypes": ["mute"],
+    "selectedChatRows": 2,
+    "selectedIndexMACs": 2,
+    "syntheticKeyIDs": 1,
+    "versions": ["0", "1", "2"],
+    "units": ["snapshot", "patch"],
+    "stepsPerCase": [1, 2, 3],
+    "recordOrders": "two fixed records, both established permutations",
+    "mutations": [
+      "second value MAC",
+      "second ciphertext with stale MAC",
+      "second index MAC with coherent global authentication"
+    ],
+    "recovery": "failed unit then original valid retry where applicable",
+    "lowerVersion": "conservation of version/hash/two selected MACs/two selected persistent mute rows; acceptance status remains observable"
+  },
+  "oracle": "Independent synthetic authenticated bytes and reference-model expected state/publication traces. Same executable assertions across observation-only implementations. Round trips and implementation agreement are not the oracle.",
+  "qualification": {
+    "executionEvidenceIncluded": false,
+    "currentWhatsApp": 0,
+    "serverAcceptance": false,
+    "formalProof": false,
+    "statementCoverage": null,
+    "branchCoverage": null
+  },
+  "gaps": [
+    "One authenticated unit at a time; whole-batch atomicity, other actions/collections/stores and concurrent publication remain outside this finite domain.",
+    "Unknown provider/bootstrap/storage faults must propagate as infrastructure errors, never be relabelled as protocol rejection.",
+    "Ciphertext padding/provider failures, key-unavailable recovery, storage commit faults, unbounded inputs and production transport/server eligibility remain open.",
+    "Suite metadata does not establish exhaustive gate/configuration assignment or qualify any source revision/runtime/library."
+  ],
+  "privacy": "Generic synthetic keys/JIDs/bytes and independent expectations only; no vendor source, private target pins, observed findings or account data."
+}

@@ -1,0 +1,595 @@
+{
+  "schemaVersion": 1,
+  "kind": "mex-family-coverage-and-backlog",
+  "family": "GraphQL, MEX, IQ and service requests",
+  "lane": "mex",
+  "date": "2026-11-16",
+  "totals": {
+    "suites": 11,
+    "tests": 583,
+    "authoredCases": 334,
+    "generatedProbeTests": 210,
+    "fieldRepetitionTests": 39,
+    "generatedInputsInsideBatchedTests": {
+      "utf8SingleBytes": 256,
+      "utf8TwoByte": 130,
+      "utf8ThreeByte": 48,
+      "utf8FourByte": 32,
+      "asciiCodeUnits": 128
+    },
+    "operations": 13,
+    "newOperations": 8,
+    "reusedAdmittedOperations": 5,
+    "note": "Tests are distinct assertions; batched tests carry several generated inputs. Context repetitions are counted per executed target below, never added to the test total."
+  },
+  "suites": [
+    {
+      "id": "wa.mex-x.fatal-select",
+      "version": 1,
+      "tests": 116,
+      "authored": 32,
+      "generated": 84,
+      "fieldRepetitions": 0,
+      "operations": ["wa.graphql.mex-fatal-error.select@1"],
+      "waBoundary": "admitted-caller-operations",
+      "contractSha256": "5fafad3a4d51936dba6918623ff31dcd8cbee56990f5c0d4d95db494d5e6574f",
+      "libraries": {
+        "baileys": {
+          "commit": "81345beb67ca3fb0eb79a2c20cd4ac24da517929",
+          "status": "binding-unavailable"
+        },
+        "zapo": {
+          "commit": "bceb268c846763a2cd0b494da830a54aacdc3818",
+          "status": "blocked-missing-generated-mex-module"
+        },
+        "hypermeow": {
+          "commit": "7852ff1c171870a1fe43ce366799a00385572fd9",
+          "status": "adapter-not-authored"
+        },
+        "whatsmeow": {
+          "commit": "2fc844fe169316190810ddc7983ce1ce53b99ab5",
+          "status": "adapter-not-authored"
+        }
+      }
+    },
+    {
+      "id": "wa.mex-x.iq-error",
+      "version": 1,
+      "tests": 85,
+      "authored": 46,
+      "generated": 0,
+      "fieldRepetitions": 39,
+      "operations": ["wa.graphql.caller-iq-response@1"],
+      "waBoundary": "admitted-caller-operations",
+      "contractSha256": "37f1a5c5d65e9ebd35fb3e7024e842e4eaee7ad206734b312a6fa65a8bb8c862",
+      "libraries": {
+        "baileys": {
+          "commit": "81345beb67ca3fb0eb79a2c20cd4ac24da517929",
+          "status": "adapter-authored-execution-pending-lease"
+        },
+        "zapo": {
+          "commit": "bceb268c846763a2cd0b494da830a54aacdc3818",
+          "status": "adapter-authored-execution-pending-lease"
+        },
+        "hypermeow": {
+          "commit": "7852ff1c171870a1fe43ce366799a00385572fd9",
+          "status": "adapter-not-authored"
+        },
+        "whatsmeow": {
+          "commit": "2fc844fe169316190810ddc7983ce1ce53b99ab5",
+          "status": "adapter-not-authored"
+        }
+      }
+    },
+    {
+      "id": "wa.mex-x.result-utf8",
+      "version": 1,
+      "tests": 83,
+      "authored": 24,
+      "generated": 59,
+      "fieldRepetitions": 0,
+      "operations": ["wa.graphql.caller-parser@1"],
+      "waBoundary": "admitted-caller-operations",
+      "contractSha256": "cdebd575053f0fe8294ba79a8c3433a607a2926616c1834d235a3139391a3437",
+      "libraries": {
+        "baileys": {
+          "commit": "81345beb67ca3fb0eb79a2c20cd4ac24da517929",
+          "status": "adapter-authored-execution-pending-lease"
+        },
+        "zapo": {
+          "commit": "bceb268c846763a2cd0b494da830a54aacdc3818",
+          "status": "binding-unavailable"
+        },
+        "hypermeow": {
+          "commit": "7852ff1c171870a1fe43ce366799a00385572fd9",
+          "status": "adapter-not-authored"
+        },
+        "whatsmeow": {
+          "commit": "2fc844fe169316190810ddc7983ce1ce53b99ab5",
+          "status": "adapter-not-authored"
+        }
+      }
+    },
+    {
+      "id": "wa.mex-x.payload-validate",
+      "version": 1,
+      "tests": 32,
+      "authored": 32,
+      "generated": 0,
+      "fieldRepetitions": 0,
+      "operations": ["wa.graphql.caller-response@1"],
+      "waBoundary": "admitted-caller-operations",
+      "contractSha256": "65c42b2a48aedb954edbc834f6fe93f4c2e9abf03dadc538c168d4d1d5cb1ce9",
+      "libraries": {
+        "baileys": {
+          "commit": "81345beb67ca3fb0eb79a2c20cd4ac24da517929",
+          "status": "adapter-authored-execution-pending-lease"
+        },
+        "zapo": {
+          "commit": "bceb268c846763a2cd0b494da830a54aacdc3818",
+          "status": "blocked-missing-generated-mex-module"
+        },
+        "hypermeow": {
+          "commit": "7852ff1c171870a1fe43ce366799a00385572fd9",
+          "status": "adapter-not-authored"
+        },
+        "whatsmeow": {
+          "commit": "2fc844fe169316190810ddc7983ce1ce53b99ab5",
+          "status": "adapter-not-authored"
+        }
+      }
+    },
+    {
+      "id": "wa.mex-x.variables-json",
+      "version": 1,
+      "tests": 44,
+      "authored": 28,
+      "generated": 16,
+      "fieldRepetitions": 0,
+      "operations": ["wa.graphql.caller-request@1"],
+      "waBoundary": "admitted-caller-operations",
+      "contractSha256": "adfa764f95d733adc0e6119569c92886a6e2d9cf2e7de36da56ba9d5cf30346f",
+      "libraries": {
+        "baileys": {
+          "commit": "81345beb67ca3fb0eb79a2c20cd4ac24da517929",
+          "status": "adapter-authored-execution-pending-lease"
+        },
+        "zapo": {
+          "commit": "bceb268c846763a2cd0b494da830a54aacdc3818",
+          "status": "blocked-missing-generated-mex-module"
+        },
+        "hypermeow": {
+          "commit": "7852ff1c171870a1fe43ce366799a00385572fd9",
+          "status": "adapter-not-authored"
+        },
+        "whatsmeow": {
+          "commit": "2fc844fe169316190810ddc7983ce1ce53b99ab5",
+          "status": "adapter-not-authored"
+        }
+      }
+    },
+    {
+      "id": "wa.mex-x.request-typed",
+      "version": 1,
+      "tests": 32,
+      "authored": 32,
+      "generated": 0,
+      "fieldRepetitions": 0,
+      "operations": ["wa.mex.request@1"],
+      "waBoundary": "new-operation",
+      "contractSha256": "ca804286c2fd56d288129c8a7242d19c534ed288153e255ee1b2d3a9aadca55b",
+      "libraries": {
+        "baileys": {
+          "commit": "81345beb67ca3fb0eb79a2c20cd4ac24da517929",
+          "status": "adapter-authored-execution-pending-lease"
+        },
+        "zapo": {
+          "commit": "bceb268c846763a2cd0b494da830a54aacdc3818",
+          "status": "blocked-missing-generated-mex-module"
+        },
+        "hypermeow": {
+          "commit": "7852ff1c171870a1fe43ce366799a00385572fd9",
+          "status": "adapter-not-authored"
+        },
+        "whatsmeow": {
+          "commit": "2fc844fe169316190810ddc7983ce1ce53b99ab5",
+          "status": "adapter-not-authored"
+        }
+      }
+    },
+    {
+      "id": "wa.mex-x.native-client",
+      "version": 1,
+      "tests": 64,
+      "authored": 34,
+      "generated": 30,
+      "fieldRepetitions": 0,
+      "operations": ["wa.mex.backoff-ms@1", "wa.mex.request-kind@1", "wa.iq.id-sequence@1"],
+      "waBoundary": "new-operation",
+      "contractSha256": "8d0cbe5e5a460223d5704a4011f916eabbb5cea9414f019c5d4c8adacf97e2de",
+      "libraries": {
+        "baileys": {
+          "commit": "81345beb67ca3fb0eb79a2c20cd4ac24da517929",
+          "status": "binding-unavailable"
+        },
+        "zapo": {
+          "commit": "bceb268c846763a2cd0b494da830a54aacdc3818",
+          "status": "binding-unavailable"
+        },
+        "hypermeow": {
+          "commit": "7852ff1c171870a1fe43ce366799a00385572fd9",
+          "status": "binding-unavailable"
+        },
+        "whatsmeow": {
+          "commit": "2fc844fe169316190810ddc7983ce1ce53b99ab5",
+          "status": "binding-unavailable"
+        }
+      }
+    },
+    {
+      "id": "wa.mex-x.response-outcome",
+      "version": 1,
+      "tests": 62,
+      "authored": 41,
+      "generated": 21,
+      "fieldRepetitions": 0,
+      "operations": ["wa.mex.response-outcome@1"],
+      "waBoundary": "new-operation",
+      "contractSha256": "67b5bdc123e3b19abc018594361bea9d231565c4cffb17d191495b21200254ea",
+      "libraries": {
+        "baileys": {
+          "commit": "81345beb67ca3fb0eb79a2c20cd4ac24da517929",
+          "status": "adapter-authored-execution-pending-lease"
+        },
+        "zapo": {
+          "commit": "bceb268c846763a2cd0b494da830a54aacdc3818",
+          "status": "blocked-missing-generated-mex-module"
+        },
+        "hypermeow": {
+          "commit": "7852ff1c171870a1fe43ce366799a00385572fd9",
+          "status": "adapter-not-authored"
+        },
+        "whatsmeow": {
+          "commit": "2fc844fe169316190810ddc7983ce1ce53b99ab5",
+          "status": "adapter-not-authored"
+        }
+      }
+    },
+    {
+      "id": "wa.mex-x.iq-structure",
+      "version": 1,
+      "tests": 22,
+      "authored": 22,
+      "generated": 0,
+      "fieldRepetitions": 0,
+      "operations": ["wa.iq.response-structure@1"],
+      "waBoundary": "new-operation",
+      "contractSha256": "99005d37516e0756a70ba1083cc8eb54d797a04b043680966b281e2d9e07e827",
+      "libraries": {
+        "baileys": {
+          "commit": "81345beb67ca3fb0eb79a2c20cd4ac24da517929",
+          "status": "adapter-authored-execution-pending-lease"
+        },
+        "zapo": {
+          "commit": "bceb268c846763a2cd0b494da830a54aacdc3818",
+          "status": "adapter-authored-execution-pending-lease"
+        },
+        "hypermeow": {
+          "commit": "7852ff1c171870a1fe43ce366799a00385572fd9",
+          "status": "adapter-not-authored"
+        },
+        "whatsmeow": {
+          "commit": "2fc844fe169316190810ddc7983ce1ce53b99ab5",
+          "status": "adapter-not-authored"
+        }
+      }
+    },
+    {
+      "id": "wa.mex-x.service-request",
+      "version": 1,
+      "tests": 27,
+      "authored": 27,
+      "generated": 0,
+      "fieldRepetitions": 0,
+      "operations": ["wa.mex.service-request@1"],
+      "waBoundary": "new-operation",
+      "contractSha256": "683d435e1875525532d4018846883d6af0a2c0065380fe97c1418dfc45302094",
+      "libraries": {
+        "baileys": {
+          "commit": "81345beb67ca3fb0eb79a2c20cd4ac24da517929",
+          "status": "binding-unavailable"
+        },
+        "zapo": {
+          "commit": "bceb268c846763a2cd0b494da830a54aacdc3818",
+          "status": "blocked-missing-generated-mex-module"
+        },
+        "hypermeow": {
+          "commit": "7852ff1c171870a1fe43ce366799a00385572fd9",
+          "status": "adapter-not-authored"
+        },
+        "whatsmeow": {
+          "commit": "2fc844fe169316190810ddc7983ce1ce53b99ab5",
+          "status": "adapter-not-authored"
+        }
+      }
+    },
+    {
+      "id": "wa.mex-x.retry-backoff",
+      "version": 1,
+      "tests": 16,
+      "authored": 16,
+      "generated": 0,
+      "fieldRepetitions": 0,
+      "operations": ["wa.mex.retry-backoff@1"],
+      "waBoundary": "new-operation",
+      "contractSha256": "99bff0cd01e77bb6d95c27f797ffb3de444b6d48da671f70a2de684cb87d76ea",
+      "libraries": {
+        "baileys": {
+          "commit": "81345beb67ca3fb0eb79a2c20cd4ac24da517929",
+          "status": "binding-unavailable"
+        },
+        "zapo": {
+          "commit": "bceb268c846763a2cd0b494da830a54aacdc3818",
+          "status": "binding-unavailable"
+        },
+        "hypermeow": {
+          "commit": "7852ff1c171870a1fe43ce366799a00385572fd9",
+          "status": "binding-unavailable"
+        },
+        "whatsmeow": {
+          "commit": "2fc844fe169316190810ddc7983ce1ce53b99ab5",
+          "status": "binding-unavailable"
+        }
+      }
+    }
+  ],
+  "gateInventory": {
+    "fatal-select": {
+      "roots": ["WAWebMexRelayEnvironment", "WAWebMexNativeClient"],
+      "closureModules": 101,
+      "missing": ["cr:6640", "cr:8712"],
+      "gates": [
+        "gkx:26258:boolean",
+        "gkx:26259:boolean",
+        "gkx:27245:boolean",
+        "gkx:28506:boolean",
+        "gkx:6446:boolean",
+        "gkx:9841:boolean",
+        "knobs:1600:unknown",
+        "knobs:2451:unknown",
+        "knobs:7544:unknown"
+      ],
+      "unresolved": {
+        "missing-module": 2,
+        "unresolved-bootstrap-provider": 1
+      },
+      "complete": false,
+      "totalAssignments": null
+    },
+    "iq-error+iq-structure": {
+      "roots": [
+        "WAParseIqResponse",
+        "WADeprecatedWapParser",
+        "WAParsableWapNode",
+        "WAWebMexRelayEnvironment"
+      ],
+      "closureModules": 99,
+      "missing": ["cr:6640", "cr:8712"],
+      "gates": [
+        "gkx:26258:boolean",
+        "gkx:26259:boolean",
+        "gkx:27245:boolean",
+        "gkx:28506:boolean",
+        "gkx:6446:boolean",
+        "gkx:9841:boolean",
+        "knobs:1600:unknown",
+        "knobs:2451:unknown",
+        "knobs:7544:unknown"
+      ],
+      "unresolved": {
+        "missing-module": 2,
+        "unresolved-bootstrap-provider": 1
+      },
+      "complete": false,
+      "totalAssignments": null
+    },
+    "result-utf8": {
+      "roots": ["WAWebMexRelayEnvironment", "WADeprecatedWapParser", "WAParsableWapNode"],
+      "closureModules": 99,
+      "missing": ["cr:6640", "cr:8712"],
+      "gates": [
+        "gkx:26258:boolean",
+        "gkx:26259:boolean",
+        "gkx:27245:boolean",
+        "gkx:28506:boolean",
+        "gkx:6446:boolean",
+        "gkx:9841:boolean",
+        "knobs:1600:unknown",
+        "knobs:2451:unknown",
+        "knobs:7544:unknown"
+      ],
+      "unresolved": {
+        "missing-module": 2,
+        "unresolved-bootstrap-provider": 1
+      },
+      "complete": false,
+      "totalAssignments": null
+    },
+    "payload-validate+native-client": {
+      "roots": ["WAWebMexNativeClient", "WAWap"],
+      "closureModules": 101,
+      "missing": ["cr:6640", "cr:8712"],
+      "gates": [
+        "gkx:26258:boolean",
+        "gkx:26259:boolean",
+        "gkx:27245:boolean",
+        "gkx:28506:boolean",
+        "gkx:6446:boolean",
+        "gkx:9841:boolean",
+        "knobs:1600:unknown",
+        "knobs:2451:unknown",
+        "knobs:7544:unknown"
+      ],
+      "unresolved": {
+        "missing-module": 2,
+        "unresolved-bootstrap-provider": 1
+      },
+      "complete": false,
+      "totalAssignments": null
+    },
+    "variables-json+request-typed": {
+      "roots": ["WAWebMexRelayEnvironment", "WABinary", "WAWap", "WAWebMexNativeClient"],
+      "closureModules": 101,
+      "missing": ["cr:6640", "cr:8712"],
+      "gates": [
+        "gkx:26258:boolean",
+        "gkx:26259:boolean",
+        "gkx:27245:boolean",
+        "gkx:28506:boolean",
+        "gkx:6446:boolean",
+        "gkx:9841:boolean",
+        "knobs:1600:unknown",
+        "knobs:2451:unknown",
+        "knobs:7544:unknown"
+      ],
+      "unresolved": {
+        "missing-module": 2,
+        "unresolved-bootstrap-provider": 1
+      },
+      "complete": false,
+      "totalAssignments": null
+    },
+    "response-outcome": {
+      "roots": [
+        "WAWebMexNativeClient",
+        "WAWebMexRelayEnvironment",
+        "WAParseIqResponse",
+        "WAWebMexLogging",
+        "WAWebBackendErrors"
+      ],
+      "closureModules": 101,
+      "missing": ["cr:6640", "cr:8712"],
+      "gates": [
+        "gkx:26258:boolean",
+        "gkx:26259:boolean",
+        "gkx:27245:boolean",
+        "gkx:28506:boolean",
+        "gkx:6446:boolean",
+        "gkx:9841:boolean",
+        "knobs:1600:unknown",
+        "knobs:2451:unknown",
+        "knobs:7544:unknown"
+      ],
+      "unresolved": {
+        "missing-module": 2,
+        "unresolved-bootstrap-provider": 1
+      },
+      "complete": false,
+      "totalAssignments": null
+    },
+    "service-request": {
+      "roots": [
+        "WAWebMexJoinNewsletterJob",
+        "WAWebMexLeaveNewsletterJob",
+        "WAWebMexDeleteNewsletterJob",
+        "WAWebMexFetchNewsletterAdminInfoJob",
+        "WAWebMexFetchGroupInviteCodeJob",
+        "WAWebMexFetchGroupIsInternalJob",
+        "WAWebMexCreateInviteCodeJob",
+        "WAWebMexFetchPlaintextLinkPreviewJob",
+        "WAWebMexGetPrivacyList",
+        "WAWebMexGetUsernameJob"
+      ],
+      "closureModules": 398,
+      "missing": [
+        "AnalyticsCoreData",
+        "BootloaderConfig",
+        "CometPersistQueryParams",
+        "CookieCoreConfig",
+        "CookieCoreLoggingConfig",
+        "CookieDomain",
+        "CurrentUserInitialData",
+        "GetAsyncParamsExtraData",
+        "InitialCookieConsent",
+        "JSErrorLoggingConfig",
+        "LSD",
+        "ServerNonce",
+        "ServerTimeData",
+        "SiteData",
+        "SprinkleConfig",
+        "UriNeedRawQuerySVConfig",
+        "WebConnectionClassServerGuess",
+        "ZeroCategoryHeader",
+        "cr:1078",
+        "cr:1080",
+        "cr:1126",
+        "cr:16728",
+        "cr:310",
+        "cr:34987",
+        "cr:3725",
+        "cr:38444",
+        "cr:4344",
+        "cr:6640",
+        "cr:8712",
+        "cr:8958",
+        "cr:8959",
+        "cr:8960"
+      ],
+      "gates": [
+        "abprops:blue_education_enabled:unknown",
+        "abprops:blue_enabled:unknown",
+        "abprops:blue_profile_locked_ui_enabled:unknown",
+        "abprops:community_announcement_group_size_limit:unknown",
+        "abprops:drop_last_name:unknown",
+        "abprops:graphql_locale_remapping:unknown",
+        "abprops:group_size_limit:unknown",
+        "abprops:group_suspend_v2_enabled:unknown",
+        "abprops:is_meta_employee_or_internal_tester:unknown",
+        "abprops:pnh_cag_disable_reactions_group_size:unknown",
+        "abprops:remove_pn_dependencies:unknown",
+        "abprops:smb_rambutan_enabled:unknown",
+        "abprops:web_memlab_fixes_4:unknown",
+        "abprops:web_multi_skin_toned_emoji_picker:unknown",
+        "gkx:10314:boolean",
+        "gkx:16539:boolean",
+        "gkx:26256:boolean",
+        "gkx:26258:boolean",
+        "gkx:26259:boolean",
+        "gkx:4112:boolean",
+        "gkx:8292:boolean",
+        "gkx:9841:boolean",
+        "knobs:1500:unknown",
+        "knobs:1600:unknown",
+        "knobs:1636:unknown",
+        "knobs:7189:unknown",
+        "knobs:7296:unknown"
+      ],
+      "unresolved": {
+        "work-budget": 1,
+        "missing-module": 3,
+        "unrecognized-gate-provider": 5,
+        "unresolved-bootstrap-provider": 1
+      },
+      "complete": false,
+      "totalAssignments": null
+    },
+    "retry-backoff": {
+      "roots": ["WAWebNewsletterRpcUtils", "WAExponentialBackoff", "WABackoff", "WARetryPromise"],
+      "closureModules": 24,
+      "missing": ["cr:6640"],
+      "gates": [],
+      "unresolved": {
+        "missing-module": 1
+      },
+      "complete": false,
+      "totalAssignments": null
+    }
+  },
+  "qualification": {
+    "serverAcceptance": false,
+    "wholeClientOrLibraryCompliance": false,
+    "gateDomainClosed": false,
+    "formalProof": false,
+    "percentOfClientCovered": null
+  }
+}

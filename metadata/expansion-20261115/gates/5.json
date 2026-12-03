@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "library.config.props-dictionary-expansion-v1",
+  "version": 1,
+  "file": "tests/expansion-20261115-gates.test.ts",
+  "contractFile": "contracts/expansion-20261115/gates/gates.contract.ts",
+  "contractSha256": "9f64d74b60db06d90f85183bd8688a076f9266d4ec64c1985ac29e0e7855f69d",
+  "testIds": [
+    "config.library/reducer-0-false-false@1",
+    "config.library/reducer-0-false-true@1",
+    "config.library/reducer-0-true-false@1",
+    "config.library/reducer-0-true-true@1",
+    "config.library/reducer-1-false-false@1",
+    "config.library/reducer-1-false-true@1",
+    "config.library/reducer-1-true-false@1",
+    "config.library/reducer-1-true-true@1",
+    "config.library/reducer-2-false-false@1",
+    "config.library/reducer-2-false-true@1",
+    "config.library/reducer-2-true-false@1",
+    "config.library/reducer-2-true-true@1",
+    "config.library/reducer-3-false-false@1",
+    "config.library/reducer-3-false-true@1",
+    "config.library/reducer-3-true-false@1",
+    "config.library/reducer-3-true-true@1",
+    "config.library/reducer-4-false-false@1",
+    "config.library/reducer-4-false-true@1",
+    "config.library/reducer-4-true-false@1",
+    "config.library/reducer-4-true-true@1",
+    "config.library/reducer-5-false-false@1",
+    "config.library/reducer-5-false-true@1",
+    "config.library/reducer-5-true-false@1",
+    "config.library/reducer-5-true-true@1",
+    "config.library/reducer-6-false-false@1",
+    "config.library/reducer-6-false-true@1",
+    "config.library/reducer-6-true-false@1",
+    "config.library/reducer-6-true-true@1",
+    "config.library/cache-lifetime-0@1",
+    "config.library/cache-lifetime-1@1",
+    "config.library/cache-lifetime-2@1",
+    "config.library/cache-lifetime-3@1",
+    "config.library/cache-lifetime-4@1",
+    "config.library/cache-lifetime-5@1"
+  ],
+  "operations": ["library.config.props-dictionary@1", "library.config.props-cache-lifetime@1"],
+  "family": "library",
+  "inputModel": {
+    "obligations": 2,
+    "generatedProduct": 34,
+    "literalCases": 0
+  },
+  "source": {
+    "repository": "https://github.com/WhiskeySockets/Baileys",
+    "commit": "81345beb67ca3fb0eb79a2c20cd4ac24da517929",
+    "archiveSha256": "61c208f1961dda87f07751d9e51971ca8b9b34a4236b1e7b4829a59ef24f5241",
+    "file": "src/WABinary/generic-utils.ts",
+    "sourceSha256": "aece0dfe050a15347164243e361eb6dca77aa00770c9abbf400a5fd41e6e5e18",
+    "entry": "reduceBinaryNodeToDictionary",
+    "lines": {
+      "reducer": [73, 88],
+      "getBinaryNodeChildren": [9, 29]
+    },
+    "caller": "src/Socket/chats.ts:fetchProps",
+    "gateInventory": {
+      "status": "blocked",
+      "reason": "Full package + Boom + WAProto import/initialization and dependency/runtime compiler custody require admission; no empty-gate or whole-package claim"
+    },
+    "runtime": "not-executed"
+  },
+  "inventory": {
+    "status": "blocked",
+    "reason": "Full package + Boom + WAProto import/initialization and dependency/runtime compiler custody require admission; no empty-gate or whole-package claim"
+  },
+  "coverage": {
+    "serverAssignmentsObserved": false,
+    "originalGateDomainsClosed": false,
+    "fullQualification": 0,
+    "temporalModel": "fixed before-read, duplicate, empty-update, replace and replay checkpoints; arbitrary schedules excluded",
+    "exclusions": [
+      "full browser bootstrap",
+      "main/worker propagation",
+      "account switch and persistence restart",
+      "server/cohort assignments",
+      "exposure delivery",
+      "arbitrary numeric/string/temporal domains",
+      "formal/security proof"
+    ],
+    "authoredTestIds": 34,
+    "obligations": 2,
+    "generatedProduct": 34,
+    "literalCases": 0,
+    "originalExecutions": 0,
+    "libraryExecutions": 0,
+    "contextRepetitions": 0,
+    "branchCoverage": null,
+    "statementCoverage": null,
+    "executionEvidenceIncluded": false
+  },
+  "backlog": [
+    "saved public Git commit/controller/CLI catalog admission",
+    "sandbox lease and physical receipts",
+    "unknown provider/bootstrap/variant/gate closure",
+    "lifetime transitions outside the fixed model"
+  ],
+  "oracle": "Literal rules or independent arithmetic/first-write/clamp/URL model; not related-library roundtrip or adapter-provided expectations"
+}

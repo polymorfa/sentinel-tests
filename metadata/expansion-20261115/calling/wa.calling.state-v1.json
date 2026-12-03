@@ -1,0 +1,694 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.calling.state-v1",
+  "version": 1,
+  "file": "tests/expansion-20261115-calling.test.ts",
+  "contractFile": "contracts/expansion-20261115/calling/contract.ts",
+  "contractSha256": "a3da733110b264ebe57041d7602eb012fe9c8266f8b938650516a0ad8a40d2d0",
+  "testIds": [
+    "calling.state/truth-table-0@1",
+    "calling.state/truth-table-1@1",
+    "calling.state/truth-table-2@1",
+    "calling.state/truth-table-3@1",
+    "calling.state/truth-table-4@1",
+    "calling.state/truth-table-5@1",
+    "calling.state/truth-table-6@1",
+    "calling.state/truth-table-7@1",
+    "calling.state/truth-table-8@1",
+    "calling.state/truth-table-9@1",
+    "calling.state/truth-table-10@1",
+    "calling.state/truth-table-11@1",
+    "calling.state/truth-table-12@1",
+    "calling.state/truth-table-13@1",
+    "calling.state/truth-table-14@1",
+    "calling.state/truth-table-15@1",
+    "calling.state/truth-table-16@1",
+    "calling.state/truth-table-17@1",
+    "calling.state/truth-table-18@1",
+    "calling.state/truth-table-19@1",
+    "calling.state/truth-table-20@1",
+    "calling.state/truth-table-21@1",
+    "calling.video/truth-table-0@1",
+    "calling.video/truth-table-1@1",
+    "calling.video/truth-table-2@1",
+    "calling.video/truth-table-3@1",
+    "calling.video/truth-table-4@1",
+    "calling.video/truth-table-5@1",
+    "calling.video/truth-table-6@1",
+    "calling.video/truth-table-7@1",
+    "calling.video/truth-table-8@1",
+    "calling.video/truth-table-9@1",
+    "calling.video/truth-table-10@1",
+    "calling.video/truth-table-11@1",
+    "calling.video/truth-table-12@1",
+    "calling.video/truth-table-13@1",
+    "calling.video/truth-table-14@1",
+    "calling.video/truth-table-15@1",
+    "calling.video/truth-table-16@1",
+    "calling.video/truth-table-17@1",
+    "calling.video/truth-table-18@1",
+    "calling.video/initial-false-false@1",
+    "calling.video/initial-false-true@1",
+    "calling.video/initial-true-false@1",
+    "calling.video/initial-true-true@1",
+    "calling.state/all-ordered-pairs-role-reversal@1",
+    "calling.state/classify-trace-outgoing@1",
+    "calling.state/classify-trace-incoming@1",
+    "calling.state/classify-trace-reject@1",
+    "calling.state/classify-trace-timeout@1",
+    "calling.state/classify-trace-rejoin@1",
+    "calling.state/classify-trace-screen@1"
+  ],
+  "operations": [
+    "wa.calling.state-predicates@1",
+    "wa.calling.video-predicates@1",
+    "wa.calling.initial-video@1"
+  ],
+  "qualification": "source-characterization-only",
+  "gaps": [
+    "No actual original or library execution until admitted sandbox, exact source/provider/runtime pins and runtime lease exist.",
+    "Predicates classify supplied states; timelines do not execute a call state machine or establish valid network transitions.",
+    "Source-exact offer parsing depends on original JID/parser/provider closure. Missing closure is infrastructure, never a null observation.",
+    "C1/C3 engine, matching WASM/glue/imports, sixteen workers, browser realms, codecs, devices and media delivery remain unqualified.",
+    "Full caller/bootstrap/gate/provider closure and unknown or unbounded assignment domains remain open; no observed server/cohort claim.",
+    "Native stanza construction is library-only characterization; no server/peer acceptance, signaling transport or library lifecycle claim."
+  ],
+  "properties": [
+    "Exact original leaf characterization or explicitly library-only native API outputs",
+    "Strict role booleans and absent/null/zero distinctions",
+    "Deterministic full declared finite input products; no whole-program or gate completeness claim"
+  ],
+  "inputDomains": {
+    "seed": 1427985,
+    "obligations": [
+      {
+        "id": "calling.state/truth-table-0@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.state-predicates@1",
+            "sha256": "c3d5794cedd6f1b3bba181753778bfa9475e8fe340b39200f65f398402350ceb",
+            "batchSize": 6
+          }
+        ]
+      },
+      {
+        "id": "calling.state/truth-table-1@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.state-predicates@1",
+            "sha256": "a2a8c1a6f05544d6fea72f116f818b4505fbbb0f5c97d5c369f64cd13940bb88",
+            "batchSize": 6
+          }
+        ]
+      },
+      {
+        "id": "calling.state/truth-table-2@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.state-predicates@1",
+            "sha256": "a88408c1533b5d8f8b4858c871b24a9272ac5a12a297e952395b551ca25b5a75",
+            "batchSize": 6
+          }
+        ]
+      },
+      {
+        "id": "calling.state/truth-table-3@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.state-predicates@1",
+            "sha256": "225970b8038e7a2ead3acda99bc58fef407ae2bdbf08e1a88712db20e6266a7b",
+            "batchSize": 6
+          }
+        ]
+      },
+      {
+        "id": "calling.state/truth-table-4@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.state-predicates@1",
+            "sha256": "8c1c390ae7e79d05fbbade089bcd8ff4dca2b9072a9832ab826b2b1559114ce0",
+            "batchSize": 6
+          }
+        ]
+      },
+      {
+        "id": "calling.state/truth-table-5@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.state-predicates@1",
+            "sha256": "a66181a68853cc4f4d9bd0e6e333ff469d0a432c318f93339b0885594a3b092e",
+            "batchSize": 6
+          }
+        ]
+      },
+      {
+        "id": "calling.state/truth-table-6@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.state-predicates@1",
+            "sha256": "3cf645cf0dfb4f401ff9987a49361880c1d31f617d26750bb260c38d734b7caa",
+            "batchSize": 6
+          }
+        ]
+      },
+      {
+        "id": "calling.state/truth-table-7@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.state-predicates@1",
+            "sha256": "a572ecc84c411680d82a24cd8781d91fbe01ca41f1c1d967e32df199d4ab4aee",
+            "batchSize": 6
+          }
+        ]
+      },
+      {
+        "id": "calling.state/truth-table-8@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.state-predicates@1",
+            "sha256": "e1c6a27a044e944f768b478abb1a9daa217b171a137f33cb5f796532696bbd3d",
+            "batchSize": 6
+          }
+        ]
+      },
+      {
+        "id": "calling.state/truth-table-9@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.state-predicates@1",
+            "sha256": "9a374a936b2021c6c56f3f753ef484ed81d6ca62da709d83b39242901f8a604f",
+            "batchSize": 6
+          }
+        ]
+      },
+      {
+        "id": "calling.state/truth-table-10@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.state-predicates@1",
+            "sha256": "50aa0858fec4e9e41656f8af0dab2d11ba02cf031b5d920087d6c6f5814f2fae",
+            "batchSize": 6
+          }
+        ]
+      },
+      {
+        "id": "calling.state/truth-table-11@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.state-predicates@1",
+            "sha256": "fa6310a1d2a68dbd77b54a84056d72b0df061eb17f5f1b8422ec1eadf75a99e8",
+            "batchSize": 6
+          }
+        ]
+      },
+      {
+        "id": "calling.state/truth-table-12@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.state-predicates@1",
+            "sha256": "e2030b6207c099f40cc44d938ca6308f1daa5a6aa86e4493275635eb8cfeb466",
+            "batchSize": 6
+          }
+        ]
+      },
+      {
+        "id": "calling.state/truth-table-13@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.state-predicates@1",
+            "sha256": "e89ac73b6d8e95825178ea55572a5351716289ef2df9b52755e16b431eb0170c",
+            "batchSize": 6
+          }
+        ]
+      },
+      {
+        "id": "calling.state/truth-table-14@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.state-predicates@1",
+            "sha256": "e41b6008a381e2c928de409808ecbfecc0b1a7b3dbacff3d7bc1c5cf1cf098a1",
+            "batchSize": 6
+          }
+        ]
+      },
+      {
+        "id": "calling.state/truth-table-15@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.state-predicates@1",
+            "sha256": "7a6df52ebc67cdd851f594a3c29e6bd33d0193d2da3932a3faf9a72c0b754532",
+            "batchSize": 6
+          }
+        ]
+      },
+      {
+        "id": "calling.state/truth-table-16@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.state-predicates@1",
+            "sha256": "470ed51c7b5d4da1bd6ee8e0e3750bec6aebca557bbc6344d42f9b68db6b89af",
+            "batchSize": 6
+          }
+        ]
+      },
+      {
+        "id": "calling.state/truth-table-17@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.state-predicates@1",
+            "sha256": "da93bf00757c2cc3d4041bc91e72c25783258127c1de9ea1b0048eefb936d098",
+            "batchSize": 6
+          }
+        ]
+      },
+      {
+        "id": "calling.state/truth-table-18@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.state-predicates@1",
+            "sha256": "7f531bbadc5c8990edfea415ed682630b549dd5faf409f28c9c58657cc992f05",
+            "batchSize": 6
+          }
+        ]
+      },
+      {
+        "id": "calling.state/truth-table-19@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.state-predicates@1",
+            "sha256": "0b4a6dd77e8c918386f6301d1fb49124f8ee549ab7f3b81f58b3519ac92c03b5",
+            "batchSize": 6
+          }
+        ]
+      },
+      {
+        "id": "calling.state/truth-table-20@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.state-predicates@1",
+            "sha256": "200a6be0b4538e4141401eb74d79902419ea9917a582625306fcd559fe6d97e0",
+            "batchSize": 6
+          }
+        ]
+      },
+      {
+        "id": "calling.state/truth-table-21@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.state-predicates@1",
+            "sha256": "b421ef1faba933c3ada800200a1723db96fe4f15a2a53197c25583c1e59c21ff",
+            "batchSize": 6
+          }
+        ]
+      },
+      {
+        "id": "calling.video/truth-table-0@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.video-predicates@1",
+            "sha256": "0029e74849ad0e21609b74216cc93409ffd05456ae5fd7a40aeff6fbdeef6ae4",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.video/truth-table-1@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.video-predicates@1",
+            "sha256": "72e02473b3dafa4878d14a7d02aaf87bac93e2ffb726c82b7ca5af2fdc91133e",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.video/truth-table-2@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.video-predicates@1",
+            "sha256": "b9fc002cea9e56aedb5acd6ffd88b952073f51fafc1bfd1102a0ece286f3b768",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.video/truth-table-3@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.video-predicates@1",
+            "sha256": "b572b8225c3859ad9d49b1fb7e50a9718c50b5f3711312bdee5b9f0716e7aa1a",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.video/truth-table-4@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.video-predicates@1",
+            "sha256": "afaf12cb8b6663181ecae73e4aafeb6ed9d82437b0572849052c923ce77b3eaa",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.video/truth-table-5@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.video-predicates@1",
+            "sha256": "82245ac75d482b229eca0ec0064af02dcc760168af4c5ffd2857f024c1be61e6",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.video/truth-table-6@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.video-predicates@1",
+            "sha256": "68a049aa65c421ca06c9e9decafd219086c84cea4671e8f225a565f89d19ea20",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.video/truth-table-7@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.video-predicates@1",
+            "sha256": "28507a4e4805a86a49c9e159a126a92ca4e996e7cdf47792792815a66c097c4e",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.video/truth-table-8@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.video-predicates@1",
+            "sha256": "ba1b0713d204ab485c034a12d5b7db2de5fb72e839d6bec69b190d222a3674b0",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.video/truth-table-9@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.video-predicates@1",
+            "sha256": "939276bc08cdae2b9a374eee9d90c8f53df1a410fb498f78d34d1a904b44b8cb",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.video/truth-table-10@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.video-predicates@1",
+            "sha256": "59863a0f6c5421b4800891ca96384131d333c5cd9995f38edc3a447496e935d1",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.video/truth-table-11@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.video-predicates@1",
+            "sha256": "84fad26376782a817010c3f0cd219ead8c8954f20e047a37801c5352052e0ef5",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.video/truth-table-12@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.video-predicates@1",
+            "sha256": "7fce5acc8118837455a598778a953320e7f6dd756b9fe3c9e2271ad7830a0325",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.video/truth-table-13@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.video-predicates@1",
+            "sha256": "d5ec154ffeec9bf2496ffc86fab5fc3dd636066fbb1f99b502bf15d80fbb2bdc",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.video/truth-table-14@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.video-predicates@1",
+            "sha256": "03edcac991ccafb08be8e22150f94f93607f9a03b00718346ab44898dd9c6e06",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.video/truth-table-15@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.video-predicates@1",
+            "sha256": "b28c08ff1fea5ca08efd804b2c79c02f70c61760e10e6025bfe2be68d29a2375",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.video/truth-table-16@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.video-predicates@1",
+            "sha256": "ddd2c5b4190327eb029a82a7a1d7c97af9fd756ddb4d58781676659436c4893b",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.video/truth-table-17@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.video-predicates@1",
+            "sha256": "84c835b6d14020cb383a4e40d5f655cfff2b501c7a21fd10bd1a75e42da8002f",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.video/truth-table-18@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.video-predicates@1",
+            "sha256": "40a856f66b21612e68e2e75f5c28d9c1b07f89283db2d150f8a0591c322b4e52",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.video/initial-false-false@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.initial-video@1",
+            "sha256": "13e4ded8678c01394cb574c3b502a579a622d7d6a76d846d029872626f4a6392",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.video/initial-false-true@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.initial-video@1",
+            "sha256": "86e378b5df22ef761f7b1fd6d09ff1359bd8f47da2edced31ef72e9af26bc096",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.video/initial-true-false@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.initial-video@1",
+            "sha256": "0ecf7ca73fcfebb131bcca56c3d36360fb36c3b58a5e8a56d864a6c6d25c6a42",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.video/initial-true-true@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.initial-video@1",
+            "sha256": "76c70ef6822df5aba7f375336e42f7bb4d46dadc8718e579dbe4ffb781e10b6d",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.state/all-ordered-pairs-role-reversal@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.state-predicates@1",
+            "sha256": "fb15fc8764bb7647f3d350a6867f37a554e9cb491340c22bb13cfe4f47ea6f4d",
+            "batchSize": 512
+          }
+        ]
+      },
+      {
+        "id": "calling.state/classify-trace-outgoing@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.state-predicates@1",
+            "sha256": "f75d5092495f439dd82ea3bb6e6cfa3f7d8639035bb8b298efc2d3adc203e590",
+            "batchSize": 7
+          }
+        ]
+      },
+      {
+        "id": "calling.state/classify-trace-incoming@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.state-predicates@1",
+            "sha256": "cbcfe1892ee29e79041542d4b14c44cb7d03054236b33cb8a6d47b044a82213b",
+            "batchSize": 7
+          }
+        ]
+      },
+      {
+        "id": "calling.state/classify-trace-reject@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.state-predicates@1",
+            "sha256": "4166d70a895ffcb5bfda4e851b9c4df39be815f9ef9b201ef07ddd6f42465976",
+            "batchSize": 5
+          }
+        ]
+      },
+      {
+        "id": "calling.state/classify-trace-timeout@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.state-predicates@1",
+            "sha256": "dc04e1687ff0eaa27322d53b01f49a60ff10c19cdbf798cd393e13f2bdfccd26",
+            "batchSize": 5
+          }
+        ]
+      },
+      {
+        "id": "calling.state/classify-trace-rejoin@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.state-predicates@1",
+            "sha256": "7479c2b067f064990bb029e46d39847cf3053e938bc9e8e605a9492ba68bbe90",
+            "batchSize": 5
+          }
+        ]
+      },
+      {
+        "id": "calling.state/classify-trace-screen@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.state-predicates@1",
+            "sha256": "a99d6a248d5d631a869e6a8bb35d892654ad1250d0b8c3ce148a7f11a87efbc5",
+            "batchSize": 6
+          }
+        ]
+      }
+    ]
+  },
+  "execution": {
+    "original": "pending-admitted-source-provider-runtime-and-lease",
+    "library": "pending-admitted-build-and-lease",
+    "server": "not-authorized",
+    "engine": "NOT_ADMITTED"
+  },
+  "cliIntegration": "pending trusted catalog selection; arbitrary module paths are not admitted",
+  "sourceAnchors": {
+    "revision": "1054085650",
+    "sourceForm": "pretty",
+    "targets": [
+      {
+        "module": "WAWebVoipCallLinkUrl",
+        "rawSha256": "6703db47d9df8c54ee2b330628b352f8d6ff1127f9cf34d994c856c8bab247e0",
+        "sourceSha256": "23edc44b5dc223d5d3c3f2810ddc2ed91c4bbdadc5656093e5acb413f6305de5",
+        "variant": "primary",
+        "lines": 10
+      },
+      {
+        "module": "WAWebVoipJsonParserNative",
+        "rawSha256": "f5d08a3f5beb61a13efebc43b2209757c2c36e51f1c9497e950c2580414244b2",
+        "sourceSha256": "6d1f70b049f48b261a66afab3fb1a2d38e0cff876800d776cea1b40276c2da9c",
+        "variant": "primary",
+        "lines": 12
+      },
+      {
+        "module": "WAWebVoipCallStateUtils",
+        "rawSha256": "dfa168cb9fcaebcccdcadff078d8833f474d47588a92f310262c4b55efdb8728",
+        "sourceSha256": "71bc9d0ec267c4d21f356d1af2aa0db87f4778438acacf78ae3be54cb1f0f194",
+        "variant": "primary",
+        "lines": 35
+      },
+      {
+        "module": "WAWebVoipVideoStateUtils",
+        "rawSha256": "6e0929cba8e373004740d841e5b976c5dfc059cd2ba894566255a255316c0f7f",
+        "sourceSha256": "9add9631bd9ce7890c649866f3d97679e33c9855a5082c7b95b7365715f854be",
+        "variant": "primary",
+        "lines": 26
+      },
+      {
+        "module": "WAWebVoipIncomingSignalingFromHeap",
+        "rawSha256": "622b4ddb9c9c4ee1d5cf0c0927dcb5d9f3eb2d21135b6c0d5b6286b23f9827c4",
+        "sourceSha256": "76adbcee748d9399e2cb7554aa348d1f2dd603df4bd51eb8adae0d080f585aa7",
+        "variant": "primary",
+        "lines": 17
+      },
+      {
+        "module": "WAWebVoipWasmHeapBuffer",
+        "rawSha256": "771220bcbc850df930f9cafc7b347f12e69505f8fede1b5144d6140f96e019c9",
+        "sourceSha256": "746d7494647ca660cac0a049ddcb3de62de6dedf82f5e5692cf9237f57053f9f",
+        "variant": "primary",
+        "lines": 22
+      },
+      {
+        "module": "WAWebVoipWorkerHandler",
+        "rawSha256": "9507647a7bf8105260a9b5ef14f690ff4451863842a666c5632e7bd9d20435d9",
+        "sourceSha256": "feeb633f9c2fd900ea68e1ddfad28e31238e8aa48a3f472f8f2c13e59cd863cf",
+        "variant": "primary",
+        "lines": 344
+      },
+      {
+        "module": "WAWebVoipJsWorkerMessageHandler",
+        "rawSha256": "253e9f363fb6b5fba94f68bc01ff16223caddd61c7c6dd2f7e056c0c6ddb2204",
+        "sourceSha256": "2c191e53dbd390b1dc10c1a3cbb45db304117e32104bcaa9188195f4e36a6e37",
+        "variant": "primary",
+        "lines": 464
+      },
+      {
+        "module": "WAWebVoipCallOfferStanzaParser",
+        "rawSha256": "9d1a5d7056f907d062714043f22c929882da90e167e450f53ec875e3d584142c",
+        "sourceSha256": "921f850c84d9797d0e5d78c934508fafb93ce1f04f00b0fcc503785adf3bb4a2",
+        "variant": "primary",
+        "lines": 27
+      }
+    ],
+    "originalRawBytesIncluded": false,
+    "bootstrapProviderRuntimePin": null
+  },
+  "libraryPin": null,
+  "gateInventory": {
+    "scope": "state",
+    "status": "full-scenario-incomplete",
+    "fullFiniteCardinality": null,
+    "sourceExactDependencyInventorySha256": "4847ec019706ab221d5988fc1340008c3d6d0514b19162e198753a21a39d9c40",
+    "callerClosure": "not-analyzed",
+    "originalAssignmentRuns": 0,
+    "libraryGoAstClosure": null
+  }
+}

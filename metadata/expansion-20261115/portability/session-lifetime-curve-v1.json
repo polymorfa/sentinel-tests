@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "file": "tests/expansion-20261115-portability.test.ts",
+  "lane": "expansion-20261115/portability",
+  "profile": "offline-stateless@1",
+  "protocol": "sentinel-subject-v2",
+  "id": "wa.portability.session-lifetime.curve-v1",
+  "version": 1,
+  "title": "Session lifetime of X25519 public/agreement under reuse, errors and budget",
+  "contractFile": "contracts/expansion-20261115/portability/session-lifetime-v1.contract.ts",
+  "contractSha256": "7a7ee8a85a0414cb2a5767e085114e648c8df06a91886c4d1d3c6263c4a37b3e",
+  "operations": ["wa.crypto.x25519-public@1", "wa.crypto.x25519-agreement@1"],
+  "testIds": [
+    "wa.portability.session-lifetime.curve/interleaved-order-0@1",
+    "wa.portability.session-lifetime.curve/interleaved-order-1@1",
+    "wa.portability.session-lifetime.curve/interleaved-order-2@1",
+    "wa.portability.session-lifetime.curve/interleaved-order-3@1",
+    "wa.portability.session-lifetime.curve/interleaved-order-4@1",
+    "wa.portability.session-lifetime.curve/interleaved-order-5@1",
+    "wa.portability.session-lifetime.curve/repeat-stability@1",
+    "wa.portability.session-lifetime.curve/full-64-invocations@1",
+    "wa.portability.session-lifetime.curve/recover-after-private-key-length-0@1",
+    "wa.portability.session-lifetime.curve/recover-after-private-key-length-31@1",
+    "wa.portability.session-lifetime.curve/recover-after-private-key-length-33@1",
+    "wa.portability.session-lifetime.curve/generated-pair-c0ffee25-0@1",
+    "wa.portability.session-lifetime.curve/generated-pair-c0ffee25-1@1",
+    "wa.portability.session-lifetime.curve/generated-pair-c0ffee25-2@1",
+    "wa.portability.session-lifetime.curve/generated-pair-c0ffee25-3@1",
+    "wa.portability.session-lifetime.curve/generated-pair-c0ffee25-4@1",
+    "wa.portability.session-lifetime.curve/generated-pair-c0ffee25-5@1",
+    "wa.portability.session-lifetime.curve/generated-pair-c0ffee25-6@1",
+    "wa.portability.session-lifetime.curve/generated-pair-c0ffee25-7@1",
+    "wa.portability.session-lifetime.curve/generated-pair-c0ffee25-8@1",
+    "wa.portability.session-lifetime.curve/generated-pair-c0ffee25-9@1",
+    "wa.portability.session-lifetime.curve/generated-pair-c0ffee25-10@1",
+    "wa.portability.session-lifetime.curve/generated-pair-c0ffee25-11@1"
+  ],
+  "properties": [
+    "Six seeded orders of RFC 7748 public/agreement/section-5.2 invocations match literal answers in one session.",
+    "Repeated identical invocations return identical literal answers.",
+    "Exactly 64 invocations succeed within one session.",
+    "Wrong-length private keys (0, 31, 33 bytes) are rejected as operation errors and the session then recovers.",
+    "Twelve seeded scalar pairs match OpenSSL public keys and shared secrets, and agreement commutes, in one session."
+  ],
+  "inputDomains": {
+    "orders": 6,
+    "orderSeed": "0xc0ffee25",
+    "literalSteps": 6,
+    "budgetInvocations": 64,
+    "wrongLengths": [0, 31, 33],
+    "generatedPairs": 12,
+    "pairSeed": "SHA-256(c0ffee25||pair||side)"
+  },
+  "oracleProvenance": {
+    "publishedKnownAnswers": [
+      "https://www.rfc-editor.org/rfc/rfc7748.html#section-5.2",
+      "https://www.rfc-editor.org/rfc/rfc7748.html#section-6.1"
+    ],
+    "generated": "OpenSSL/BoringSSL X25519 through node:crypto plus agreement commutativity",
+    "caveat": "A target whose X25519 also uses node:crypto shares that primitive provider for generated pairs; RFC literals stay independent."
+  },
+  "sourceContext": {
+    "whatsapp": {
+      "module": "WACryptoPrimitives",
+      "revision": "whatsapp-1054085650",
+      "file": "modules/WACryptoPrimitives.js",
+      "readableLines": {
+        "scalarMult provider selection on gkx 28506 else cr:8712": "50",
+        "keyPair on gkx 28506": "73",
+        "verify on gkx 6446": "87",
+        "sign path on gkx 6446 and 27245": "97"
+      }
+    }
+  },
+  "gateInventory": {
+    "whatsapp": [
+      {
+        "revision": "whatsapp-1054085650",
+        "roots": ["WACryptoCurve25519Dependencies", "WASignalKeys", "tweetnacl-fast"],
+        "modules": 49,
+        "missingDependencies": ["cr:6640", "cr:8712"],
+        "variantsPresent": ["WASignalKeys", "WATagsLogger", "WACryptoPrimitives"],
+        "gates": [
+          {
+            "kind": "gkx",
+            "key": "27245",
+            "valueType": "boolean",
+            "reads": 1,
+            "modules": ["WACryptoPrimitives"]
+          },
+          {
+            "kind": "gkx",
+            "key": "28506",
+            "valueType": "boolean",
+            "reads": 2,
+            "modules": ["WACryptoPrimitives"]
+          },
+          {
+            "kind": "gkx",
+            "key": "6446",
+            "valueType": "boolean",
+            "reads": 2,
+            "modules": ["WACryptoPrimitives"]
+          },
+          {
+            "kind": "knobs",
+            "key": "2451",
+            "valueType": "unknown",
+            "reads": 1,
+            "modules": ["decodeProtobuf"]
+          },
+          {
+            "kind": "knobs",
+            "key": "7544",
+            "valueType": "unknown",
+            "reads": 1,
+            "modules": ["decodeProtobuf"]
+          }
+        ],
+        "unresolved": [
+          {
+            "code": "work-budget",
+            "module": "tweetnacl-1.0.3-fast",
+            "line": null
+          }
+        ],
+        "complete": false,
+        "workBudget": {
+          "limit": 2000000,
+          "consumed": 1999985,
+          "exhausted": true
+        },
+        "analyzer": {
+          "version": 5,
+          "sourceSha256": "227dc637e157fb8708c4f58e3c7fd821d78fdff3fc3ad7ec48ff6b5818e54f82"
+        },
+        "digest": "513636a94bb07c81e5e1c13b3e5c25cd490adf820ec319f1adaec070e3649500",
+        "totalAssignments": null
+      },
+      {
+        "revision": "whatsapp-1054073855",
+        "roots": ["WACryptoCurve25519Dependencies", "WASignalKeys", "tweetnacl-fast"],
+        "modules": 49,
+        "missingDependencies": ["cr:6640", "cr:8712"],
+        "variantsPresent": ["WASignalKeys", "WATagsLogger", "WACryptoPrimitives"],
+        "gates": [
+          {
+            "kind": "gkx",
+            "key": "27245",
+            "valueType": "boolean",
+            "reads": 1,
+            "modules": ["WACryptoPrimitives"]
+          },
+          {
+            "kind": "gkx",
+            "key": "28506",
+            "valueType": "boolean",
+            "reads": 2,
+            "modules": ["WACryptoPrimitives"]
+          },
+          {
+            "kind": "gkx",
+            "key": "6446",
+            "valueType": "boolean",
+            "reads": 2,
+            "modules": ["WACryptoPrimitives"]
+          },
+          {
+            "kind": "knobs",
+            "key": "2451",
+            "valueType": "unknown",
+            "reads": 1,
+            "modules": ["decodeProtobuf"]
+          },
+          {
+            "kind": "knobs",
+            "key": "7544",
+            "valueType": "unknown",
+            "reads": 1,
+            "modules": ["decodeProtobuf"]
+          }
+        ],
+        "unresolved": [
+          {
+            "code": "work-budget",
+            "module": "tweetnacl-1.0.3-fast",
+            "line": null
+          }
+        ],
+        "complete": false,
+        "workBudget": {
+          "limit": 2000000,
+          "consumed": 1999985,
+          "exhausted": true
+        },
+        "analyzer": {
+          "version": 5,
+          "sourceSha256": "227dc637e157fb8708c4f58e3c7fd821d78fdff3fc3ad7ec48ff6b5818e54f82"
+        },
+        "digest": "513636a94bb07c81e5e1c13b3e5c25cd490adf820ec319f1adaec070e3649500",
+        "totalAssignments": null
+      }
+    ],
+    "note": "gkx 27245/28506/6446 and knobs 2451/7544 are read; cr:6640/cr:8712 are missing and the work budget is exhausted, so totalAssignments stays null. GKX domains need reviewed declarations; no observed server assignment."
+  },
+  "gaps": [
+    "Wrong-length policy follows the RFC 7748 fixed 32-byte definition; adapters with fixed-size native types report BindingUnavailable instead.",
+    "Generated scalars are pseudorandom samples, not an exhaustive scalar domain; no constant-time or security claim.",
+    "Low-order and noncanonical coordinates are covered by wa.critical-curve, not repeated here."
+  ],
+  "qualification": "authored-contract-obligations-not-execution-evidence"
+}

@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.mex-x.native-client",
+  "version": 1,
+  "title": "MEX native-client policies and IQ id lifetime",
+  "file": "tests/expansion-20261115-mex.test.ts",
+  "contractFile": "contracts/expansion-20261115/mex/native-client.contract.ts",
+  "contractSha256": "8d0cbe5e5a460223d5704a4011f916eabbb5cea9414f019c5d4c8adacf97e2de",
+  "operations": ["wa.mex.backoff-ms@1", "wa.mex.request-kind@1", "wa.iq.id-sequence@1"],
+  "testIds": [
+    "wa.mex-x.native-client/backoff-omitted@1",
+    "wa.mex-x.native-client/backoff-undefined@1",
+    "wa.mex-x.native-client/backoff-null@1",
+    "wa.mex-x.native-client/backoff-zero@1",
+    "wa.mex-x.native-client/backoff-negative-zero@1",
+    "wa.mex-x.native-client/backoff-one@1",
+    "wa.mex-x.native-client/backoff-half@1",
+    "wa.mex-x.native-client/backoff-sub-millisecond@1",
+    "wa.mex-x.native-client/backoff-one-millisecond@1",
+    "wa.mex-x.native-client/backoff-one-and-half@1",
+    "wa.mex-x.native-client/backoff-two-pow-43@1",
+    "wa.mex-x.native-client/backoff-tenth-microsecond@1",
+    "wa.mex-x.native-client/backoff-thirty@1",
+    "wa.mex-x.native-client/backoff-hour@1",
+    "wa.mex-x.native-client/backoff-fractional-day@1",
+    "wa.mex-x.native-client/backoff-min-subnormal@1",
+    "wa.mex-x.native-client/backoff-negative@1",
+    "wa.mex-x.native-client/backoff-negative-fraction@1",
+    "wa.mex-x.native-client/backoff-nan@1",
+    "wa.mex-x.native-client/backoff-infinity@1",
+    "wa.mex-x.native-client/backoff-negative-infinity@1",
+    "wa.mex-x.native-client/backoff-numeric-string@1",
+    "wa.mex-x.native-client/backoff-empty-string@1",
+    "wa.mex-x.native-client/backoff-string-zero@1",
+    "wa.mex-x.native-client/backoff-true@1",
+    "wa.mex-x.native-client/backoff-false@1",
+    "wa.mex-x.native-client/backoff-empty-array@1",
+    "wa.mex-x.native-client/backoff-singleton-array@1",
+    "wa.mex-x.native-client/backoff-object@1",
+    "wa.mex-x.native-client/request-kind-request-default-omitted@1",
+    "wa.mex-x.native-client/request-kind-request-default-null@1",
+    "wa.mex-x.native-client/request-kind-request-default-request@1",
+    "wa.mex-x.native-client/request-kind-request-default-fragment@1",
+    "wa.mex-x.native-client/request-kind-request-default-no-kind@1",
+    "wa.mex-x.native-client/request-kind-request-default-string@1",
+    "wa.mex-x.native-client/request-kind-fragment-default-omitted@1",
+    "wa.mex-x.native-client/request-kind-fragment-default-null@1",
+    "wa.mex-x.native-client/request-kind-fragment-default-request@1",
+    "wa.mex-x.native-client/request-kind-fragment-default-fragment@1",
+    "wa.mex-x.native-client/request-kind-fragment-default-no-kind@1",
+    "wa.mex-x.native-client/request-kind-fragment-default-string@1",
+    "wa.mex-x.native-client/request-kind-lowercase-default-omitted@1",
+    "wa.mex-x.native-client/request-kind-lowercase-default-null@1",
+    "wa.mex-x.native-client/request-kind-lowercase-default-request@1",
+    "wa.mex-x.native-client/request-kind-lowercase-default-fragment@1",
+    "wa.mex-x.native-client/request-kind-lowercase-default-no-kind@1",
+    "wa.mex-x.native-client/request-kind-lowercase-default-string@1",
+    "wa.mex-x.native-client/request-kind-null-default-omitted@1",
+    "wa.mex-x.native-client/request-kind-null-default-null@1",
+    "wa.mex-x.native-client/request-kind-null-default-request@1",
+    "wa.mex-x.native-client/request-kind-null-default-fragment@1",
+    "wa.mex-x.native-client/request-kind-null-default-no-kind@1",
+    "wa.mex-x.native-client/request-kind-null-default-string@1",
+    "wa.mex-x.native-client/request-kind-omitted-default-omitted@1",
+    "wa.mex-x.native-client/request-kind-omitted-default-null@1",
+    "wa.mex-x.native-client/request-kind-omitted-default-request@1",
+    "wa.mex-x.native-client/request-kind-omitted-default-fragment@1",
+    "wa.mex-x.native-client/request-kind-omitted-default-no-kind@1",
+    "wa.mex-x.native-client/request-kind-omitted-default-string@1",
+    "wa.mex-x.native-client/id-sequence-1@1",
+    "wa.mex-x.native-client/id-sequence-2@1",
+    "wa.mex-x.native-client/id-sequence-3@1",
+    "wa.mex-x.native-client/id-sequence-8@1",
+    "wa.mex-x.native-client/id-sequence-16@1"
+  ],
+  "properties": [
+    "Fatal-error backoff_sec maps to milliseconds only for positive finite numbers; zero, negatives, non-finite values and every non-number map to null without coercion.",
+    "A document is a Request only when its own kind is Request with no default, or its non-null default has kind Request; the default wins when both exist.",
+    "Rejections name the default kind when a non-null default exists, else the outer kind, using JSON.stringify text and an empty string for undefined.",
+    "IQ ids in one client lifetime share a fixed \"<uint16>.<uint16>-\" prefix and a decimal counter starting at 1 and incrementing by one."
+  ],
+  "gaps": [
+    "The id prefix values are random per lifetime; only their grammar and constancy are asserted.",
+    "Id lifetime across browser reload, worker realms and reconnect is not modeled by a fresh-lifetime operation.",
+    "Backoff policy consumers (retry schedulers) are not exercised.",
+    "Documents are synthetic objects; persisted Relay documents are covered by other operations."
+  ],
+  "inputDomains": {
+    "backoffValues": 29,
+    "documentKinds": 5,
+    "documentDefaults": 6,
+    "documentAssignments": 30,
+    "idCounts": [1, 2, 3, 8, 16]
+  },
+  "oracle": "Backoff: ECMAScript Number.isFinite/greater-than semantics with literal IEEE-754 products. Request kind: authored decision table with literal JSON.stringify texts. Id sequence: stated prefix/counter grammar. All three are source characterization of WAWebMexNativeClient and WAWap.generateId at 1052834804 and 1054085650 (both native-client variants); none is a server oracle.",
+  "waBoundary": "new-operation",
+  "caseAccounting": {
+    "tests": 64,
+    "groups": [
+      {
+        "prefix": "backoff-",
+        "class": "authored",
+        "tests": 29
+      },
+      {
+        "prefix": "request-kind-",
+        "class": "generated",
+        "tests": 30,
+        "note": "exhaustive 5x6 kind/default product"
+      },
+      {
+        "prefix": "id-sequence-",
+        "class": "authored",
+        "tests": 5
+      }
+    ],
+    "authored": 34,
+    "generated": 30,
+    "fieldRepetitions": 0,
+    "contextRepetitions": "separate per executed target; see coverage backlog"
+  },
+  "sourceIdentities": {
+    "characterizedRevisions": ["1052834804", "1054085650"],
+    "staticInventory": {
+      "revision": "1054085650",
+      "sourceForm": "cellar-pretty; raw SHA-256 recorded separately",
+      "roots": ["WAWebMexNativeClient", "WAWap"],
+      "rootRawSha256": {
+        "WAWebMexNativeClient": "0cfe8580e8adbd82c33762c51bae5a93b7a78f9abbc9a64d4bb412bf1c03c16d",
+        "WAWap": "921e49649534d11764f3af5545268b9116f685152a1362d42cb72dc636c49da6"
+      },
+      "closureModules": 101,
+      "missingModules": ["cr:6640", "cr:8712"],
+      "gateKeys": [
+        "gkx:26258:boolean",
+        "gkx:26259:boolean",
+        "gkx:27245:boolean",
+        "gkx:28506:boolean",
+        "gkx:6446:boolean",
+        "gkx:9841:boolean",
+        "knobs:1600:unknown",
+        "knobs:2451:unknown",
+        "knobs:7544:unknown"
+      ],
+      "unresolvedCodes": {
+        "missing-module": 2,
+        "unresolved-bootstrap-provider": 1
+      },
+      "complete": false,
+      "totalAssignments": null,
+      "analyzer": {
+        "version": 5,
+        "sourceSha256": "227dc637e157fb8708c4f58e3c7fd821d78fdff3fc3ad7ec48ff6b5818e54f82"
+      }
+    }
+  },
+  "referenceExecutionClass": "new-operation-context-not-yet-prepared",
+  "libraries": {
+    "baileys": {
+      "commit": "81345beb67ca3fb0eb79a2c20cd4ac24da517929",
+      "status": "binding-unavailable"
+    },
+    "zapo": {
+      "commit": "bceb268c846763a2cd0b494da830a54aacdc3818",
+      "status": "binding-unavailable"
+    },
+    "hypermeow": {
+      "commit": "7852ff1c171870a1fe43ce366799a00385572fd9",
+      "status": "binding-unavailable"
+    },
+    "whatsmeow": {
+      "commit": "2fc844fe169316190810ddc7983ce1ce53b99ab5",
+      "status": "binding-unavailable"
+    }
+  },
+  "qualification": {
+    "serverAcceptance": false,
+    "wholeClientOrLibraryCompliance": false,
+    "gateDomainClosed": false,
+    "formalProof": false,
+    "controlSubject": "authored-fixture reference model and 20 named mutations"
+  }
+}

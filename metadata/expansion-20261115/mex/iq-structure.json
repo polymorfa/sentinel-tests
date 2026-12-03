@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.mex-x.iq-structure",
+  "version": 1,
+  "title": "IQ response envelope structure",
+  "file": "tests/expansion-20261115-mex.test.ts",
+  "contractFile": "contracts/expansion-20261115/mex/iq-structure.contract.ts",
+  "contractSha256": "99005d37516e0756a70ba1083cc8eb54d797a04b043680966b281e2d9e07e827",
+  "operations": ["wa.iq.response-structure@1"],
+  "testIds": [
+    "wa.mex-x.iq-structure/content-null@1",
+    "wa.mex-x.iq-structure/content-bytes@1",
+    "wa.mex-x.iq-structure/content-empty-children@1",
+    "wa.mex-x.iq-structure/error-only@1",
+    "wa.mex-x.iq-structure/result-only@1",
+    "wa.mex-x.iq-structure/error-then-result@1",
+    "wa.mex-x.iq-structure/result-then-error@1",
+    "wa.mex-x.iq-structure/other-then-error@1",
+    "wa.mex-x.iq-structure/other-then-result@1",
+    "wa.mex-x.iq-structure/two-results-first-wins@1",
+    "wa.mex-x.iq-structure/result-with-children@1",
+    "wa.mex-x.iq-structure/result-without-content@1",
+    "wa.mex-x.iq-structure/result-empty-bytes@1",
+    "wa.mex-x.iq-structure/error-with-children-and-all-attrs@1",
+    "wa.mex-x.iq-structure/uppercase-error-tag-not-error@1",
+    "wa.mex-x.iq-structure/error-type-attribute-on-iq-ignored@1",
+    "wa.mex-x.iq-structure/iq-type-result-with-error-child@1",
+    "wa.mex-x.iq-structure/non-iq-root-tag@1",
+    "wa.mex-x.iq-structure/non-iq-root-without-result@1",
+    "wa.mex-x.iq-structure/nested-result-not-searched@1",
+    "wa.mex-x.iq-structure/attrs-unicode-text@1",
+    "wa.mex-x.iq-structure/result-after-many-siblings@1"
+  ],
+  "properties": [
+    "Only the first child decides the error path: an <error> first child yields the error envelope even when a <result> follows.",
+    "A later <error> child, the IQ type attribute and the root tag never select the error path.",
+    "The MEX parser selects the first direct <result> child; nested, missing or non-byte results reject with the source parsing reasons.",
+    "Error children may carry children; their attributes still decode as the envelope."
+  ],
+  "gaps": [
+    "Attribute values are strings; WapJid attributes and wire decoding are separate operations.",
+    "Custom error parsers (the deprecatedSendIqErrorParser path) are not modeled.",
+    "Error code/backoff parseInt breadth is covered by wa.mex-x.iq-error."
+  ],
+  "inputDomains": {
+    "structureCases": 22,
+    "maxChildren": 5,
+    "maxDepth": 3
+  },
+  "oracle": "Stated literal outcomes from WAParseIqResponse.parseIqResponse with the WAWebMexRelayEnvironment mexParser (WADeprecatedWapParser.parseOrThrow over WAParsableWapNode) at 1052834804 and 1054085650. Source characterization; no transport or server oracle.",
+  "waBoundary": "new-operation",
+  "caseAccounting": {
+    "tests": 22,
+    "groups": [
+      {
+        "prefix": "",
+        "class": "authored",
+        "tests": 22
+      }
+    ],
+    "authored": 22,
+    "generated": 0,
+    "fieldRepetitions": 0,
+    "contextRepetitions": "separate per executed target; see coverage backlog"
+  },
+  "sourceIdentities": {
+    "characterizedRevisions": ["1052834804", "1054085650"],
+    "staticInventory": {
+      "revision": "1054085650",
+      "sourceForm": "cellar-pretty; raw SHA-256 recorded separately",
+      "roots": [
+        "WAParseIqResponse",
+        "WADeprecatedWapParser",
+        "WAParsableWapNode",
+        "WAWebMexRelayEnvironment"
+      ],
+      "rootRawSha256": {
+        "WAParseIqResponse": "62f1566ff7b50739747800f3e12be35751969b93b6e2f2c2b6a702fae4316703",
+        "WADeprecatedWapParser": "c04ddc70edf679c6867284cefe47ea9e2adc4e64668b1aec12daaf3adba839af",
+        "WAParsableWapNode": "1c2e9ba9fabf92a027b2e8ced39a2cc7cc89cc107e6add73d90834a0bef868f3",
+        "WAWebMexRelayEnvironment": "f1537f9688702bb7d7728f520c0e3bb65aeedc71ad60371aa7f20a1e7372272a"
+      },
+      "closureModules": 99,
+      "missingModules": ["cr:6640", "cr:8712"],
+      "gateKeys": [
+        "gkx:26258:boolean",
+        "gkx:26259:boolean",
+        "gkx:27245:boolean",
+        "gkx:28506:boolean",
+        "gkx:6446:boolean",
+        "gkx:9841:boolean",
+        "knobs:1600:unknown",
+        "knobs:2451:unknown",
+        "knobs:7544:unknown"
+      ],
+      "unresolvedCodes": {
+        "missing-module": 2,
+        "unresolved-bootstrap-provider": 1
+      },
+      "complete": false,
+      "totalAssignments": null,
+      "analyzer": {
+        "version": 5,
+        "sourceSha256": "227dc637e157fb8708c4f58e3c7fd821d78fdff3fc3ad7ec48ff6b5818e54f82"
+      }
+    }
+  },
+  "referenceExecutionClass": "new-operation-context-not-yet-prepared",
+  "libraries": {
+    "baileys": {
+      "commit": "81345beb67ca3fb0eb79a2c20cd4ac24da517929",
+      "status": "adapter-authored-execution-pending-lease"
+    },
+    "zapo": {
+      "commit": "bceb268c846763a2cd0b494da830a54aacdc3818",
+      "status": "adapter-authored-execution-pending-lease"
+    },
+    "hypermeow": {
+      "commit": "7852ff1c171870a1fe43ce366799a00385572fd9",
+      "status": "adapter-not-authored"
+    },
+    "whatsmeow": {
+      "commit": "2fc844fe169316190810ddc7983ce1ce53b99ab5",
+      "status": "adapter-not-authored"
+    }
+  },
+  "qualification": {
+    "serverAcceptance": false,
+    "wholeClientOrLibraryCompliance": false,
+    "gateDomainClosed": false,
+    "formalProof": false,
+    "controlSubject": "authored-fixture reference model and 20 named mutations"
+  }
+}

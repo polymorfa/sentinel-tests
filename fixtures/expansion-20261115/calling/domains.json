@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "seed": 1427985,
+  "callStateValues": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15],
+  "videoStateValues": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 20],
+  "roles": [
+    false,
+    true,
+    null,
+    {
+      "$type": "absent"
+    },
+    0,
+    1
+  ],
+  "offerOptionFlags": ["video", "privacy", "capability", "deviceIdentity", "multiDevice"],
+  "acceptOptionFlags": ["video", "relay", "capability", "metadata", "rte", "voipSettings"],
+  "exhaustiveProducts": {
+    "offerFlags": 32,
+    "acceptFlagsTimesRateLists": 192,
+    "callStateOrderedPairs": 256
+  },
+  "limits": "Declared input model only; gates and native state machine are not qualified."
+}

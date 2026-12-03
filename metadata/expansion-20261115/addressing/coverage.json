@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "kind": "family-coverage-and-backlog",
+  "family": "addressing",
+  "title": "Identity, contacts, privacy and presence",
+  "date": "2026-11-16",
+  "goalAchieved": false,
+  "counting": {
+    "uniqueAuthoredTests": 189,
+    "literalKnownAnswerTests": 34,
+    "sourceCharacterizationTests": 47,
+    "generatedTests": 108,
+    "generatedProbes": 14425,
+    "totalProbes": 14797,
+    "contextRepetitions": 0,
+    "mutationControls": 13,
+    "note": "Tests are distinct assertion obligations. Probes are operation input items inside those tests. Context repetitions and executed cells appear only in receipts; none exist yet."
+  },
+  "suites": [
+    {
+      "id": "wa.identity.wid-v1",
+      "tests": 146,
+      "operations": [
+        "wa.identity.wid-parse@1",
+        "wa.identity.wid-canonical@1",
+        "wa.identity.user-normalize@1",
+        "wa.identity.same-account@1",
+        "wa.identity.classify@1",
+        "wa.identity.jid-encode@1",
+        "wa.identity.jid-validate@1",
+        "wa.identity.wid-intern@1",
+        "wa.identity.log-string@1",
+        "wa.identity.log-redact@1",
+        "wa.identity.msg-key-parse@1"
+      ]
+    },
+    {
+      "id": "wa.identity.presence-chatstate-v1",
+      "tests": 43,
+      "operations": [
+        "wa.chatstate.parse@1",
+        "wa.chatstate.build@1",
+        "wa.presence.parse@1",
+        "wa.presence.build@1"
+      ]
+    }
+  ],
+  "gates": {
+    "identity": "Static closure superset incomplete (unrecognized ABProps providers, dynamic keys, missing cr:6640). Synthetic Boolean model over gkx 9092, gkx 26258 and knob 7009 has 8 assignments, all authored; original domains unknown.",
+    "presence": "Static closure superset incomplete (missing cr:6640/cr:8712, ExecutionEnvironment bootstrap). WACryptoPrimitives and WAPromiseRetryLoop gates are reachable only through uncalled paths; one unassigned context.",
+    "totalAssignments": null
+  }
+}

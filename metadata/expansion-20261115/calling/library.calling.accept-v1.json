@@ -1,0 +1,2233 @@
+{
+  "schemaVersion": 1,
+  "id": "library.calling.accept-v1",
+  "version": 1,
+  "file": "tests/expansion-20261115-calling.test.ts",
+  "contractFile": "contracts/expansion-20261115/calling/contract.ts",
+  "contractSha256": "a3da733110b264ebe57041d7602eb012fe9c8266f8b938650516a0ad8a40d2d0",
+  "testIds": [
+    "calling.library/accept-options-0-rates-0@1",
+    "calling.library/accept-options-0-rates-1@1",
+    "calling.library/accept-options-0-rates-2@1",
+    "calling.library/accept-options-1-rates-0@1",
+    "calling.library/accept-options-1-rates-1@1",
+    "calling.library/accept-options-1-rates-2@1",
+    "calling.library/accept-options-2-rates-0@1",
+    "calling.library/accept-options-2-rates-1@1",
+    "calling.library/accept-options-2-rates-2@1",
+    "calling.library/accept-options-3-rates-0@1",
+    "calling.library/accept-options-3-rates-1@1",
+    "calling.library/accept-options-3-rates-2@1",
+    "calling.library/accept-options-4-rates-0@1",
+    "calling.library/accept-options-4-rates-1@1",
+    "calling.library/accept-options-4-rates-2@1",
+    "calling.library/accept-options-5-rates-0@1",
+    "calling.library/accept-options-5-rates-1@1",
+    "calling.library/accept-options-5-rates-2@1",
+    "calling.library/accept-options-6-rates-0@1",
+    "calling.library/accept-options-6-rates-1@1",
+    "calling.library/accept-options-6-rates-2@1",
+    "calling.library/accept-options-7-rates-0@1",
+    "calling.library/accept-options-7-rates-1@1",
+    "calling.library/accept-options-7-rates-2@1",
+    "calling.library/accept-options-8-rates-0@1",
+    "calling.library/accept-options-8-rates-1@1",
+    "calling.library/accept-options-8-rates-2@1",
+    "calling.library/accept-options-9-rates-0@1",
+    "calling.library/accept-options-9-rates-1@1",
+    "calling.library/accept-options-9-rates-2@1",
+    "calling.library/accept-options-10-rates-0@1",
+    "calling.library/accept-options-10-rates-1@1",
+    "calling.library/accept-options-10-rates-2@1",
+    "calling.library/accept-options-11-rates-0@1",
+    "calling.library/accept-options-11-rates-1@1",
+    "calling.library/accept-options-11-rates-2@1",
+    "calling.library/accept-options-12-rates-0@1",
+    "calling.library/accept-options-12-rates-1@1",
+    "calling.library/accept-options-12-rates-2@1",
+    "calling.library/accept-options-13-rates-0@1",
+    "calling.library/accept-options-13-rates-1@1",
+    "calling.library/accept-options-13-rates-2@1",
+    "calling.library/accept-options-14-rates-0@1",
+    "calling.library/accept-options-14-rates-1@1",
+    "calling.library/accept-options-14-rates-2@1",
+    "calling.library/accept-options-15-rates-0@1",
+    "calling.library/accept-options-15-rates-1@1",
+    "calling.library/accept-options-15-rates-2@1",
+    "calling.library/accept-options-16-rates-0@1",
+    "calling.library/accept-options-16-rates-1@1",
+    "calling.library/accept-options-16-rates-2@1",
+    "calling.library/accept-options-17-rates-0@1",
+    "calling.library/accept-options-17-rates-1@1",
+    "calling.library/accept-options-17-rates-2@1",
+    "calling.library/accept-options-18-rates-0@1",
+    "calling.library/accept-options-18-rates-1@1",
+    "calling.library/accept-options-18-rates-2@1",
+    "calling.library/accept-options-19-rates-0@1",
+    "calling.library/accept-options-19-rates-1@1",
+    "calling.library/accept-options-19-rates-2@1",
+    "calling.library/accept-options-20-rates-0@1",
+    "calling.library/accept-options-20-rates-1@1",
+    "calling.library/accept-options-20-rates-2@1",
+    "calling.library/accept-options-21-rates-0@1",
+    "calling.library/accept-options-21-rates-1@1",
+    "calling.library/accept-options-21-rates-2@1",
+    "calling.library/accept-options-22-rates-0@1",
+    "calling.library/accept-options-22-rates-1@1",
+    "calling.library/accept-options-22-rates-2@1",
+    "calling.library/accept-options-23-rates-0@1",
+    "calling.library/accept-options-23-rates-1@1",
+    "calling.library/accept-options-23-rates-2@1",
+    "calling.library/accept-options-24-rates-0@1",
+    "calling.library/accept-options-24-rates-1@1",
+    "calling.library/accept-options-24-rates-2@1",
+    "calling.library/accept-options-25-rates-0@1",
+    "calling.library/accept-options-25-rates-1@1",
+    "calling.library/accept-options-25-rates-2@1",
+    "calling.library/accept-options-26-rates-0@1",
+    "calling.library/accept-options-26-rates-1@1",
+    "calling.library/accept-options-26-rates-2@1",
+    "calling.library/accept-options-27-rates-0@1",
+    "calling.library/accept-options-27-rates-1@1",
+    "calling.library/accept-options-27-rates-2@1",
+    "calling.library/accept-options-28-rates-0@1",
+    "calling.library/accept-options-28-rates-1@1",
+    "calling.library/accept-options-28-rates-2@1",
+    "calling.library/accept-options-29-rates-0@1",
+    "calling.library/accept-options-29-rates-1@1",
+    "calling.library/accept-options-29-rates-2@1",
+    "calling.library/accept-options-30-rates-0@1",
+    "calling.library/accept-options-30-rates-1@1",
+    "calling.library/accept-options-30-rates-2@1",
+    "calling.library/accept-options-31-rates-0@1",
+    "calling.library/accept-options-31-rates-1@1",
+    "calling.library/accept-options-31-rates-2@1",
+    "calling.library/accept-options-32-rates-0@1",
+    "calling.library/accept-options-32-rates-1@1",
+    "calling.library/accept-options-32-rates-2@1",
+    "calling.library/accept-options-33-rates-0@1",
+    "calling.library/accept-options-33-rates-1@1",
+    "calling.library/accept-options-33-rates-2@1",
+    "calling.library/accept-options-34-rates-0@1",
+    "calling.library/accept-options-34-rates-1@1",
+    "calling.library/accept-options-34-rates-2@1",
+    "calling.library/accept-options-35-rates-0@1",
+    "calling.library/accept-options-35-rates-1@1",
+    "calling.library/accept-options-35-rates-2@1",
+    "calling.library/accept-options-36-rates-0@1",
+    "calling.library/accept-options-36-rates-1@1",
+    "calling.library/accept-options-36-rates-2@1",
+    "calling.library/accept-options-37-rates-0@1",
+    "calling.library/accept-options-37-rates-1@1",
+    "calling.library/accept-options-37-rates-2@1",
+    "calling.library/accept-options-38-rates-0@1",
+    "calling.library/accept-options-38-rates-1@1",
+    "calling.library/accept-options-38-rates-2@1",
+    "calling.library/accept-options-39-rates-0@1",
+    "calling.library/accept-options-39-rates-1@1",
+    "calling.library/accept-options-39-rates-2@1",
+    "calling.library/accept-options-40-rates-0@1",
+    "calling.library/accept-options-40-rates-1@1",
+    "calling.library/accept-options-40-rates-2@1",
+    "calling.library/accept-options-41-rates-0@1",
+    "calling.library/accept-options-41-rates-1@1",
+    "calling.library/accept-options-41-rates-2@1",
+    "calling.library/accept-options-42-rates-0@1",
+    "calling.library/accept-options-42-rates-1@1",
+    "calling.library/accept-options-42-rates-2@1",
+    "calling.library/accept-options-43-rates-0@1",
+    "calling.library/accept-options-43-rates-1@1",
+    "calling.library/accept-options-43-rates-2@1",
+    "calling.library/accept-options-44-rates-0@1",
+    "calling.library/accept-options-44-rates-1@1",
+    "calling.library/accept-options-44-rates-2@1",
+    "calling.library/accept-options-45-rates-0@1",
+    "calling.library/accept-options-45-rates-1@1",
+    "calling.library/accept-options-45-rates-2@1",
+    "calling.library/accept-options-46-rates-0@1",
+    "calling.library/accept-options-46-rates-1@1",
+    "calling.library/accept-options-46-rates-2@1",
+    "calling.library/accept-options-47-rates-0@1",
+    "calling.library/accept-options-47-rates-1@1",
+    "calling.library/accept-options-47-rates-2@1",
+    "calling.library/accept-options-48-rates-0@1",
+    "calling.library/accept-options-48-rates-1@1",
+    "calling.library/accept-options-48-rates-2@1",
+    "calling.library/accept-options-49-rates-0@1",
+    "calling.library/accept-options-49-rates-1@1",
+    "calling.library/accept-options-49-rates-2@1",
+    "calling.library/accept-options-50-rates-0@1",
+    "calling.library/accept-options-50-rates-1@1",
+    "calling.library/accept-options-50-rates-2@1",
+    "calling.library/accept-options-51-rates-0@1",
+    "calling.library/accept-options-51-rates-1@1",
+    "calling.library/accept-options-51-rates-2@1",
+    "calling.library/accept-options-52-rates-0@1",
+    "calling.library/accept-options-52-rates-1@1",
+    "calling.library/accept-options-52-rates-2@1",
+    "calling.library/accept-options-53-rates-0@1",
+    "calling.library/accept-options-53-rates-1@1",
+    "calling.library/accept-options-53-rates-2@1",
+    "calling.library/accept-options-54-rates-0@1",
+    "calling.library/accept-options-54-rates-1@1",
+    "calling.library/accept-options-54-rates-2@1",
+    "calling.library/accept-options-55-rates-0@1",
+    "calling.library/accept-options-55-rates-1@1",
+    "calling.library/accept-options-55-rates-2@1",
+    "calling.library/accept-options-56-rates-0@1",
+    "calling.library/accept-options-56-rates-1@1",
+    "calling.library/accept-options-56-rates-2@1",
+    "calling.library/accept-options-57-rates-0@1",
+    "calling.library/accept-options-57-rates-1@1",
+    "calling.library/accept-options-57-rates-2@1",
+    "calling.library/accept-options-58-rates-0@1",
+    "calling.library/accept-options-58-rates-1@1",
+    "calling.library/accept-options-58-rates-2@1",
+    "calling.library/accept-options-59-rates-0@1",
+    "calling.library/accept-options-59-rates-1@1",
+    "calling.library/accept-options-59-rates-2@1",
+    "calling.library/accept-options-60-rates-0@1",
+    "calling.library/accept-options-60-rates-1@1",
+    "calling.library/accept-options-60-rates-2@1",
+    "calling.library/accept-options-61-rates-0@1",
+    "calling.library/accept-options-61-rates-1@1",
+    "calling.library/accept-options-61-rates-2@1",
+    "calling.library/accept-options-62-rates-0@1",
+    "calling.library/accept-options-62-rates-1@1",
+    "calling.library/accept-options-62-rates-2@1",
+    "calling.library/accept-options-63-rates-0@1",
+    "calling.library/accept-options-63-rates-1@1",
+    "calling.library/accept-options-63-rates-2@1"
+  ],
+  "operations": ["library.calling.build-stanza@1"],
+  "qualification": "source-characterization-only",
+  "gaps": [
+    "No actual original or library execution until admitted sandbox, exact source/provider/runtime pins and runtime lease exist.",
+    "Predicates classify supplied states; timelines do not execute a call state machine or establish valid network transitions.",
+    "Source-exact offer parsing depends on original JID/parser/provider closure. Missing closure is infrastructure, never a null observation.",
+    "C1/C3 engine, matching WASM/glue/imports, sixteen workers, browser realms, codecs, devices and media delivery remain unqualified.",
+    "Full caller/bootstrap/gate/provider closure and unknown or unbounded assignment domains remain open; no observed server/cohort claim.",
+    "Native stanza construction is library-only characterization; no server/peer acceptance, signaling transport or library lifecycle claim."
+  ],
+  "properties": [
+    "Exact original leaf characterization or explicitly library-only native API outputs",
+    "Strict role booleans and absent/null/zero distinctions",
+    "Deterministic full declared finite input products; no whole-program or gate completeness claim"
+  ],
+  "inputDomains": {
+    "seed": 1427985,
+    "obligations": [
+      {
+        "id": "calling.library/accept-options-0-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "2c32b9f124538f9cbb70b9353cf35eb3ecad146f650ece3229ba5177532e2337",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-0-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "ddc71e872cd7df9a32a9dda30e97e1f4bf5d598b109a2b43bbe14459ee276a92",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-0-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "ce9bf0568e30bf203efa4d9bc9da110d17988ed6b1e8fc7116ea710435b16447",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-1-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "9ee4536fab7ea0be81b45e1191046b55f79f1dd04394574a4bf27b05792d901b",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-1-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "bf607cc201929c47151f59a3cad895b5ddcc8c1277fd27d1097d753e0bb116ac",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-1-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "1ec5f221f45736edb0a53b83496c5781a13db7b2f149b2a86f16e1bde4d29a72",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-2-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "757e15b34eb0856dc06aa8d4433645b15760a46f2d1e4648ab02d116626d7772",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-2-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "3e8ef051b65d99a70d9364b1d898a5a38e4c13a156bc01ec31a15703410c03af",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-2-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "7fb1d5fb5446b6b755e6d3118b3aa665efb640407c7874a4423b79d2dba8a4cd",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-3-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "0c4ccba3bd78e7e5b1895c16a7cf39fab0370508d7778e61cb05cd579cfe0413",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-3-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "ffc1a864f8a15de5610c87db37a68c35b36cf88edd1fc8b2d225be6ec951f943",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-3-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "4353da5012cd758159483002b32083dbd1c840e351e67d70f87877e2378a4c00",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-4-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "4be667bc07a111a02adf743555680f25aca8e8cee40f2457964af59d6b6114f6",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-4-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "7de0aa9ce55f51915bca2bc1c20ce7221d94e230345f32159d5d0405f979bfda",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-4-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "127840dc63d3e25769c4f926b8875eaf78a596faaca81e1ee2c193c7a0545bc9",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-5-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "5dcaadac325d2cc611ae6346a6e679479e70563c78d19e0c8372460ad6fa5edf",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-5-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "74be1735a40eff13fc22fd7abf586c13c48a385e081f783980df77d45f50c4a8",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-5-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "7624c1a013a55c49270c53661340c66461aa76939f2031f742b74c2fa835122f",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-6-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "d482fc9d401f29ab79d3c2f6c84c08357f31907515531d4fd1e9a5af064f7ac1",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-6-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "057852bccdeed8324af0c2b534fd4b5a45fa634d593b5ebbc588dac1a8a9f644",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-6-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "5a3605c8672806244e2dd8f95bf5a166343c95aa8ef29f8ba1777283cdee98d7",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-7-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "a6fa1f3f6f54a93ee4fb723c921d3e06eb77939ed0008a36a8a28bc20d26a89f",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-7-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "b87ec9c9e3f3087f340d1d4d1af6e4d7f9e84d4a68894126b50e9a7d1b761550",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-7-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "59f10e2024dca3d50e5ca0126756c1fa4c8c39d3dbf579db27e7d8f975cf532d",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-8-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "e5c58db9cfc4ef4d15e03dd53b84bcccf489d4a7602975887310c25981d9071c",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-8-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "a571bf8e79507f719931627bfc8ad0f82c86050379f923fd5f9ade540435f27b",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-8-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "dfedaac95c275f94eb209e946c3f412b4e7d27e3f584991982b7d03d1940a469",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-9-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "ac96a8b4a023a8c862042d48a99ed90fa6f7c5cdedce71e475ac37a2e7356258",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-9-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "58dd43dbb04ffd35040a00ee812249dafb2aca97f30c487f8c8d151acca538aa",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-9-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "acfce782ccdf440da2cae1803aa4090eb2bd96b60082bc3b8455214a135f25f7",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-10-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "1a169b7ce58d101c1dd11b89b15807f23a4b00f1d4427179e4f9d50705201fd6",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-10-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "eb2d160eb1ac0a82d39dd0b83650f64a2b2c8b6cfea3938d7970d35e6665efaf",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-10-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "37fd6d3d2b13eb8de912e831b20a3791813a3c0face9ff9ae437aa44929bb28f",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-11-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "8a05895aaeae1811cb5ca7d0397410ac8d765c9d67d45968637fa0782920020e",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-11-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "76d8ac65c406ad643dbd906a86910998cf7a48e15ed19e92666dd936a839252b",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-11-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "54696066022270943f984f3bf7a23b5f11244dff234a1c4c03404b9b0844beb6",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-12-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "0f7a12e13080563114136c1878d6decde84761b1bd99f7835d73a77abc5ad710",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-12-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "f5c13a9d521eae383cb7aaa50272470e8e5eeaa0d744f411c09a6e2dbcc92445",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-12-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "fa10ad019b1d1648aeb6d9a03a3db7352c065fb5583b94af156f072712e2d8e3",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-13-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "9518824dd546d3da44c7e374a9b681b2c41235100afd454b67a9d6d23276759c",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-13-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "7cb5f4c13b12f601eb8481598162186573fa9e6e23093601118d57183f0fe5a2",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-13-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "6350f5550a2f3b69fc56c60d44f1bfda855c0d78ea960043f96aa2780fa814d1",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-14-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "3ac428795cb33b51bac99d06c4f5968cee5ee091e5c1d1c9dfe0060256e627d1",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-14-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "2b6e781ce9822a61dabc2ea8a624d045fef897089c474632f144c7c57b58ad00",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-14-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "9e095a8e1bc950f0776feb284fd45dcf208084efa9627495dda629f7a29163b2",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-15-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "08a90f242756f82c85a736a55b35b7f969a7338a5ff01f561f9d38f7b24e3bc7",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-15-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "ca47b527c0c62b140c68965920672ac81300d3a46848c888f91e9e6b5e842aa9",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-15-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "54e83e71a0b2d8b08e7165ba940c38e546684a0b5d59ef2890fffaad2859b0d0",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-16-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "54a78195c70545ac460f001b4c14685ea3e7c898ade696d6835dbc8dec3a72b8",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-16-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "228924a9186fd852545e8b8a9dcb0ede1faae40f06b74815823ebedbae95a43c",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-16-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "c539dd1460a3ea637bc0b85869f0a7f3043da90e72014e79be8fb067bd7a3628",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-17-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "445b5d782d42d8756f318d2625565d85ab17fe92f6bb0b17a57aeada6e251de2",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-17-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "0b1e25fb9dd2611bdfa298d7c8856c4548301104bb8dc8b5732d5951e666bbab",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-17-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "9179e1ff89a46a3dc314b76f1cab5ebac91bee677ae2fd08cefe20dec47fc67e",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-18-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "44d166366be2eaa6301ef345c4724e14e155718de8bbedba43343869c7959dab",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-18-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "6f6a38828d057ad61637edb8e56d7b2881d7cc83dd0429502c633c4a6928969b",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-18-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "3c55b73c510958cd9f9cc236f6ea31d6cf8cf23e9d0fc9b1bdbd2235b56e5d2c",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-19-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "009e9a7b6bc7df3a975cabc500d079f7321e3c3af58cbc86d461984168acdcc8",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-19-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "7503f7a276077c1f422bb12578a0c3fb84fd898ed00f0f85663b5eed779c6c98",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-19-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "3c4207ef7b7ffe7118e5fa9ac229b4fb6921dc4079e67570ff6dbc0c4aac310a",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-20-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "c7c5c4c9420cb124fd3bf863043149e1de9cd03b9a0467f35be91b49c409005b",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-20-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "eb62dde974b208f51c8a828da697140a8e348759030a9e4c6870eb1c4164f900",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-20-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "91f70f6440ade95270eb73ecb670e5625b26bcccf618ea6644efb10ab051a31c",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-21-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "fbfb8c8a67174a93b7bec3aeeed29cd5b0e56b1e84d1e1822de5ef6687a38f0d",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-21-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "52aa155e3db8899bb8eaec82b8b9dfeb22ef68f5876e2aab81831eb4c8b15e81",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-21-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "33341cae6bbbd7cfc70e7ee4fa6ae7c3d2e10eed0aec1d96000856674e1ff03d",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-22-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "34228b0d883fa2fcefd76f05e23d3349a6f4cc82ec45012e769dd80d27b71f50",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-22-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "1266991ddd01fac2c29c4c568a17ddf6be4a47a00eecf4c17cb02a60efe7a19e",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-22-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "9c596011ccc7a84c326b76d07d5368e1e116583e3faacf992ad75300dbdf1219",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-23-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "7ea282282224f1ebb14f2dcece951d639a7d4559fae9b659bd75583117dae749",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-23-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "28f9155b63cfc9fedf6bc6f3d991e0cd9d6e39f97ae8f26ee149805206eae2ea",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-23-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "9b1ac3f5f4aed14e2e50926df54264ffea5c07d370e5508bff344f1f5f4c0f14",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-24-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "e799586ba419f51c7822cba9456f80ef2dedd4ad4d382fbc8c665e1832c0197f",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-24-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "6a9bbb1c12989857ea7e96ef77707da00df72d6c6acd35653a07c70ad54294ca",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-24-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "5f991b9e6e2ac4b15aef15a719b58af4bfc32829769d2fc8a27dc326c5710ddd",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-25-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "837795ad230bef8b15a4044683525bca51870321deb680875bd67dbe30a18317",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-25-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "cd9d71bcbe125d00872c34420ac35dac9b28dab7e9329287810ecf1953f492c9",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-25-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "a6229a0199d8de03400339feafc7298b0a2c8a4758c3183b346ecb5c0ef1531b",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-26-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "dff51ecdb104066e07d6f330edfef376ccc4b79072431ec03fd62a63e0979df3",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-26-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "dd3626b87939d98709228013677ae896a4c5517cc26488aab37f13a54b4beb6c",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-26-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "7903149926683709ea302df77124e545086c3b253820736a148bb23e2854b816",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-27-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "5e439429a68953621d1200897b9d1e0ee69296c54af54a1576268affdf0354fc",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-27-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "1c326d39e4f28883255e2d6445c3f50f071efde4a4253786a35b3b99cc8114cf",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-27-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "f475950d11ea8c1fa125101c6dd699bf64fdc4ae4e0aa779c1e9dc7a4b2569ff",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-28-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "7d1e5962aba40fd363b405e8c6b3dc42cf3ff7b388f9a73f9d99ed431216aff7",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-28-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "5224d43829ca8d6bb96b8a02c9a56b1b23037fdde6af7d5ae2c024ab52ea33b1",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-28-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "327376750fa7982120339c6358c0e6258abf8755ccd328e2dc43554a2124d677",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-29-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "4a52eddee58e2703467152aed97cc1309ca8ac0d0a40277a7f24b3022992ecfd",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-29-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "cb63da5f06550903781a8ccdcff5379fe28ef6054a1e13be806b7abf43a25861",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-29-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "5efd2072527c647821333ff24eeb43a761dc6bd948ad7b05d9d52e3f9b9cfd31",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-30-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "8362dbf1851d08dd939e6c432867698181db2ee43f785aef9336cbfaad1bb91c",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-30-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "e62512b63e7474130af7848a1b13eeae15a73e200638baf26451868c7e8edcf3",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-30-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "b1a85755a8b5d375c1922fa9bec4de65707912d61fe6ebb824b1e6c7c71f24ac",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-31-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "fe37f01b09e56a38106158ffa1369effe1fefe8d5bca402c1eea24aa9c9bcf8b",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-31-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "ee9a35eb77c1607d3ccdf95fd6ceb55f3ff8280180d437c9cead0dfe16b12290",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-31-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "2703e085ca3850c74d8ef277f822e58366fa2e52088e9320d9086da379055d91",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-32-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "c41421d150e8e5eb263827eb218b5d290e082835dbc56f49e5257517f3cc406d",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-32-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "30538344785388820198247a7a52a5c9f5acc9456782a73cc54195eac9baa920",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-32-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "ab939cf829840ccf7655507f91e4eb7496bd0a7eb7bf043fd2f967be1b3a7fef",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-33-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "9b7c93edc380e6097c95e8344cba7bcd590fa813ee8bce3637a4b8cb3965e3d5",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-33-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "f8ab95c282445d236dbe75db0a8eacc5dd83c9fca4d0007690cc3b58fb9bb152",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-33-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "432226d7a3f228bed9960e1f7c4b2ae54e283917a1d7fbd7016c2eba123b5ad8",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-34-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "155d084364609da4fed4756875dc248e7a54495b3e06eb50a8f899c79e5a70f1",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-34-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "a6c58a748b212d5ab9f98613f0006b8072e87a13aea163155cc14eaa36f72aa7",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-34-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "9bb4015fdb8d4b60eab06c3d6d4a46a4701ae12afa10d022143ebc356e402649",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-35-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "debb64d8b845b555128a7a90e0057f6c0fece2576936baee0dc7dc04fe9202ac",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-35-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "a353ac7a54bd6b98877922f43343c5d051cf89adc4d7adef5b9e67565e5faa0c",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-35-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "a41c333fba15635fb4b64289c0c98c78aa6f297e9c52d5b006bf4ec3c7b1d84b",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-36-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "fb1f14f8e58f6a849575c3541243239c1df7f5a11d96637111e20d06c28648f9",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-36-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "191272a597aca7e3be1ceeb10daa04fca01fe349018ee1d9f4836adea8a00b2d",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-36-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "24d265b25a01b9bf8e051a6e116122c19db5c21c4c39d32750aab8244680a627",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-37-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "cfb5a6ab028752c7f151bcae445805b9259c75787bb705685a586f37da8f143f",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-37-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "363f367e4d5894028c0cc2cfdd8dc882c374b5ec803dd8c19b795ed47ad09278",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-37-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "7d9911a77708f04ccb037c048e44506bf51f9a8497bfb8f83cdd79d09edf3b6b",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-38-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "7df2e73bb39ff8bff25876e5e6d2c7ca51d73ceb960fae6a0320fb2552a39a11",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-38-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "049cf5d71aa3cdefe78d35bd6acde9937529aadac4ae745c796265076ba76ae1",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-38-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "9f7cb1b2d0454c6cb0bf9606a0bc38886b3ea8f651e6584502d3928de63aaaf0",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-39-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "48183e2e6ed033738390b172f74363fafc9d6a165a425c30de153482910c2654",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-39-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "c3d12b5e9a6d6c174a55592eaa6c98d1ffd33e860066469162cb3a42194ed054",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-39-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "33e9c881e72c8a622e6c4f1f8843e75827efae4fd02159cfd309d0bd6ff0f168",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-40-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "f7a31218c534dba3459ebc037518e9e1010f63761d942a215c519da78189e12b",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-40-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "43c4ba3bd634e456914cad20130cbeb76e57aa0b6909a544b8e9612022694122",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-40-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "99d74fd6b2bccff2fabf30d06df3064f464b5cc728c82f528cde42605f2daaff",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-41-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "dff3390fee0dc623328bee0c45cef928419d49a6286575f10e50cd1466873e5d",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-41-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "eae3945976948694560c254f6b922ef2a9453b7d15138471a51c46d1a7fce35b",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-41-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "8ee88cbb1a082dbd2274af742070152b80ffb96ef048f1e150192e0286f2ecc8",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-42-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "a0a1b6d92bd24acdd07511da038fb8ea14ebf93668dff60f743591f0e53c843a",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-42-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "14df8ce080a1feb1ae296aa7ea3efd369de8e3718f1af7884dd6befd5f04f59f",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-42-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "8603f1f32b952ec333659a8e4741d09c64ed6d54b255a25934073c70f5c0dffb",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-43-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "e7b9e7104e0d6b5707053f5109ae05215ab0e5399bfdde065bef11d002d59675",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-43-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "cf3a02bb69f62202f918538c22f6b13863baf984b6c4fc779becdf1a35814f92",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-43-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "0ba5d2b6cf3466a8e647d8fe3a314eec94bf11f7dfecd301c719f0ca23d17c0c",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-44-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "652a4b52860a74091f76409571d9aa6800907f5697195501cc09397f8087fe86",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-44-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "35afbbd1f2b03076c70122fcccb26f16c0382124ebdd04846087fb8c3967c762",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-44-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "344de3f0cb222fd9ccc5487d3fc75536cf59e3b83c9926d2408a21d888eda21e",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-45-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "64ce1d2c5ec89b04cccab0c1aafa665b0a581946df0d9b32d7572388892170ba",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-45-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "7f00c20515574ea261334a61a0e62f964bc7be32913c429069c11f81617dc2ba",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-45-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "4c2f0c7f93eed3f7c3a2ca696c82c74fc286435ddecdffe8173ee1c48ca35c03",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-46-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "b023c75740b4013db2daa2b49830ecd2c3ad3a94eb812596a32f0cc94ab76ad3",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-46-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "620851fd5f9a6dac7d8b8932618a87bf0e4872d068579f0f4adf7dcef094268d",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-46-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "7903038fc10e4ae353cef8478ffe3b37c9a2b3a5e015b326f06b4831d0b24e7c",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-47-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "4bac849d61cd991c26c6df8388f990301aee7d1e3bc7a871a0ed104ecb359f7c",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-47-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "3012302ccb049aab23e19bc05fd3b7a84a38f4649fee43d964be18e220af770b",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-47-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "1e704e3bd5818767d13c28fa161db7de81aae5d72492b706eae61ed463054038",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-48-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "24c4eda2d22e21cdedc4f5fddcc84e431d7f93e6ef36d4e2d43522e5d3470d2f",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-48-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "a164a3d6fde9ef0f4df62631f3fe22f01f40732376184b57bc14fcedaa1752ba",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-48-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "218428930ed64c05b489e5086f325d08b7a4fa6a6ea21f7b55f18b7bc126e88a",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-49-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "f120aaa0723b4ed85caca422e583fe5db62ee991e786ac77adb5cf2fc1230708",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-49-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "85672599efa281b2ddc7f75eb27df3dcfda1ff4f12e5faf4ac6f0b28d78eda62",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-49-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "0e66bb36076b8fbeea84e92627db48c97c97c53b2a19ac98e16532939a46342a",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-50-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "3c73a536e248d51ec0a91d7512a9a09adcefdc5e326cf6c39d5ed9effd3e0601",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-50-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "330682bedd018ae8e05222342565f8f94a64abfda99fe8397da73bada0afb62a",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-50-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "b88c39a5ccbb8c6d249be7ddc20a9c692251bb7ff523d8c9e7cb86bc250209ab",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-51-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "e2644d898465da4f804d91b5a3964ce1bcf7330a3d879e6c8efe457c8a621224",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-51-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "e868c4775ba8b13a53a940059972a5d1a423bd2058bb40ee945518a01b964b5e",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-51-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "e25e77e469c3bf49e16f1d17c65d07cc2ecafe051a325123ccc67aed9c2ccef9",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-52-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "a8f6bff76e10247310dab8ecb1c18509374f8b602c5ba3f08c6cace04039a561",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-52-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "9be9fa755e78acb20fdda7a4de7501332565fd32c9e00e2c5a124fb7f8cbf10c",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-52-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "9a99612544d81c788f721c5401b18bd38463bb0f20d99a11145d3c1ca5143b6a",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-53-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "b5665c42a67275115c7f3bc33bd3d2ba0b24d21c159505e6822f5da8ec20dce8",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-53-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "061973727eabf2c2a22048a5d0c57ad9f31a91fa153ae595dce49c3b0d891342",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-53-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "ee386e2cc733b46d67030cca1f3366c5baaea546789d6fd59bba453a4446cbb5",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-54-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "f71490ad284f3102b70b8149b788a61d44f9e582b09b1186d52cb978195f648c",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-54-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "3438168f5e68a5d61a714b77cd0c03b6cceb34313ae4de7cd43f6da86601e075",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-54-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "5ed0657b322171e7d1a7aa98b9f97b747941dc8842676a1ad9cdf8d457f5f35b",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-55-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "afd3676ca1ebc9354bb95ad47dfce5e285c4ff0d19dfe13d95b77c20b2a18f29",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-55-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "9c47ebf4918a262c47569ad03764b9df8aaf97bcd1b7789592ccd591c7351afa",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-55-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "6a4bc79eb556c16749c28b6bbb8b36eef49a2ff52847b087ede52546eb64d01a",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-56-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "6df4937ca9386a403f849a6c580cbc9e9646cd84ac8b07483f7a31c4f5c5930f",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-56-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "3b81c10eea797979edfcb895be47a120fe102e0cc11755aa33478e5b225d7c24",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-56-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "4b7f15e3740df4bab664dc558f73c4fb10d055d868388aade2022bc810eeb4eb",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-57-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "437d652f6ba4ef9277c7e38fd90aa2fc14ddd25faf6575d1eeacdce62914ff34",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-57-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "fd85478761c700b4645936a6315f0740ee0d7ad99de1c901a146542aee99ff99",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-57-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "6527613e844e4c5d86b2900d8dea67aa685f53bd54ce181913e52e583d242a6f",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-58-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "43d64cd57f9e2ca9b2a0472a95e2e821b017092e93abb54e7a75d05e4227af4d",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-58-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "ed8959756aa360b7616de83a02f45f4cbc14eeda4b83b75f15bd4d75979b3298",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-58-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "50ccf1d32690c01592fc4b950f65f2902c06d7ed25a24a426be2b6b31e147bbf",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-59-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "97addfe7c3253b2e9c8aa885d4fc0705d42c3033b03b3c389ac408fe05f05972",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-59-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "318b3282f3c775dbcfd169853c94a642e5b363ab5a8237d5014152024cd809a3",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-59-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "cd2fde04aee382487bef3a73cffd41a6615d097332bd8fbce464d283b8520d14",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-60-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "34de021084332cb9dee5c681f213bcaa6ed3774d4bc62f8db0469aae7a0177df",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-60-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "2f766ffc845953f6225244244850c8e23ef043dc9656f682586b20ea55ecb9bd",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-60-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "c83cb3a9045938d0a7e0ecd078eca146488a4f9f5010c59062767324831a8797",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-61-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "140f756275c75abc3c231af4510be14892f71023b2fbbf4e456f97ed5981fbbd",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-61-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "9a250e71805de9f83141fddb2ca33162079af605641f42caa4689a9bb794bb85",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-61-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "a8b5cf6627518fdf6eabd7e404795a0bc691521f91cf3d654bb2b428c7afb6c6",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-62-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "edefceb78d9334b5ba374b2ab49b5168a627d4c0b024b6c07fbc1d46a5333209",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-62-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "73b3b0d576a4d98b6f49fd810799be51aa888898bd5fe59e7dc698f41c8ced25",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-62-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "3f1af7c763ffd6aa80215da7435ca91a63ffcd4fd33261f67d9fec66e63c61cc",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-63-rates-0@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "068d3ddb98425f8aae36dcf814d1adb51b3f0aa6cd33a96b30ebe2084b228ee8",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-63-rates-1@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "1743f370822ede6b5cca118e97612f1f57f4f411871258b4241238f1b5287411",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.library/accept-options-63-rates-2@1",
+        "inputs": [
+          {
+            "operation": "library.calling.build-stanza@1",
+            "sha256": "fc2895dfd575870cdc754bf3ff032b04600bbe562c8827c11bac274853813aee",
+            "batchSize": 1
+          }
+        ]
+      }
+    ]
+  },
+  "execution": {
+    "original": "pending-admitted-source-provider-runtime-and-lease",
+    "library": "pending-admitted-build-and-lease",
+    "server": "not-authorized",
+    "engine": "NOT_ADMITTED"
+  },
+  "cliIntegration": "pending trusted catalog selection; arbitrary module paths are not admitted",
+  "sourceAnchors": {
+    "revision": "1054085650",
+    "sourceForm": "pretty",
+    "targets": [
+      {
+        "module": "WAWebVoipCallLinkUrl",
+        "rawSha256": "6703db47d9df8c54ee2b330628b352f8d6ff1127f9cf34d994c856c8bab247e0",
+        "sourceSha256": "23edc44b5dc223d5d3c3f2810ddc2ed91c4bbdadc5656093e5acb413f6305de5",
+        "variant": "primary",
+        "lines": 10
+      },
+      {
+        "module": "WAWebVoipJsonParserNative",
+        "rawSha256": "f5d08a3f5beb61a13efebc43b2209757c2c36e51f1c9497e950c2580414244b2",
+        "sourceSha256": "6d1f70b049f48b261a66afab3fb1a2d38e0cff876800d776cea1b40276c2da9c",
+        "variant": "primary",
+        "lines": 12
+      },
+      {
+        "module": "WAWebVoipCallStateUtils",
+        "rawSha256": "dfa168cb9fcaebcccdcadff078d8833f474d47588a92f310262c4b55efdb8728",
+        "sourceSha256": "71bc9d0ec267c4d21f356d1af2aa0db87f4778438acacf78ae3be54cb1f0f194",
+        "variant": "primary",
+        "lines": 35
+      },
+      {
+        "module": "WAWebVoipVideoStateUtils",
+        "rawSha256": "6e0929cba8e373004740d841e5b976c5dfc059cd2ba894566255a255316c0f7f",
+        "sourceSha256": "9add9631bd9ce7890c649866f3d97679e33c9855a5082c7b95b7365715f854be",
+        "variant": "primary",
+        "lines": 26
+      },
+      {
+        "module": "WAWebVoipIncomingSignalingFromHeap",
+        "rawSha256": "622b4ddb9c9c4ee1d5cf0c0927dcb5d9f3eb2d21135b6c0d5b6286b23f9827c4",
+        "sourceSha256": "76adbcee748d9399e2cb7554aa348d1f2dd603df4bd51eb8adae0d080f585aa7",
+        "variant": "primary",
+        "lines": 17
+      },
+      {
+        "module": "WAWebVoipWasmHeapBuffer",
+        "rawSha256": "771220bcbc850df930f9cafc7b347f12e69505f8fede1b5144d6140f96e019c9",
+        "sourceSha256": "746d7494647ca660cac0a049ddcb3de62de6dedf82f5e5692cf9237f57053f9f",
+        "variant": "primary",
+        "lines": 22
+      },
+      {
+        "module": "WAWebVoipWorkerHandler",
+        "rawSha256": "9507647a7bf8105260a9b5ef14f690ff4451863842a666c5632e7bd9d20435d9",
+        "sourceSha256": "feeb633f9c2fd900ea68e1ddfad28e31238e8aa48a3f472f8f2c13e59cd863cf",
+        "variant": "primary",
+        "lines": 344
+      },
+      {
+        "module": "WAWebVoipJsWorkerMessageHandler",
+        "rawSha256": "253e9f363fb6b5fba94f68bc01ff16223caddd61c7c6dd2f7e056c0c6ddb2204",
+        "sourceSha256": "2c191e53dbd390b1dc10c1a3cbb45db304117e32104bcaa9188195f4e36a6e37",
+        "variant": "primary",
+        "lines": 464
+      },
+      {
+        "module": "WAWebVoipCallOfferStanzaParser",
+        "rawSha256": "9d1a5d7056f907d062714043f22c929882da90e167e450f53ec875e3d584142c",
+        "sourceSha256": "921f850c84d9797d0e5d78c934508fafb93ce1f04f00b0fcc503785adf3bb4a2",
+        "variant": "primary",
+        "lines": 27
+      }
+    ],
+    "originalRawBytesIncluded": false,
+    "bootstrapProviderRuntimePin": null
+  },
+  "libraryPin": {
+    "repository": "https://github.com/purpshell/meowcaller",
+    "commit": "c48c3e2a243c672c942cbf0c941d14161720d540"
+  },
+  "gateInventory": {
+    "scope": "library",
+    "status": "full-scenario-incomplete",
+    "fullFiniteCardinality": null,
+    "sourceExactDependencyInventorySha256": null,
+    "callerClosure": "not-analyzed",
+    "originalAssignmentRuns": 0,
+    "libraryGoAstClosure": "pending-compiler-lease"
+  }
+}

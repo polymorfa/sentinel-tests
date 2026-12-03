@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.critical-curve",
+  "version": 1,
+  "title": "X25519 published known answers and finite input normalization",
+  "file": "tests/critical-curve.test.ts",
+  "contractFile": "contracts/critical-curve.contract.ts",
+  "contractSha256": "8edc6093b21a361910ef25eff043939e02aa4cad8550e58b1c9966e1231ad04d",
+  "operations": ["wa.crypto.x25519-public@1", "wa.crypto.x25519-agreement@1"],
+  "testIds": [
+    "wa.crypto.x25519/public-alice-rfc7748@1",
+    "wa.crypto.x25519/agreement-alice-rfc7748@1",
+    "wa.crypto.x25519/scalar-clamp-all32-alice@1",
+    "wa.crypto.x25519/joint-all32-alice-peerhigh-0@1",
+    "wa.crypto.x25519/joint-all32-alice-peerhigh-1@1",
+    "wa.crypto.x25519/public-bob-rfc7748@1",
+    "wa.crypto.x25519/agreement-bob-rfc7748@1",
+    "wa.crypto.x25519/scalar-clamp-all32-bob@1",
+    "wa.crypto.x25519/joint-all32-bob-peerhigh-0@1",
+    "wa.crypto.x25519/joint-all32-bob-peerhigh-1@1",
+    "wa.crypto.x25519/section5-vector1@1",
+    "wa.crypto.x25519/section5-vector2@1",
+    "wa.crypto.x25519/section5-one-iteration@1",
+    "wa.crypto.x25519/noncanonical-p-plus-nine@1",
+    "wa.crypto.x25519/noncanonical-p-plus-nine-highbit@1",
+    "wa.crypto.x25519/raw-low-order-zero@1",
+    "wa.crypto.x25519/raw-low-order-one@1",
+    "wa.crypto.x25519/raw-low-order-p@1",
+    "wa.crypto.x25519/raw-low-order-p-plus-one@1",
+    "wa.crypto.x25519/raw-low-order-zero-highbit@1",
+    "wa.crypto.x25519/raw-low-order-one-highbit@1"
+  ],
+  "properties": [
+    "RFC Alice and Bob public keys and shared secret match independent literal known answers.",
+    "All 32 erased scalar-bit assignments preserve each of two published public keys.",
+    "All 32 scalar-bit assignments jointly with both peer high-bit values preserve each published shared-secret direction.",
+    "Both section 5.2 scalar/coordinate vectors and the one-iteration vector match published literal outputs.",
+    "The two stated noncanonical p+9 encodings reduce to the canonical basepoint.",
+    "The six selected low-order coordinates return the raw all-zero primitive result; caller rejection is outside this operation."
+  ],
+  "inputDomains": {
+    "scalarBackgrounds": 2,
+    "erasedScalarBits": [0, 1, 2, 254, 255],
+    "scalarAssignmentsPerBackground": 32,
+    "peerHighBitAssignments": 2,
+    "publicNormalizationInputs": 64,
+    "agreementNormalizationInputs": 128,
+    "noncanonicalCoordinates": 2,
+    "selectedLowOrderCoordinates": 6,
+    "maxInvocationsPerTest": 32,
+    "exactInputBytes": 32
+  },
+  "oracleProvenance": {
+    "publishedKnownAnswers": [
+      "https://www.rfc-editor.org/rfc/rfc7748.html#section-5.2",
+      "https://www.rfc-editor.org/rfc/rfc7748.html#section-6.1"
+    ],
+    "normalization": "RFC 7748 section 5 input decoding; explicitly bounded erased-bit product model.",
+    "lowOrder": "Raw primitive source characterization, not a normative peer acceptance policy or security proof."
+  },
+  "gaps": [
+    "Exactly 32-byte inputs only; malformed library representation and length APIs are not qualified.",
+    "Raw low-order zero output is not Noise or Signal caller acceptance.",
+    "No entropy, randomness, constant-time, session/ratchet, peeridentity, fullbootstrap, server or universal security claim.",
+    "Source and context gates and original raw result domains remain independently unclosed."
+  ]
+}

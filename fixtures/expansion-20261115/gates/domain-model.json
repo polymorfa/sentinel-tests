@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "version": 1,
+  "seed": "no-randomness-all-listed-products",
+  "parserDecimal": {
+    "integers": [
+      -4,
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "prefixes": [
+      "",
+      " ",
+      "\t\n"
+    ],
+    "types": [
+      "int",
+      "float"
+    ],
+    "cardinality": 54
+  },
+  "providerRawInputs": 16,
+  "providerKinds": [
+    "gkx",
+    "qex",
+    "knobs"
+  ],
+  "providerPreRead": [
+    false,
+    true
+  ],
+  "providerProduct": 96,
+  "workerValues": [
+    null,
+    false,
+    0,
+    17,
+    ""
+  ],
+  "replacementValues": [
+    null,
+    false,
+    0,
+    23,
+    "rollback"
+  ],
+  "awaitingExpoKey": [
+    false,
+    true
+  ],
+  "workerProduct": 50,
+  "refreshValues": [
+    "absent",
+    null,
+    -1,
+    0,
+    599,
+    600,
+    601,
+    604799,
+    604800,
+    604801,
+    1.5,
+    86400
+  ],
+  "storageMetadataValues": [
+    null,
+    "",
+    "replacement"
+  ],
+  "storageProduct": 108,
+  "allProducts": "complete within these authored finite models only; original/server domains remain unknown"
+}

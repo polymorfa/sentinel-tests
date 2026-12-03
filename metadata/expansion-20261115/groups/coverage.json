@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "family": "groups-communities-participant-authority",
+  "contractSha256": "d853d539da55e8399105cb4cedb59c0ba1a3b1a6b03740020ca08c35809e8cdc",
+  "rows": [
+    {
+      "id": "wa.groups.authority-v1",
+      "uniqueCases": 20,
+      "invocations": 320
+    },
+    {
+      "id": "wa.groups.authority-history-v1",
+      "uniqueCases": 100,
+      "invocations": 100
+    },
+    {
+      "id": "wa.groups.type-v1",
+      "uniqueCases": 106,
+      "invocations": 106
+    },
+    {
+      "id": "wa.groups.invite-link-v1",
+      "uniqueCases": 64,
+      "invocations": 64
+    },
+    {
+      "id": "wa.groups.identity-disabled-v1",
+      "uniqueCases": 12,
+      "invocations": 12
+    },
+    {
+      "id": "wa.groups.identity-enabled-v1",
+      "uniqueCases": 12,
+      "invocations": 12
+    },
+    {
+      "id": "wa.groups.metadata-v1",
+      "uniqueCases": 224,
+      "invocations": 304
+    }
+  ],
+  "uniqueAuthoredCases": 538,
+  "invocations": 918,
+  "generatedProbes": 96,
+  "contextRepetitions": 0,
+  "originalExecuted": 0,
+  "libraryExecuted": 0,
+  "statementCoverage": null,
+  "branchCoverage": null,
+  "qualificationNumerator": 0,
+  "fullQualification": false,
+  "backlog": [
+    {
+      "id": "GRP-001",
+      "state": "authored-original-bootstrap-and-provider-blocked"
+    },
+    {
+      "id": "GRP-002",
+      "state": "model-role-lifetimes-authored;notification-order-storage-sender-key-unbound"
+    },
+    {
+      "id": "GRP-003",
+      "state": "partial-query-stale-merge-races-unbound"
+    },
+    {
+      "id": "GRP-004",
+      "state": "type-precedence-lifetimes-authored;cross-group-propagation-unbound"
+    },
+    {
+      "id": "GRP-005",
+      "state": "local-LID-identity-selection-authored;persistent-PN-LID-migration-unbound"
+    },
+    {
+      "id": "GRP-006",
+      "state": "local-invite-link-lifetimes-and-approval-bit-decoder-authored;join-revoke-approve-backend-unbound"
+    }
+  ],
+  "unsupportedLibraries": [
+    "whatsapp-web.js group methods require client/browser transport",
+    "Cobalt/whatsmeow/HyperMeow/whatsapp-rust/zapo/Meowcaller groups not bound in this lane"
+  ]
+}

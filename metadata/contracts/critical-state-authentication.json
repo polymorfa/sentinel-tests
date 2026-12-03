@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.app-state-authentication",
+  "version": 1,
+  "title": "Shared Syncd mutation content MAC and purpose-key derivation contracts",
+  "file": "tests/critical-state-authentication.test.ts",
+  "contractFile": "contracts/critical-state/authentication.contract.ts",
+  "contractSha256": "267fee84017da2a1d064f606664bdc46f25af245f7aea91e22c4168ac16989d8",
+  "operations": ["wa.app-state.mutation-mac@1", "wa.app-state.derive-keys@1"],
+  "testIds": [
+    "wa.app-state.mutation-mac/set-key-id-length-0@1",
+    "wa.app-state.mutation-mac/set-key-id-length-1@1",
+    "wa.app-state.mutation-mac/set-key-id-length-31@1",
+    "wa.app-state.mutation-mac/set-key-id-length-254@1",
+    "wa.app-state.mutation-mac/remove-key-id-length-0@1",
+    "wa.app-state.mutation-mac/remove-key-id-length-1@1",
+    "wa.app-state.mutation-mac/remove-key-id-length-31@1",
+    "wa.app-state.mutation-mac/remove-key-id-length-254@1",
+    "wa.app-state.mutation-mac/changed-key@1",
+    "wa.app-state.mutation-mac/changed-ciphertext@1",
+    "wa.app-state.mutation-mac/changed-keyId@1",
+    "wa.app-state.derive-keys/five-purpose-keys@1"
+  ],
+  "properties": [
+    "Actual SET/REMOVE operation discriminators and key-ID framing feed truncated HMAC-SHA512",
+    "Independent exact content MAC anchors at key-ID lengths0,1,31,254",
+    "Changed key/ciphertext/key-ID known answers preserve independent expected bytes",
+    "All five32-byte purpose keys match independently calculated HKDF label/partition"
+  ],
+  "inputDomains": {
+    "operations": ["set", "remove"],
+    "keyIdLengths": [0, 1, 31, 254],
+    "keyBytes": 32,
+    "ciphertextBytes": 32,
+    "derivedKeyBytes": 160
+  },
+  "gaps": [
+    "MAC generation is not MAC validation or authenticated state publication",
+    "Version ordering, snapshot/patch validation, rollback and no-partial-publication remain P0 gaps",
+    "Original GKX raw result domains remain unknown/unbounded; original runs use only an explicitly authored eight-assignment Boolean model",
+    "Native Bun ExecutionEnvironment is an actual runtime context, not browser/server equivalence",
+    "Key IDs larger254 and unbounded inputs/history remain outside this contract"
+  ]
+}

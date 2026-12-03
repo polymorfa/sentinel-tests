@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "file": "tests/expansion-20261115-portability.test.ts",
+  "lane": "expansion-20261115/portability",
+  "profile": "offline-stateless@1",
+  "protocol": "sentinel-subject-v2",
+  "id": "wa.portability.session-lifetime.node-v1",
+  "version": 1,
+  "title": "Session lifetime of node encode/decode under reuse, errors and budget",
+  "contractFile": "contracts/expansion-20261115/portability/session-lifetime-v1.contract.ts",
+  "contractSha256": "7a7ee8a85a0414cb2a5767e085114e648c8df06a91886c4d1d3c6263c4a37b3e",
+  "operations": ["wa.node.encode@1", "wa.node.decode@1"],
+  "testIds": [
+    "wa.portability.session-lifetime.node/interleaved-order-0@1",
+    "wa.portability.session-lifetime.node/interleaved-order-1@1",
+    "wa.portability.session-lifetime.node/interleaved-order-2@1",
+    "wa.portability.session-lifetime.node/interleaved-order-3@1",
+    "wa.portability.session-lifetime.node/interleaved-order-4@1",
+    "wa.portability.session-lifetime.node/interleaved-order-5@1",
+    "wa.portability.session-lifetime.node/recover-after-truncated-1@1",
+    "wa.portability.session-lifetime.node/recover-after-truncated-3@1",
+    "wa.portability.session-lifetime.node/recover-after-truncated-6@1",
+    "wa.portability.session-lifetime.node/recover-after-truncated-10@1",
+    "wa.portability.session-lifetime.node/recover-after-invalid-list-type@1",
+    "wa.portability.session-lifetime.node/recover-after-null-tag@1",
+    "wa.portability.session-lifetime.node/recover-after-oversized-content@1",
+    "wa.portability.session-lifetime.node/repeat-stability@1",
+    "wa.portability.session-lifetime.node/full-64-invocations@1",
+    "wa.portability.session-lifetime.node/content-presence-alternation@1",
+    "wa.portability.session-lifetime.node/attribute-presence-alternation@1"
+  ],
+  "properties": [
+    "Six seeded orders of one fixed encode/decode multiset each match raw-framing known answers in one session.",
+    "After each of seven malformed decodes is rejected as an operation error, the same session still encodes and decodes correctly.",
+    "Repeated identical encode and decode invocations return identical known answers.",
+    "Exactly 64 invocations, the reference per-connection budget, succeed with distinct payload lengths.",
+    "Alternating content presence (null, empty, one zero byte, 256 bytes) and attribute presence never carries into the next node."
+  ],
+  "inputDomains": {
+    "orders": 6,
+    "orderSeed": "0x5e55100",
+    "multisetSteps": 8,
+    "malformedRecoveryInputs": 7,
+    "budgetInvocations": 64,
+    "contentPresenceForms": 4,
+    "attributePresenceForms": 2
+  },
+  "oracleProvenance": {
+    "method": "Raw WAP framing: LIST_8 248, BINARY_8 252 / BINARY_20 253 lengths, tag q, key zq, λ-prefixed raw values.",
+    "crossChecks": [
+      "critical-wire raw-tag literal [0,248,1,252,1,113]",
+      "critical-wire-attributes utf8-value literal"
+    ]
+  },
+  "sourceContext": {
+    "whatsapp": {
+      "module": "WAWap",
+      "revision": "whatsapp-1054085650",
+      "file": "modules/WAWap.js",
+      "rawSha256": "921e49649534d11764f3af5545268b9116f685152a1362d42cb72dc636c49da6",
+      "storedPrettySha256": "5d78229d9be314f2c1c2ff09c4a8b02991b17bc9c514c174f46560014b875ec4",
+      "readableLines": {
+        "module-state z/w/A/G": "54-57",
+        "makeStanza/encodeStanza: fresh Binary per call, leading flag 0": "102-111",
+        "decodeStanza: fresh Binary, compression bit 2": "216-221",
+        "generateId module counter (not reached by encode/decode)": "333-339"
+      },
+      "exports": ["encodeStanza", "decodeStanza", "makeStanza", "WapNode"]
+    }
+  },
+  "gateInventory": {
+    "whatsapp": [
+      {
+        "revision": "whatsapp-1054085650",
+        "roots": ["WAWap"],
+        "modules": 24,
+        "missingDependencies": ["cr:6640"],
+        "variantsPresent": ["WATagsLogger"],
+        "gates": [],
+        "unresolved": [
+          {
+            "code": "missing-module",
+            "module": "cr:6640",
+            "line": null
+          }
+        ],
+        "complete": false,
+        "workBudget": {
+          "limit": 2000000,
+          "consumed": 530096,
+          "exhausted": false
+        },
+        "analyzer": {
+          "version": 5,
+          "sourceSha256": "227dc637e157fb8708c4f58e3c7fd821d78fdff3fc3ad7ec48ff6b5818e54f82"
+        },
+        "digest": "f9bffd41162e0bb46a6a495a8162798600c83b5c7abcab4a4cc1978c892b6359",
+        "totalAssignments": null
+      },
+      {
+        "revision": "whatsapp-1054073855",
+        "roots": ["WAWap"],
+        "modules": 24,
+        "missingDependencies": ["cr:6640"],
+        "variantsPresent": ["WATagsLogger"],
+        "gates": [],
+        "unresolved": [
+          {
+            "code": "missing-module",
+            "module": "cr:6640",
+            "line": null
+          }
+        ],
+        "complete": false,
+        "workBudget": {
+          "limit": 2000000,
+          "consumed": 530096,
+          "exhausted": false
+        },
+        "analyzer": {
+          "version": 5,
+          "sourceSha256": "227dc637e157fb8708c4f58e3c7fd821d78fdff3fc3ad7ec48ff6b5818e54f82"
+        },
+        "digest": "f9bffd41162e0bb46a6a495a8162798600c83b5c7abcab4a4cc1978c892b6359",
+        "totalAssignments": null
+      }
+    ],
+    "note": "No gate reads in the selected primary closure, but cr:6640 is missing so the inventory is incomplete; no exhaustive assignment claim."
+  },
+  "gaps": [
+    "Raw string framing only; dictionary tokens, nibble/hex packing and JIDs are covered by their owning wire suites.",
+    "A binding that launches one container per invocation passes within-session checks vacuously; the receipt process model decides meaning.",
+    "Concurrency, cancellation mid-invocation and cross-session caches are outside this profile."
+  ],
+  "qualification": "authored-contract-obligations-not-execution-evidence"
+}

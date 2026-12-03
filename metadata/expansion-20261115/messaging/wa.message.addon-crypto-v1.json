@@ -1,0 +1,1013 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.message.addon-crypto-v1",
+  "version": 1,
+  "title": "Message add-on use-case secrets, AES-GCM binding and semantic poll/event opens",
+  "file": "tests/expansion-20261115-messaging.test.ts",
+  "contractFile": "contracts/expansion-20261115/messaging/messaging.contract.ts",
+  "contractSha256": "4e5fee2e2f02b9783a859d27a21353c480b7ffa758768601b5cdc92a42caf510",
+  "operations": [
+    "wa.message.use-case-labels@1",
+    "wa.message.use-case-secret@1",
+    "wa.message.addon-seal@1",
+    "wa.message.addon-open@1",
+    "wa.message.poll-vote.open@1",
+    "wa.message.event-response.open@1"
+  ],
+  "testIds": [
+    "wa.message.addon-crypto-v1/labels/exact-members@1",
+    "wa.message.addon-crypto-v1/secret/label-known-answer/poll-vote@1",
+    "wa.message.addon-crypto-v1/secret/label-known-answer/enc-reaction@1",
+    "wa.message.addon-crypto-v1/secret/label-known-answer/enc-comment@1",
+    "wa.message.addon-crypto-v1/secret/label-known-answer/report-token@1",
+    "wa.message.addon-crypto-v1/secret/label-known-answer/event-response@1",
+    "wa.message.addon-crypto-v1/secret/label-known-answer/event-edit-encrypted@1",
+    "wa.message.addon-crypto-v1/secret/label-known-answer/poll-edit-encrypted@1",
+    "wa.message.addon-crypto-v1/secret/label-known-answer/poll-add-option@1",
+    "wa.message.addon-crypto-v1/secret/label-known-answer/message-edit@1",
+    "wa.message.addon-crypto-v1/secret/generated-shard-0@1",
+    "wa.message.addon-crypto-v1/secret/generated-shard-1@1",
+    "wa.message.addon-crypto-v1/secret/generated-shard-2@1",
+    "wa.message.addon-crypto-v1/secret/generated-shard-3@1",
+    "wa.message.addon-crypto-v1/secret/generated-shard-4@1",
+    "wa.message.addon-crypto-v1/secret/generated-shard-5@1",
+    "wa.message.addon-crypto-v1/secret/generated-shard-6@1",
+    "wa.message.addon-crypto-v1/secret/generated-shard-7@1",
+    "wa.message.addon-crypto-v1/secret/ikm-length-boundaries@1",
+    "wa.message.addon-crypto-v1/secret/info-concatenation-is-unframed@1",
+    "wa.message.addon-crypto-v1/secret/sender-order-sensitive@1",
+    "wa.message.addon-crypto-v1/secret/utf8-multibyte-fields@1",
+    "wa.message.addon-crypto-v1/secret/split-surrogate-per-field@1",
+    "wa.message.addon-crypto-v1/secret/empty-fields@1",
+    "wa.message.addon-crypto-v1/secret/label-is-exact-bytes@1",
+    "wa.message.addon-crypto-v1/secret/secret-bit-sensitivity-256@1",
+    "wa.message.addon-crypto-v1/seal/kind-known-answer/reaction@1",
+    "wa.message.addon-crypto-v1/seal/kind-known-answer/poll-vote@1",
+    "wa.message.addon-crypto-v1/seal/kind-known-answer/comment@1",
+    "wa.message.addon-crypto-v1/seal/kind-known-answer/event-response@1",
+    "wa.message.addon-crypto-v1/seal/kind-known-answer/event-edit@1",
+    "wa.message.addon-crypto-v1/seal/kind-known-answer/poll-edit@1",
+    "wa.message.addon-crypto-v1/seal/kind-known-answer/poll-add-option@1",
+    "wa.message.addon-crypto-v1/seal/kind-known-answer/message-edit@1",
+    "wa.message.addon-crypto-v1/seal/iv-lengths@1",
+    "wa.message.addon-crypto-v1/seal/plaintext-lengths@1",
+    "wa.message.addon-crypto-v1/seal/empty-aad-equals-absent@1",
+    "wa.message.addon-crypto-v1/seal/aad-utf8-sender@1",
+    "wa.message.addon-crypto-v1/seal/deterministic-repeat@1",
+    "wa.message.addon-crypto-v1/seal/generated-shard-0@1",
+    "wa.message.addon-crypto-v1/seal/generated-shard-1@1",
+    "wa.message.addon-crypto-v1/seal/generated-shard-2@1",
+    "wa.message.addon-crypto-v1/seal/generated-shard-3@1",
+    "wa.message.addon-crypto-v1/open/known-answer-all-kinds@1",
+    "wa.message.addon-crypto-v1/open/tag-bitflips-128@1",
+    "wa.message.addon-crypto-v1/open/ciphertext-bitflips@1",
+    "wa.message.addon-crypto-v1/open/every-proper-prefix-and-extension@1",
+    "wa.message.addon-crypto-v1/open/aad-binding@1",
+    "wa.message.addon-crypto-v1/open/no-aad-kind-rejects-added-aad@1",
+    "wa.message.addon-crypto-v1/open/cross-message-replay@1",
+    "wa.message.addon-crypto-v1/open/cross-label-matrix@1",
+    "wa.message.addon-crypto-v1/open/swapped-or-substituted-senders@1",
+    "wa.message.addon-crypto-v1/open/secret-bitflips-256@1",
+    "wa.message.addon-crypto-v1/open/iv-variants@1",
+    "wa.message.addon-crypto-v1/open/recovery-after-rejections@1",
+    "wa.message.addon-crypto-v1/open/generated-shard-0@1",
+    "wa.message.addon-crypto-v1/open/generated-shard-1@1",
+    "wa.message.addon-crypto-v1/open/generated-shard-2@1",
+    "wa.message.addon-crypto-v1/open/generated-shard-3@1",
+    "wa.message.addon-crypto-v1/poll-vote-open/known-answer@1",
+    "wa.message.addon-crypto-v1/poll-vote-open/empty-vote@1",
+    "wa.message.addon-crypto-v1/poll-vote-open/order-and-duplicates-preserved@1",
+    "wa.message.addon-crypto-v1/poll-vote-open/thirty-two-options@1",
+    "wa.message.addon-crypto-v1/poll-vote-open/binding-rejections@1",
+    "wa.message.addon-crypto-v1/poll-vote-open/tag-tamper@1",
+    "wa.message.addon-crypto-v1/poll-vote-open/aad-required@1",
+    "wa.message.addon-crypto-v1/poll-vote-open/unknown-field-skipped@1",
+    "wa.message.addon-crypto-v1/poll-vote-open/non-32-byte-option-preserved@1",
+    "wa.message.addon-crypto-v1/poll-vote-open/lid-identities@1",
+    "wa.message.addon-crypto-v1/poll-vote-open/label-separation@1",
+    "wa.message.addon-crypto-v1/poll-vote-open/generated-shard-0@1",
+    "wa.message.addon-crypto-v1/poll-vote-open/generated-shard-1@1",
+    "wa.message.addon-crypto-v1/event-response-open/each-response-value@1",
+    "wa.message.addon-crypto-v1/event-response-open/presence-absent-versus-zero@1",
+    "wa.message.addon-crypto-v1/event-response-open/int64-timestamps@1",
+    "wa.message.addon-crypto-v1/event-response-open/int32-guest-count@1",
+    "wa.message.addon-crypto-v1/event-response-open/binding-rejections@1",
+    "wa.message.addon-crypto-v1/event-response-open/label-separation@1"
+  ],
+  "properties": [
+    "The nine use-case labels match the pinned WAUseCaseSecret enum members in order.",
+    "Use-case secrets equal HKDF-SHA256(messageSecret, null salt, UTF-8 per field of stanzaId|parent|modifier|label, 32).",
+    "The info encoding is unframed: moving characters across a field boundary keeps the key; sender order and label bytes change it.",
+    "Seal/open equal AES-256-GCM with a 128-bit tag; poll votes and event responses bind AAD stanzaId NUL addonSender, other kinds have none.",
+    "Every tag/ciphertext bit flip, proper prefix, extension, wrong label, wrong ID, swapped sender, IV change and secret bit flip is rejected.",
+    "A valid open succeeds after rejected inputs in the same session.",
+    "Semantic poll-vote/event-response open returns decoded fields with absent, explicit zero and int64 values kept distinct."
+  ],
+  "gaps": [
+    "Original WAWebAddonEncryption and decryptAddOn LID/PN fallback are not executed: 412-module closure with eight unadmitted data modules.",
+    "Message secret generation, reporting tokens and gated sender-reporting versions are outside these operations.",
+    "No server delivery, recipient rendering, account eligibility or cryptographic security proof."
+  ],
+  "seeds": {
+    "secret": 1834928097,
+    "seal": 1587670273,
+    "open": 166136337,
+    "pollOpen": 2417090789
+  },
+  "finiteDomains": null,
+  "oracleProvenance": {
+    "sourceRevision": "whatsapp-1054085650",
+    "sourceForm": "cellar pretty-printed modules; raw served bytes are pinned separately",
+    "anchors": {
+      "useCaseSecret": "WAUseCaseSecret: enum lines 7-17, createUseCaseSecret lines 18-21",
+      "hkdf": "WACryptoHkdf expand lines 9-24, extractAndExpand lines 25-29; WACryptoHmac extractSha256 null salt = 32 zero bytes",
+      "gcm": "WACryptoAesGcm gcmEncrypt/gcmDecrypt lines 7-45; string AAD via WABinary.writeString",
+      "addonRules": "WAWebAddonEncryption _() AAD lines 18-26, C()/b() encrypt lines 58-88, v()/S() decrypt lines 89-106, R()/L() LID/PN/original fallback lines 107-168, E() labels lines 169-212",
+      "pollHash": "WAWebPollOptionHashUtils getHashBufferForString lines 10-12 (TextEncoder UTF-8, no normalization)",
+      "pollMap": "WAWebPollsCreateOptionLocalIdMap lines 9-51; WAWebPollsProtobufConversion lines 7-37",
+      "voteReplacement": "WAWebDBPollsUpsertVotes lines 10-27: stored vote kept only when stored.senderTimestampMs > incoming",
+      "unpad": "WACryptoPkcs7 unpadPkcs7 lines 17-22; caller WAWebHandleMsgProcess line 83",
+      "pad": "WACryptoPkcs7 writeRandomPadMax16 lines 10-13 (caller WAAsMessageTransport line 42); the E2E send path WAWebSendMsgCommonApi line 33 uses the same body in WAWebSignalCommonUtils lines 10-16, whose closure is not admitted",
+      "ephemeral": "WAWebEphemeralIsDurationAllowed lines 2-10",
+      "stanzaPlatform": "WAGetPlatformFromStanzaId lines 4-16",
+      "receiptAck": "WAWebHandleMsgReceiptParser lines 8-30 (static reading, executor blocked on cr:8712); WAParsableXmlNode attrEnumOrNullIfUnknown lines 67-69; WAHasProperty",
+      "constants": "WAWebAck lines 2-31; WAMapMixinNameToReceiptType lines 3-12"
+    },
+    "publishedPrimitives": [
+      "https://www.rfc-editor.org/rfc/rfc2104",
+      "https://www.rfc-editor.org/rfc/rfc5869",
+      "https://csrc.nist.gov/pubs/fips/180-4/upd1/final",
+      "https://csrc.nist.gov/pubs/sp/800/38/d/final",
+      "https://protobuf.dev/programming-guides/encoding/",
+      "https://tc39.es/ecma262/#sec-stringtobigint"
+    ]
+  },
+  "source": {
+    "bundle": "whatsapp-1054085650",
+    "archiveSha256": "a4a929bef6bcdb3c08495e576336e7b3834c378b02db4f55ab8f7479bb8bd82b",
+    "sourceForm": "pretty",
+    "codegenVersion": "oxc_codegen 0.1.0/0.143",
+    "diagnostics": {
+      "chunkParseFailures": 0,
+      "chunksRead": 73532,
+      "chunksSkipped": 5388,
+      "codegenFailures": 0
+    },
+    "note": "prettySha256 identifies the cellar pretty-printed module; rawSha256 identifies the served module bytes. No source text is published.",
+    "scenarios": [
+      {
+        "scenario": "addon-crypto",
+        "roots": ["WAUseCaseSecret", "WACryptoAesGcm"],
+        "analyzer": {
+          "version": 5,
+          "sourceSha256": "227dc637e157fb8708c4f58e3c7fd821d78fdff3fc3ad7ec48ff6b5818e54f82"
+        },
+        "inventoryDigest": "5c9c1f0827724c2a241d25304400dfd91ccb073284e5ec70da6db70828e613b6",
+        "closureModules": 21,
+        "gateReads": 0,
+        "unresolved": [
+          {
+            "code": "missing-module",
+            "module": "cr:6640"
+          }
+        ],
+        "boundToOriginalOperations": true,
+        "modules": [
+          {
+            "name": "$InternalEnum",
+            "rawSha256": "82b7b18d50af52e7f59e70338c869994bbfe707f85df522835b9c4d4b95cddb0",
+            "prettySha256": "2ceb4779145d3f716cdabff27facf6fec30f45f844896ccd78300320a44a69a9"
+          },
+          {
+            "name": "asyncToGeneratorRuntime",
+            "rawSha256": "1eb042a0c4b98020d1c25e2929ef5b4c3968ca801aaa113b1edffa0e0914aac8",
+            "prettySha256": "147052b2a1cdc6d21087a611043d0974d5babedeeee624185babb023bbcf72f3"
+          },
+          {
+            "name": "err",
+            "rawSha256": "dc56a5a7e56ebe34cddb9c95d63544c3a25143c93ceb1c40f5c5ba61b6a56153",
+            "prettySha256": "a26a1f88fe2c09505c0ec8e43d1a43c2299b6126ea7ea305c567bf7634fbeea0"
+          },
+          {
+            "name": "fb-error",
+            "rawSha256": "05d167b7cd3aba9a5d59756a574d4eaff6eafd8b858b332413159f8a6abd00ea",
+            "prettySha256": "307b6ca497892e25dd4728993180402c12424f69f9c41d495324fbbf57cbe8d1"
+          },
+          {
+            "name": "FBLogger",
+            "rawSha256": "5fedc569fa305315cd22d7642c3cfae01bf198f919c8cd1929f5dba60c44bb0f",
+            "prettySha256": "5b78358a73a6900d013f27628afaffe9b58fdb92dc37233690ec50441114c7c2"
+          },
+          {
+            "name": "performance",
+            "rawSha256": "ed577c7e117be405f928e104b42958095350e36a37ad99abb5c4665bd3307278",
+            "prettySha256": "9bee7ad7d1941af3432757b1ce55c980030f812f0a5fb00916e906b8a0b6ced9"
+          },
+          {
+            "name": "performanceNow",
+            "rawSha256": "52b394d8670c08b9dcbcc4d3f0e232b86300c7529dd9534bdfc3c0659aa4c302",
+            "prettySha256": "415e5327e020372f7789e27dc42266a9cb3d6bbc2d8c47d0b751b93517a0475f"
+          },
+          {
+            "name": "Promise",
+            "rawSha256": "4185157686bf2c25facb2123f150e193ae7d908015bd599b207427cdfcaee362",
+            "prettySha256": "155f9db49618c55f808a982e38a99e12be212c0e24bf1f4de19ec624bd588957"
+          },
+          {
+            "name": "removeFromArray",
+            "rawSha256": "7706b13108c193d904cfc7ea9b810e7086a8ae8f11098346f0a27cac0492be8f",
+            "prettySha256": "c8e194de9e9463716c2f383406ae8269ddff1a9fe5fbc1a7559abcd2aaa666bb"
+          },
+          {
+            "name": "WABase64",
+            "rawSha256": "20e52f872d253eb783f0bb2c5ce7dcb0e4043781d71b8f63ad434d5f156048a0",
+            "prettySha256": "249860e69ae3618cc03cc3d55b7effc9754cb713c319610149c001880e05154e"
+          },
+          {
+            "name": "WABinary",
+            "rawSha256": "bf9bfee6dbcf637bf2ec2e028af3ba2ad237b71028e658e82a197a8190d74885",
+            "prettySha256": "03edbd33455894b148adb38944ff3c6a27b3102631d3c00bf1cdeea5480884d4"
+          },
+          {
+            "name": "WACryptoAesGcm",
+            "rawSha256": "93c2bb92e9c53f6602b4c4c4c2217a323f6c2d9543892d244dba4ac286e46fda",
+            "prettySha256": "59aafec88d9f708699ccddf91a0d583c349dad68de2a24683436b2e9610b422c"
+          },
+          {
+            "name": "WACryptoDependencies",
+            "rawSha256": "208067d5a54715228fae2c58aa5b18a6705a60ff9b3f1046591380742b83b8d3",
+            "prettySha256": "7c9ee7d20b1017ee8993d85c1a4add7b1fa8684344c210fbec3388d72aea6baa"
+          },
+          {
+            "name": "WACryptoHkdf",
+            "rawSha256": "edd7159d2ee50a09e4c0a25e966d24e35188efbf7f21c997e9da79dc79901eee",
+            "prettySha256": "5e279eaae7e103382f2fb36b552b643c196a7545ac5be9a59ba5bb2a193a8a08"
+          },
+          {
+            "name": "WACryptoHmac",
+            "rawSha256": "e134d4229148d6702b6d4ce9e1776137b09b58c4e164516c6913ded58c16f9ae",
+            "prettySha256": "60b32583c1a636251a5914db4198e7a7cde56f3a7b6eb4eb40213292b37ee287"
+          },
+          {
+            "name": "WAHex",
+            "rawSha256": "de6998dd66231e1c5f8b9a92804f2eec83cb16b1ec50ce09345b45ad0b00efc9",
+            "prettySha256": "3d28ad9eb342f6715bec66c8c38fd57a14497e07101f5f9b67fc3c9838e72ffe"
+          },
+          {
+            "name": "WALogger",
+            "rawSha256": "618329aa38be2e70081c28fa8fa1d5909ca84c7e9ce0347998780e50a33e84e2",
+            "prettySha256": "0406e777eb10eef04870576148db402f9aa20fe709545e0701a314d5b8583837"
+          },
+          {
+            "name": "WALoggerUtils",
+            "rawSha256": "ee08bc6b954c7fcee8a7e2356984b73502c54d35ffaff1a348869eabda967fc8",
+            "prettySha256": "e1baf5e4850088801148e9a6a46e6720e52efba4aca6f4a139f585fd162f364b"
+          },
+          {
+            "name": "WATagsLogger",
+            "rawSha256": "bf922bed57f3274bd89a9c987a8e5c723ad4af6c82df6da8a82b27a15a39c292",
+            "prettySha256": "670d58ecff95ae56c45a6af8dfb57d2e129954f5b6d28d9ae670e906c7a625cf"
+          },
+          {
+            "name": "WATypedArraysCast",
+            "rawSha256": "19c21e6631d9a9d6d868d06ead1e42255112e9d162d0887d8c36eda32463c159",
+            "prettySha256": "5f37f9fcdce34e6ed635e7d8de803c98a8558384811c57a62eef0b5faf5ae07a"
+          },
+          {
+            "name": "WAUseCaseSecret",
+            "rawSha256": "f35d642552cf013e3b2ee49a4198941efaf8e447392044d7f073c75281e82f7c",
+            "prettySha256": "521d70c6ce139d67c6dbf90209e356fb463679eb5cd97f72ba432134a6d0b219"
+          }
+        ]
+      },
+      {
+        "scenario": "addon-decode-excluded",
+        "roots": ["decodeProtobuf", "WAWebProtobufsE2E.pb"],
+        "analyzer": {
+          "version": 5,
+          "sourceSha256": "227dc637e157fb8708c4f58e3c7fd821d78fdff3fc3ad7ec48ff6b5818e54f82"
+        },
+        "inventoryDigest": "560124470736c4fbf1b729a6fda40e7d05f67e79ee66975067dccf6d9b207807",
+        "closureModules": 38,
+        "gateReads": 2,
+        "unresolved": [
+          {
+            "code": "missing-module",
+            "module": "cr:6640"
+          }
+        ],
+        "boundToOriginalOperations": false,
+        "modules": [
+          {
+            "name": "$InternalEnum",
+            "rawSha256": "82b7b18d50af52e7f59e70338c869994bbfe707f85df522835b9c4d4b95cddb0",
+            "prettySha256": "2ceb4779145d3f716cdabff27facf6fec30f45f844896ccd78300320a44a69a9"
+          },
+          {
+            "name": "asyncToGeneratorRuntime",
+            "rawSha256": "1eb042a0c4b98020d1c25e2929ef5b4c3968ca801aaa113b1edffa0e0914aac8",
+            "prettySha256": "147052b2a1cdc6d21087a611043d0974d5babedeeee624185babb023bbcf72f3"
+          },
+          {
+            "name": "decodeProtobuf",
+            "rawSha256": "1b6fd7d5a3dc759102296308184b6e800ee3ba5989f04925b68cd1095495ab7e",
+            "prettySha256": "a1dacb249671eedf03408e0f2b6e6fd992964fac7f8c292b378d56ea3f5eec42"
+          },
+          {
+            "name": "Env",
+            "rawSha256": "9d791db81e07fd56c9a6f17a680be92f36b81ed201eb6a5c1c102e1bcd9dc523",
+            "prettySha256": "ad5c3d19c3db7a10d569dceb202b62801ac1014c42a99cf21d3249a124319082"
+          },
+          {
+            "name": "err",
+            "rawSha256": "dc56a5a7e56ebe34cddb9c95d63544c3a25143c93ceb1c40f5c5ba61b6a56153",
+            "prettySha256": "a26a1f88fe2c09505c0ec8e43d1a43c2299b6126ea7ea305c567bf7634fbeea0"
+          },
+          {
+            "name": "fb-error",
+            "rawSha256": "05d167b7cd3aba9a5d59756a574d4eaff6eafd8b858b332413159f8a6abd00ea",
+            "prettySha256": "307b6ca497892e25dd4728993180402c12424f69f9c41d495324fbbf57cbe8d1"
+          },
+          {
+            "name": "fb-error-lite",
+            "rawSha256": "f8129fa8f648b72f8140b44d5b22a2a9a389dc01c90d62c89b3631447650f5e3",
+            "prettySha256": "70182c28f267319e6122d9da5fa9d01bc3c60775130d33429a71874503924b64"
+          },
+          {
+            "name": "FBLogger",
+            "rawSha256": "5fedc569fa305315cd22d7642c3cfae01bf198f919c8cd1929f5dba60c44bb0f",
+            "prettySha256": "5b78358a73a6900d013f27628afaffe9b58fdb92dc37233690ec50441114c7c2"
+          },
+          {
+            "name": "invariant",
+            "rawSha256": "6f45b9e8cfbefb97fbd2228b6c44ec129c23fd9f341258b4b6d5f02d0c1fb20d",
+            "prettySha256": "0b18aa70ee3ce63e33985c19e80ed59bcfb9750b19af6dbe3469d4f0de08e4da"
+          },
+          {
+            "name": "justknobx",
+            "rawSha256": "35b69bfb6eb2529ac0ca18f9b9093192fa76803756e34f8cef416b6938b09406",
+            "prettySha256": "f42afc172240cd5ff466368ab522c6b917cdf148a6527126ecf1052ed718ec9e"
+          },
+          {
+            "name": "performance",
+            "rawSha256": "ed577c7e117be405f928e104b42958095350e36a37ad99abb5c4665bd3307278",
+            "prettySha256": "9bee7ad7d1941af3432757b1ce55c980030f812f0a5fb00916e906b8a0b6ced9"
+          },
+          {
+            "name": "performanceNow",
+            "rawSha256": "52b394d8670c08b9dcbcc4d3f0e232b86300c7529dd9534bdfc3c0659aa4c302",
+            "prettySha256": "415e5327e020372f7789e27dc42266a9cb3d6bbc2d8c47d0b751b93517a0475f"
+          },
+          {
+            "name": "Promise",
+            "rawSha256": "4185157686bf2c25facb2123f150e193ae7d908015bd599b207427cdfcaee362",
+            "prettySha256": "155f9db49618c55f808a982e38a99e12be212c0e24bf1f4de19ec624bd588957"
+          },
+          {
+            "name": "removeFromArray",
+            "rawSha256": "7706b13108c193d904cfc7ea9b810e7086a8ae8f11098346f0a27cac0492be8f",
+            "prettySha256": "c8e194de9e9463716c2f383406ae8269ddff1a9fe5fbc1a7559abcd2aaa666bb"
+          },
+          {
+            "name": "sprintf",
+            "rawSha256": "e62bca763481846a083dd6054df1b660ee8127310e500ae89e156dcc1ce611f8",
+            "prettySha256": "7860c49011bd89ed50d0db8ed061d00ec9a2ba42b75f298a10c3d6ef98888361"
+          },
+          {
+            "name": "WABaseProto",
+            "rawSha256": "e58322b917ee94dae1d3b13f56edc4168ee259b35e04934ba2c4642fa40e9d16",
+            "prettySha256": "17b2a75f1d4c2f1197bff1188d215e276359284153652ddac757d63bccbf4b94"
+          },
+          {
+            "name": "WABinary",
+            "rawSha256": "bf9bfee6dbcf637bf2ec2e028af3ba2ad237b71028e658e82a197a8190d74885",
+            "prettySha256": "03edbd33455894b148adb38944ff3c6a27b3102631d3c00bf1cdeea5480884d4"
+          },
+          {
+            "name": "WACustomError",
+            "rawSha256": "14681a84ec4a6aa216e815d6ae20a51b3758a17eface443b2bb3a2b0a98b8007",
+            "prettySha256": "5d1bdf0db1fc7934930362079c89db68a32e685cc1fa69bf80b922c5bfd883fa"
+          },
+          {
+            "name": "WAHasProperty",
+            "rawSha256": "ce805505984adefc3405eccc0d05bd3a69e50f7076bf9c6d3026fbc65753b772",
+            "prettySha256": "cf0558a470139e372976955e35563f61a6c158418a4a061dfd9bc8f487cbd1aa"
+          },
+          {
+            "name": "WAHex",
+            "rawSha256": "de6998dd66231e1c5f8b9a92804f2eec83cb16b1ec50ce09345b45ad0b00efc9",
+            "prettySha256": "3d28ad9eb342f6715bec66c8c38fd57a14497e07101f5f9b67fc3c9838e72ffe"
+          },
+          {
+            "name": "WALogger",
+            "rawSha256": "618329aa38be2e70081c28fa8fa1d5909ca84c7e9ce0347998780e50a33e84e2",
+            "prettySha256": "0406e777eb10eef04870576148db402f9aa20fe709545e0701a314d5b8583837"
+          },
+          {
+            "name": "WALoggerUtils",
+            "rawSha256": "ee08bc6b954c7fcee8a7e2356984b73502c54d35ffaff1a348869eabda967fc8",
+            "prettySha256": "e1baf5e4850088801148e9a6a46e6720e52efba4aca6f4a139f585fd162f364b"
+          },
+          {
+            "name": "WAProtoCompile",
+            "rawSha256": "8372d6032049844d9a2193c08157ae2cd8a188327ebd8a9a9bc8915f1873908e",
+            "prettySha256": "5a13a0d788df776bccf3f31d0ac029d176ebbba783b8dfcd0f78322527e7be15"
+          },
+          {
+            "name": "WAProtoConst",
+            "rawSha256": "d05cfab265e230e7eb0555cdc8939059f4d441d42c09ca58802a256b31c20e90",
+            "prettySha256": "81df9db77fae48ee6663df7c35e94a6f2f6a33675abc65029c5236b743076cfe"
+          },
+          {
+            "name": "WAProtoEntryLimitError",
+            "rawSha256": "0468d6eb6050a1ad3de0e9240148a7c8b2aaecc91a8f08c38dc695f8e21e1af2",
+            "prettySha256": "363485154d6d592262cb853382dd102cf723ecc6ad3f57f8972b8b1d15149cad"
+          },
+          {
+            "name": "WAProtoUtils",
+            "rawSha256": "a743ae3c1e39b0a606693fbbddafae3e2abc7f97d5d300db31b92a9a3e883206",
+            "prettySha256": "2885fa318ebb830e60a7e5f86e9a0237ba353f5230efa9c1ee30178d0ee9633a"
+          },
+          {
+            "name": "WAProtoValidate",
+            "rawSha256": "c1950baf10dac4d4bd9664c2d3b4b67e2d4a36c19ba92446169da3e13596e519",
+            "prettySha256": "60238656810c762dd7c4c14456d822a84ca179860b16ec61c9c0009cc09a885d"
+          },
+          {
+            "name": "WATagsLogger",
+            "rawSha256": "bf922bed57f3274bd89a9c987a8e5c723ad4af6c82df6da8a82b27a15a39c292",
+            "prettySha256": "670d58ecff95ae56c45a6af8dfb57d2e129954f5b6d28d9ae670e906c7a625cf"
+          },
+          {
+            "name": "WAWebProtobufsAdv.pb",
+            "rawSha256": "438d3b35b0190472513af55daf5e663997cebcee8fde56a6360de67e9e437a86",
+            "prettySha256": "4f1bc3f160ff0e5685abcd626eb5a8dcf46fc0ecfaa1757d638cc2765481e8f0"
+          },
+          {
+            "name": "WAWebProtobufsAea.pb",
+            "rawSha256": "7de41e67c655032ad71ade2384be95ac8358eee358179edb47f7dc86c4814d11",
+            "prettySha256": "417518c72cc3fcac34d0b29fb922a512ef8b6347b6662030de916833b4bead23"
+          },
+          {
+            "name": "WAWebProtobufsAICommon.pb",
+            "rawSha256": "5e5d305d38a59fb304a50a81a1abb8806797217fa8a82811d54896de14305911",
+            "prettySha256": "a4a57c0e89e3dbd94eaf4c50e8f64700efc1249118e9868d923cfc548ee0e9c9"
+          },
+          {
+            "name": "WAWebProtobufsAICommonDeprecated.pb",
+            "rawSha256": "fcc562ae5921d23281df3ee94b125bd5731a033ff2cd0c52dc582dc0236341fc",
+            "prettySha256": "69ea9ff12f6b8d25bda38a08aa315e9151942d16a1bb0ceaf7e031392500850f"
+          },
+          {
+            "name": "WAWebProtobufsCompanionReg.pb",
+            "rawSha256": "bda466b7ea82e54c8ab926f3601a869bae40171ffd9805fa747c1656fe073961",
+            "prettySha256": "e4a96af614c19f840b7dffbbf979245f35c201b4f2ca79bdeaba6bdb12bd6386"
+          },
+          {
+            "name": "WAWebProtobufsE2E.pb",
+            "rawSha256": "2231c0d391ab09a74bbcb1c0267acf3c595967145abfc9715f883947aef7e1a5",
+            "prettySha256": "8e7cf5459cf2dbe215cdb6891278ed766b499c77cb97f752fb9bc3fd366f29e4"
+          },
+          {
+            "name": "WAWebProtobufsMmsRetry.pb",
+            "rawSha256": "77f4803a2b817c11cc9b8156796743d497f731481b0c52189c7e2f7be73e6419",
+            "prettySha256": "a5bdd4473f1cdce82da349e8a4240a6c656c154b832c8bb18df5e3de5d610470"
+          },
+          {
+            "name": "WAWebProtobufsProtocol.pb",
+            "rawSha256": "fca91cb07e3b5ab9fe1a31e46dad833abc6b359203658e790156a6c395e64ea5",
+            "prettySha256": "a9e25d2572eac4c0bf68e46bc70e39de53a794d176087f7205d4d17c90d0b668"
+          },
+          {
+            "name": "WAWebProtobufsServerSync.pb",
+            "rawSha256": "32855a0c4d17f23b0d70a2f687d347d3dccaf2b07c751821d5c89ff797920e21",
+            "prettySha256": "10dc12ef6fa467a64502a9ee19be09be0be5d765c916f4668949715ea9863b81"
+          },
+          {
+            "name": "WAWebProtobufsStatusAttributions.pb",
+            "rawSha256": "f4513ff8b2cc88c18104ff2061e8061882288062fdff1259adf95e177bd3a484",
+            "prettySha256": "426caa5c59676a6a6fcaf804d2cca3aedacd6554e6eacba29dfbe688619b4fb8"
+          }
+        ]
+      }
+    ]
+  },
+  "gateCoverage": {
+    "status": "blocked-on-provider-data-admission",
+    "totalAssignments": null,
+    "reason": "Every bound closure has zero static gate reads but one unresolved cr:6640 (Promise provider data). First-party data is admitted only for revisions 1052834804 and 1052828872; an empty gate list is not an ungated context until that admission and a matching runtime trace exist.",
+    "excluded": "decodeProtobuf reads justknobx 2451 and 7544 with unknown domains, so semantic decode operations are not bound to the original target."
+  },
+  "plannedTargets": [
+    {
+      "operation": "wa.message.use-case-labels@1",
+      "targets": ["whatsapp-original"]
+    },
+    {
+      "operation": "wa.message.use-case-secret@1",
+      "targets": ["whatsapp-original"]
+    },
+    {
+      "operation": "wa.message.addon-seal@1",
+      "targets": ["whatsapp-original"]
+    },
+    {
+      "operation": "wa.message.addon-open@1",
+      "targets": ["whatsapp-original"]
+    },
+    {
+      "operation": "wa.message.poll-vote.open@1",
+      "targets": ["library:baileys"]
+    },
+    {
+      "operation": "wa.message.event-response.open@1",
+      "targets": ["library:baileys"]
+    }
+  ],
+  "coverage": {
+    "uniqueAuthoredTests": 60,
+    "generatedShardTests": 18,
+    "inputCases": 1418,
+    "invocations": 79,
+    "contextRepetitions": 0,
+    "perTest": [
+      {
+        "id": "wa.message.addon-crypto-v1/labels/exact-members@1",
+        "invocations": 1,
+        "inputCases": 1,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/secret/label-known-answer/poll-vote@1",
+        "invocations": 1,
+        "inputCases": 3,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/secret/label-known-answer/enc-reaction@1",
+        "invocations": 1,
+        "inputCases": 3,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/secret/label-known-answer/enc-comment@1",
+        "invocations": 1,
+        "inputCases": 3,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/secret/label-known-answer/report-token@1",
+        "invocations": 1,
+        "inputCases": 3,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/secret/label-known-answer/event-response@1",
+        "invocations": 1,
+        "inputCases": 3,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/secret/label-known-answer/event-edit-encrypted@1",
+        "invocations": 1,
+        "inputCases": 3,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/secret/label-known-answer/poll-edit-encrypted@1",
+        "invocations": 1,
+        "inputCases": 3,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/secret/label-known-answer/poll-add-option@1",
+        "invocations": 1,
+        "inputCases": 3,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/secret/label-known-answer/message-edit@1",
+        "invocations": 1,
+        "inputCases": 3,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/secret/generated-shard-0@1",
+        "invocations": 1,
+        "inputCases": 32,
+        "kind": "generated-shard"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/secret/generated-shard-1@1",
+        "invocations": 1,
+        "inputCases": 32,
+        "kind": "generated-shard"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/secret/generated-shard-2@1",
+        "invocations": 1,
+        "inputCases": 32,
+        "kind": "generated-shard"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/secret/generated-shard-3@1",
+        "invocations": 1,
+        "inputCases": 32,
+        "kind": "generated-shard"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/secret/generated-shard-4@1",
+        "invocations": 1,
+        "inputCases": 32,
+        "kind": "generated-shard"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/secret/generated-shard-5@1",
+        "invocations": 1,
+        "inputCases": 32,
+        "kind": "generated-shard"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/secret/generated-shard-6@1",
+        "invocations": 1,
+        "inputCases": 32,
+        "kind": "generated-shard"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/secret/generated-shard-7@1",
+        "invocations": 1,
+        "inputCases": 32,
+        "kind": "generated-shard"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/secret/ikm-length-boundaries@1",
+        "invocations": 1,
+        "inputCases": 8,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/secret/info-concatenation-is-unframed@1",
+        "invocations": 1,
+        "inputCases": 2,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/secret/sender-order-sensitive@1",
+        "invocations": 1,
+        "inputCases": 3,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/secret/utf8-multibyte-fields@1",
+        "invocations": 1,
+        "inputCases": 4,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/secret/split-surrogate-per-field@1",
+        "invocations": 1,
+        "inputCases": 2,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/secret/empty-fields@1",
+        "invocations": 1,
+        "inputCases": 2,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/secret/label-is-exact-bytes@1",
+        "invocations": 1,
+        "inputCases": 6,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/secret/secret-bit-sensitivity-256@1",
+        "invocations": 1,
+        "inputCases": 256,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/seal/kind-known-answer/reaction@1",
+        "invocations": 1,
+        "inputCases": 2,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/seal/kind-known-answer/poll-vote@1",
+        "invocations": 1,
+        "inputCases": 2,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/seal/kind-known-answer/comment@1",
+        "invocations": 1,
+        "inputCases": 2,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/seal/kind-known-answer/event-response@1",
+        "invocations": 1,
+        "inputCases": 2,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/seal/kind-known-answer/event-edit@1",
+        "invocations": 1,
+        "inputCases": 2,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/seal/kind-known-answer/poll-edit@1",
+        "invocations": 1,
+        "inputCases": 2,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/seal/kind-known-answer/poll-add-option@1",
+        "invocations": 1,
+        "inputCases": 2,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/seal/kind-known-answer/message-edit@1",
+        "invocations": 1,
+        "inputCases": 2,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/seal/iv-lengths@1",
+        "invocations": 1,
+        "inputCases": 6,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/seal/plaintext-lengths@1",
+        "invocations": 1,
+        "inputCases": 8,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/seal/empty-aad-equals-absent@1",
+        "invocations": 1,
+        "inputCases": 2,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/seal/aad-utf8-sender@1",
+        "invocations": 1,
+        "inputCases": 1,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/seal/deterministic-repeat@1",
+        "invocations": 1,
+        "inputCases": 2,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/seal/generated-shard-0@1",
+        "invocations": 1,
+        "inputCases": 24,
+        "kind": "generated-shard"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/seal/generated-shard-1@1",
+        "invocations": 1,
+        "inputCases": 24,
+        "kind": "generated-shard"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/seal/generated-shard-2@1",
+        "invocations": 1,
+        "inputCases": 24,
+        "kind": "generated-shard"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/seal/generated-shard-3@1",
+        "invocations": 1,
+        "inputCases": 24,
+        "kind": "generated-shard"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/open/known-answer-all-kinds@1",
+        "invocations": 1,
+        "inputCases": 8,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/open/tag-bitflips-128@1",
+        "invocations": 1,
+        "inputCases": 128,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/open/ciphertext-bitflips@1",
+        "invocations": 1,
+        "inputCases": 32,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/open/every-proper-prefix-and-extension@1",
+        "invocations": 1,
+        "inputCases": 22,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/open/aad-binding@1",
+        "invocations": 1,
+        "inputCases": 7,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/open/no-aad-kind-rejects-added-aad@1",
+        "invocations": 1,
+        "inputCases": 3,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/open/cross-message-replay@1",
+        "invocations": 1,
+        "inputCases": 3,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/open/cross-label-matrix@1",
+        "invocations": 1,
+        "inputCases": 64,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/open/swapped-or-substituted-senders@1",
+        "invocations": 1,
+        "inputCases": 4,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/open/secret-bitflips-256@1",
+        "invocations": 1,
+        "inputCases": 256,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/open/iv-variants@1",
+        "invocations": 1,
+        "inputCases": 5,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/open/recovery-after-rejections@1",
+        "invocations": 2,
+        "inputCases": 2,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/open/generated-shard-0@1",
+        "invocations": 1,
+        "inputCases": 24,
+        "kind": "generated-shard"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/open/generated-shard-1@1",
+        "invocations": 1,
+        "inputCases": 24,
+        "kind": "generated-shard"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/open/generated-shard-2@1",
+        "invocations": 1,
+        "inputCases": 24,
+        "kind": "generated-shard"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/open/generated-shard-3@1",
+        "invocations": 1,
+        "inputCases": 24,
+        "kind": "generated-shard"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/poll-vote-open/known-answer@1",
+        "invocations": 1,
+        "inputCases": 1,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/poll-vote-open/empty-vote@1",
+        "invocations": 1,
+        "inputCases": 1,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/poll-vote-open/order-and-duplicates-preserved@1",
+        "invocations": 1,
+        "inputCases": 1,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/poll-vote-open/thirty-two-options@1",
+        "invocations": 1,
+        "inputCases": 1,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/poll-vote-open/binding-rejections@1",
+        "invocations": 1,
+        "inputCases": 6,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/poll-vote-open/tag-tamper@1",
+        "invocations": 1,
+        "inputCases": 3,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/poll-vote-open/aad-required@1",
+        "invocations": 1,
+        "inputCases": 1,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/poll-vote-open/unknown-field-skipped@1",
+        "invocations": 1,
+        "inputCases": 1,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/poll-vote-open/non-32-byte-option-preserved@1",
+        "invocations": 1,
+        "inputCases": 1,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/poll-vote-open/lid-identities@1",
+        "invocations": 1,
+        "inputCases": 2,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/poll-vote-open/label-separation@1",
+        "invocations": 1,
+        "inputCases": 1,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/poll-vote-open/generated-shard-0@1",
+        "invocations": 1,
+        "inputCases": 24,
+        "kind": "generated-shard"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/poll-vote-open/generated-shard-1@1",
+        "invocations": 1,
+        "inputCases": 24,
+        "kind": "generated-shard"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/event-response-open/each-response-value@1",
+        "invocations": 1,
+        "inputCases": 4,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/event-response-open/presence-absent-versus-zero@1",
+        "invocations": 1,
+        "inputCases": 5,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/event-response-open/int64-timestamps@1",
+        "invocations": 1,
+        "inputCases": 4,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/event-response-open/int32-guest-count@1",
+        "invocations": 1,
+        "inputCases": 4,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/event-response-open/binding-rejections@1",
+        "invocations": 1,
+        "inputCases": 5,
+        "kind": "authored"
+      },
+      {
+        "id": "wa.message.addon-crypto-v1/event-response-open/label-separation@1",
+        "invocations": 1,
+        "inputCases": 1,
+        "kind": "authored"
+      }
+    ]
+  },
+  "qualification": {
+    "originalExecuted": false,
+    "libraryExecuted": false,
+    "authoredReferenceControl": "all tests pass against the authored WebCrypto reference; mutation controls fail their targeted tests",
+    "blockers": [
+      "Original execution awaits a sandbox lease and provider-data admission for the selected revision.",
+      "Library execution awaits a full-package dependency admission and sandbox lease."
+    ]
+  }
+}

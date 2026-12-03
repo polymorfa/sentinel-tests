@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "kind": "portability-family-coverage@1",
+  "family": "language-neutral library conformance tooling",
+  "generatedAt": "2026-11-15T22:56:11.631Z",
+  "suites": [
+    {
+      "id": "library.portability.value-fidelity-v1",
+      "tests": 42,
+      "uniqueAuthoredCases": 25,
+      "authoredInputValues": null,
+      "generatedProbes": {
+        "batches": 16,
+        "values": 384,
+        "seed": "0x9e3779b9"
+      },
+      "repetitionsWithinSession": {
+        "test": "session-repeat-stability",
+        "rounds": 3
+      }
+    },
+    {
+      "id": "wa.portability.session-lifetime.node-v1",
+      "tests": 17,
+      "uniqueAuthoredCases": 11,
+      "generatedProbes": {
+        "seededOrders": 6,
+        "invocations": 48
+      },
+      "repetitionsWithinSession": {
+        "repeatStability": 6,
+        "recoveryRepeats": 14
+      }
+    },
+    {
+      "id": "wa.portability.session-lifetime.curve-v1",
+      "tests": 23,
+      "uniqueAuthoredCases": 11,
+      "generatedProbes": {
+        "seededOrders": 6,
+        "generatedPairs": 12,
+        "invocations": 84
+      },
+      "repetitionsWithinSession": {
+        "repeatStability": 8,
+        "budget64": 64
+      }
+    },
+    {
+      "id": "library.portability.signal-session-store-v1",
+      "tests": 26,
+      "uniqueAuthoredCases": 8,
+      "generatedProbes": {
+        "exhaustiveModelSequences": 819,
+        "batches": 18
+      },
+      "repetitionsWithinSession": null
+    }
+  ],
+  "limitations": [
+    "Counts are per suite and context; generated probes and repetitions are not unique obligations.",
+    "Tooling suites (value-fidelity, protocol kit) establish adapter codec/protocol behavior, not WhatsApp or library protocol correctness.",
+    "No gate assignment matrix was executed; WA closure inventories are incomplete (cr:6640, cr:8712, work budget).",
+    "Passing results cover only the exact commit, binary, runtime, configuration and inputs recorded."
+  ],
+  "executionEvidence": {
+    "availability": "withheld-pending-owner-publication",
+    "scope": "This public metadata records authored suite obligations only. Runtime receipts, disagreements and minimized observed counterexamples remain private."
+  }
+}

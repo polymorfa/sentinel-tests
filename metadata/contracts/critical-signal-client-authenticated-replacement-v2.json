@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.signal.client-authenticated-identity-replacement-v2",
+  "version": 2,
+  "title": "Authenticated Client identity replacement, manual trust and cold recovery policy",
+  "file": "tests/critical-signal-client-authenticated-replacement-v2.test.ts",
+  "contractFile": "contracts/critical-signal-client-authenticated-replacement-v2.contract.ts",
+  "contractSha256": "ff7aa7ea99cf99fca12c6a0ef63f02102613628446e09a4b6909f00ab036b97a",
+  "operations": ["wa.signal.client-identity-replacement@1"],
+  "testIds": [
+    "wa.signal.client-authenticated-identity-replacement-v2/authenticated/trust-false/stateless-false/cold-false@2",
+    "wa.signal.client-authenticated-identity-replacement-v2/authenticated/trust-false/stateless-false/cold-true@2",
+    "wa.signal.client-authenticated-identity-replacement-v2/authenticated/trust-false/stateless-true/cold-false@2",
+    "wa.signal.client-authenticated-identity-replacement-v2/authenticated/trust-false/stateless-true/cold-true@2",
+    "wa.signal.client-authenticated-identity-replacement-v2/authenticated/trust-true/stateless-false/cold-false@2",
+    "wa.signal.client-authenticated-identity-replacement-v2/authenticated/trust-true/stateless-false/cold-true@2",
+    "wa.signal.client-authenticated-identity-replacement-v2/authenticated/trust-true/stateless-true/cold-false@2",
+    "wa.signal.client-authenticated-identity-replacement-v2/authenticated/trust-true/stateless-true/cold-true@2",
+    "wa.signal.client-authenticated-identity-replacement-v2/bad-mac/trust-false/stateless-false/cold-false@2",
+    "wa.signal.client-authenticated-identity-replacement-v2/bad-mac/trust-false/stateless-false/cold-true@2",
+    "wa.signal.client-authenticated-identity-replacement-v2/bad-mac/trust-false/stateless-true/cold-false@2",
+    "wa.signal.client-authenticated-identity-replacement-v2/bad-mac/trust-false/stateless-true/cold-true@2",
+    "wa.signal.client-authenticated-identity-replacement-v2/bad-mac/trust-true/stateless-false/cold-false@2",
+    "wa.signal.client-authenticated-identity-replacement-v2/bad-mac/trust-true/stateless-false/cold-true@2",
+    "wa.signal.client-authenticated-identity-replacement-v2/bad-mac/trust-true/stateless-true/cold-false@2",
+    "wa.signal.client-authenticated-identity-replacement-v2/bad-mac/trust-true/stateless-true/cold-true@2"
+  ],
+  "suiteSetup": {
+    "kind": "fixed-native-generated-synthetic-fixture@1",
+    "fixtureRawSha256": "2b9a7bbc5f0ad375c1df2235b6d8b5638c53f9bd780cc1bb976bedfbd7e786a7",
+    "fixtureLogicalSha256": "bb50105218320abdb827d92d26b0fb3c0488d64be505488b6f9ca78528e48c61",
+    "fixtureBytes": 4305,
+    "fixture": {
+      "badChangedIdentityMAC": "3308c8b89902122105f45b8df25a08776a5d7bc63571e2ed575958105bf9d7ec03b11109a6cf7e85071a2105b9ba494b28087bc7ea2b5ff3d21428dda614370808546e14615d281970afe66e2262330a210565d6dbd9e2cc96bf8f546ec62d85e5e0d429cb11fb8ddde0759e0db32b4ac50910001800223010902194718bf0931107ce10e6a0d7d5f180881782de6a5bf152df1a6c7b020d58d6c7ce9221eb0d011e26b43ae10c34be3a6d4b5abba67c28baa999cc0130bec09207",
+      "continuation": "3308c8b89902122105f45b8df25a08776a5d7bc63571e2ed575958105bf9d7ec03b11109a6cf7e85071a2105b9ba494b28087bc7ea2b5ff3d21428dda614370808546e14615d281970afe66e2262330a210565d6dbd9e2cc96bf8f546ec62d85e5e0d429cb11fb8ddde0759e0db32b4ac509100118002230fe6948b4f439fa8ce696002d2ba1d930253c2d7837a0b8128b267b020d36bbb828eee4e788d48e30af3a9884f76c1245a652eb92974d9a9e28baa999cc0130bec09207",
+      "expectedA": "0a0141800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "expectedB": "0a0142800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "fixture": {
+        "identityPrivate": "58c9fb2ec2c6b13e279e7db57ce837c02aac1531504f71130d167cc8fb25a857",
+        "signedPrivate": "888b3f14aff80e36bb2d2cc26a72da2e1a99330962f5066c7c1dded1262ca665",
+        "signedId": 14983230,
+        "initialOneTimePrivate": "88d9a12e7b03afdac42e49ec9d4e5488e1b1e6d48c6eef6029e45dec09a9d562",
+        "initialOneTimeId": 4611143,
+        "reservedOneTimePrivate": "77076d0a7318a57d3c16c17251b26645df4c2f87ebc0992ab177fba51db92c2a",
+        "reservedOneTimeId": 4611144,
+        "ownRegistrationId": 0
+      },
+      "kind": "native-authenticated-replacement-fixture@1",
+      "negativeMutation": {
+        "changedBytes": 1,
+        "changedOffset": 168,
+        "kind": "outer-field4-inner-Signal-MAC-bit0@1",
+        "lengthStart": 77,
+        "macBytes": 8,
+        "macEnd": 176,
+        "macStart": 168,
+        "nativeWhisperSerializationMatched": true,
+        "negativeWireSHA256": "588243127159150fc185db22a491175581cc7a2545e5fde0c909ef3ab0bcdd07",
+        "outerField": 4,
+        "outerFinalOffset": 186,
+        "outerWireSHA256": "0a42ac56e939789382fa77022fec1fa37c6f6f32581676943a59acd46d2f8316",
+        "outsideMACUnchanged": true,
+        "payloadEnd": 176,
+        "payloadStart": 78,
+        "tagStart": 76,
+        "xor": 1
+      },
+      "oracle": "native sender roundtrip and declared state policy; not an independent whole-crypto known answer",
+      "publishedA": "3308c7b899021221058a49fa8a94224aaa8f5873404e01710ff9ef02169a75f90af4fbbc600796e0521a21050a6cf5e075c9970f14862db8a703a6c761f50b5182d17874908940556a22372222d301330a2105883ab58b3eb6db93b32bf91899a5b5175e7b21e96fff2cec02c83dff16ba1b271000180022a0013c5d070d1b75c418cef769bd7378a58969537a00e0ff60cbb99defb486fcfb43384264da4ea9821c1336f02d988da38944453331c4b30181704cbcec5a792ab87c5ccff256e0b4d61ba6a30a6964783875018882e66bfbd9445ac44fee9dc67edc2ad9de78adbe0eb7e9cb990272183ce5fac682ee5106f67d732cd16dfb731239590ba67dc827e849c49a9fb5ed8eed41d85d5e6de3294e74f3524c6489c2f25482ff52f9ea29c928b25030bec09207",
+      "publishedB": "330a2105883ab58b3eb6db93b32bf91899a5b5175e7b21e96fff2cec02c83dff16ba1b271001180022a001256aae85babf8c0808f75e08bf10a63f7f3aea97324c2583d777f609df493d7d45232c8883c3e1118fbc29b6318a3091ae57fed4f1c54458c6bb832fbb35f24933cb79765d00f4a161e2877a5a21a26592cdb0aa8a2f70f5fbe8c601ecdff0bef1b733d7fd0cb7b7d8fc1e45f79c016c8f90449239ca1a04b374538f2760eef43127ddc9a6439c6ceca5faf5962fb26d7248257d4d5ee3fe4cf8795acc555718558e5317f6188283",
+      "replacement": "3308c8b89902122105f45b8df25a08776a5d7bc63571e2ed575958105bf9d7ec03b11109a6cf7e85071a2105b9ba494b28087bc7ea2b5ff3d21428dda614370808546e14615d281970afe66e2262330a210565d6dbd9e2cc96bf8f546ec62d85e5e0d429cb11fb8ddde0759e0db32b4ac50910001800223010902194718bf0931107ce10e6a0d7d5f180881782de6a5bf152df1a6c7b020d58d6c7ce9221eb0d011e26b43ae10c34bf3a6d4b5abba67c28baa999cc0130bec09207",
+      "senderPublic": "b9ba494b28087bc7ea2b5ff3d21428dda614370808546e14615d281970afe66e"
+    }
+  },
+  "inputDomains": {
+    "autoTrustIdentity": [false, true],
+    "stateless": [false, true],
+    "coldBeforeReplacement": [false, true],
+    "enableDecryptedEventBuffer": false,
+    "finiteAssignments": 8,
+    "modes": ["authenticated", "bad-mac"],
+    "provider": "adapter-specific pinned native provider; runtime availability not established by metadata"
+  },
+  "oracle": {
+    "oldAB": "Independent published legacy-v3 Signal receive vectors; upstream GPLv3 attribution remains required alongside existing vector provenance.",
+    "replacement": "Native Sender builder/cipher-generated ciphertext retained once; policy/roundtrip control, not independent crypto KAT.",
+    "innerMAC": "The bad changed-identity message differs in exactly one located inner Signal MAC bit; outer protobuf field4 and8-byte MAC range are separately retained."
+  },
+  "scopeGroups": [
+    {
+      "testIdContains": "/authenticated/",
+      "property": "Actual authenticated replacement acceptance under AutoTrust, manual-trust refusal, stateless and cold persistence policy",
+      "cases": 8
+    },
+    {
+      "testIdContains": "/bad-mac/",
+      "property": "Failed changed-identity authentication conserves prior identity/session/prekey state and valid old-session recovery",
+      "cases": 8
+    }
+  ],
+  "migration": {
+    "priorId": "wa.signal.client-authenticated-identity-replacement",
+    "priorVersion": 1,
+    "priorSha256": "75ff8b8df0bfc05548bf19c4cdbd1f41130118c03eb7310214312d8d5b14b11f",
+    "reason": "Authored old-identity literal corrected against published outer field3; required optional observation fields now assert presence and use explicit null for absent comparison values. Requirements remain, absent fields fail; old source and receipts retained."
+  },
+  "gaps": [
+    "Original WhatsApp Client binding unavailable",
+    "Full AST/transitive gate inventory not prepared",
+    "Other provider/raw configuration assignments",
+    "Post-auth multi-store commit faults and crash/concurrency/cache/buffer transactions",
+    "Asynchronous identity event completeness/order",
+    "Remote/shadow/outer inbound stanzas and server acceptance",
+    "All other keys/peers/frames/schedules"
+  ],
+  "qualification": {
+    "runtimeObservationsImported": 0,
+    "currentWhatsApp": 0,
+    "wholeLibrary": false,
+    "statementCoverage": null,
+    "branchCoverage": null,
+    "formalGuarantee": false
+  },
+  "privacy": "Synthetic fixture only. No vendor source, paths, credentials, real accounts, private source pins or defect findings."
+}

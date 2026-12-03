@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "libsignal.sender-key-affected-callers-v2",
+  "version": 2,
+  "title": "Consumed libsignal affected callers with copied-source independence",
+  "file": "tests/critical-sender-key-callers-v2.test.ts",
+  "contractFile": "contracts/critical-sender-key-callers-v2.contract.ts",
+  "contractSha256": "a25ee169c030a71aa85c6fa7e9443b79a4e0d4fabc4062c7a205101472b820de",
+  "testIds": [
+    "libsignal.cbc/all256-last-padding-bytes-valid16-lengths-and-framing@1",
+    "libsignal.provision/real-ecdh-hkdf-hmac-cbc-and-authenticated-malformed-ciphertext@1",
+    "libsignal.sender-key/copied-source-independence-live-ciphertext-and-preparse-authentication@2"
+  ],
+  "operations": [
+    "libsignal.sender-key-affected-callers@1",
+    "wa.sender-key.sign@1",
+    "wa.sender-key.receive@1"
+  ],
+  "inputDomains": {
+    "allLastPaddingBytes": 256,
+    "validPaddingLengths": 16,
+    "ivLengths": [0, 1, 15, 16, 17],
+    "ciphertextLengths": [0, 1, 15, 16, 17, 31, 32, 33],
+    "aliasMutations": [
+      "none",
+      "ciphertext",
+      "source-buffer",
+      "source-signature",
+      "returned-preimage"
+    ],
+    "preParseSignatureBitChanges": 1
+  },
+  "migration": {
+    "priorId": "libsignal.sender-key-affected-callers",
+    "priorSha256": "22d419ede55b85a62a46a2c4a327ebba3c4ec02fb43470c909b8e8f4bfed4f7d",
+    "reason": "V1 incorrectly expected post-parse source-signature mutation to alter an already copied signature. V1 source and failed receipts remain unchanged. V2 preserves both CBC/provisioning rules, requires copied-source independence, and adds pre-parse tamper rejection/recovery through the actual group API."
+  },
+  "sourceBasis": {
+    "repository": "https://github.com/polymorfa/libsignal-protocol-go",
+    "commit": "a2adef2e8a11152628464ea640d1edac0798eaa5",
+    "path": "util/bytehelper/ByteHelper.go",
+    "firstLine": 50,
+    "lastLine": 68,
+    "sha256": "1a11d53154ada528c4f590c12b498ee95343f3075cff35e84ea6b859990c1a12"
+  },
+  "gaps": [
+    "Provisioning envelope/header/key parsing malformed domains outside this CBC patch are not qualified.",
+    "Serialize/SignedSerialize emission remains canonical; no received unknown-field roundtrip guarantee.",
+    "JSON/custom serializers and concurrent caller mutation remain unqualified.",
+    "Original WA provisioning equivalence is not claimed; this is dependency-specific affected-caller verification."
+  ],
+  "scope": "Dependency-specific finite input and source-characterization controls. No original WhatsApp provisioning equivalence or universal security claim."
+}

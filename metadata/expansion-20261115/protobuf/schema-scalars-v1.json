@@ -1,0 +1,4962 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.protobuf.schema-scalars-expansion-v1",
+  "version": 1,
+  "file": "tests/expansion-20261115-protobuf.test.ts",
+  "contractFile": "contracts/expansion-20261115/protobuf/schema-scalars-v1.contract.ts",
+  "contractSha256": "52088e7b2533f1327d31a01f3693885f4464cacfe5f400543a6787074b16a75a",
+  "testIds": [
+    "encode/ephemeral-sfixed32-boundaries/0",
+    "decode/ephemeral-sfixed32-boundaries/0",
+    "encode/ephemeral-sfixed64-boundaries-seed/0",
+    "encode/ephemeral-sfixed64-boundaries-seed/1",
+    "encode/ephemeral-sfixed64-boundaries-seed/2",
+    "encode/ephemeral-sfixed64-boundaries-seed/3",
+    "encode/ephemeral-sfixed64-boundaries-seed/4",
+    "encode/ephemeral-sfixed64-boundaries-seed/5",
+    "encode/ephemeral-sfixed64-boundaries-seed/6",
+    "encode/ephemeral-sfixed64-boundaries-seed/7",
+    "encode/ephemeral-sfixed64-boundaries-seed/8",
+    "encode/ephemeral-sfixed64-boundaries-seed/9",
+    "encode/ephemeral-sfixed64-boundaries-seed/10",
+    "encode/ephemeral-sfixed64-boundaries-seed/11",
+    "encode/ephemeral-sfixed64-boundaries-seed/12",
+    "encode/ephemeral-sfixed64-boundaries-seed/13",
+    "decode/ephemeral-sfixed64-boundaries-seed/0",
+    "decode/ephemeral-sfixed64-boundaries-seed/1",
+    "decode/ephemeral-sfixed64-boundaries-seed/2",
+    "decode/ephemeral-sfixed64-boundaries-seed/3",
+    "decode/ephemeral-sfixed64-boundaries-seed/4",
+    "decode/ephemeral-sfixed64-boundaries-seed/5",
+    "decode/ephemeral-sfixed64-boundaries-seed/6",
+    "decode/ephemeral-sfixed64-boundaries-seed/7",
+    "decode/ephemeral-sfixed64-boundaries-seed/8",
+    "decode/ephemeral-sfixed64-boundaries-seed/9",
+    "decode/ephemeral-sfixed64-boundaries-seed/10",
+    "decode/ephemeral-sfixed64-boundaries-seed/11",
+    "decode/ephemeral-sfixed64-boundaries-seed/12",
+    "decode/ephemeral-sfixed64-boundaries-seed/13",
+    "encode/money-int64-twos-complement-boundaries-seed/0",
+    "encode/money-int64-twos-complement-boundaries-seed/1",
+    "encode/money-int64-twos-complement-boundaries-seed/2",
+    "encode/money-int64-twos-complement-boundaries-seed/3",
+    "encode/money-int64-twos-complement-boundaries-seed/4",
+    "encode/money-int64-twos-complement-boundaries-seed/5",
+    "encode/money-int64-twos-complement-boundaries-seed/6",
+    "encode/money-int64-twos-complement-boundaries-seed/7",
+    "encode/money-int64-twos-complement-boundaries-seed/8",
+    "encode/money-int64-twos-complement-boundaries-seed/9",
+    "encode/money-int64-twos-complement-boundaries-seed/10",
+    "encode/money-int64-twos-complement-boundaries-seed/11",
+    "encode/money-int64-twos-complement-boundaries-seed/12",
+    "encode/money-int64-twos-complement-boundaries-seed/13",
+    "decode/money-int64-twos-complement-boundaries-seed/0",
+    "decode/money-int64-twos-complement-boundaries-seed/1",
+    "decode/money-int64-twos-complement-boundaries-seed/2",
+    "decode/money-int64-twos-complement-boundaries-seed/3",
+    "decode/money-int64-twos-complement-boundaries-seed/4",
+    "decode/money-int64-twos-complement-boundaries-seed/5",
+    "decode/money-int64-twos-complement-boundaries-seed/6",
+    "decode/money-int64-twos-complement-boundaries-seed/7",
+    "decode/money-int64-twos-complement-boundaries-seed/8",
+    "decode/money-int64-twos-complement-boundaries-seed/9",
+    "decode/money-int64-twos-complement-boundaries-seed/10",
+    "decode/money-int64-twos-complement-boundaries-seed/11",
+    "decode/money-int64-twos-complement-boundaries-seed/12",
+    "decode/money-int64-twos-complement-boundaries-seed/13",
+    "encode/label-negative-int32-ten-byte-wire/0",
+    "decode/label-negative-int32-ten-byte-wire/0",
+    "encode/money-offset-uint32-boundaries/0",
+    "decode/money-offset-uint32-boundaries/0",
+    "encode/reaction-signed-timestamp/0",
+    "decode/reaction-signed-timestamp/0",
+    "encode/finite-signed-byte-model/0",
+    "encode/finite-signed-byte-model/1",
+    "encode/finite-signed-byte-model/2",
+    "encode/finite-signed-byte-model/3",
+    "encode/finite-signed-byte-model/4",
+    "encode/finite-signed-byte-model/5",
+    "encode/finite-signed-byte-model/6",
+    "encode/finite-signed-byte-model/7",
+    "decode/finite-signed-byte-model/0",
+    "decode/finite-signed-byte-model/1",
+    "decode/finite-signed-byte-model/2",
+    "decode/finite-signed-byte-model/3",
+    "decode/finite-signed-byte-model/4",
+    "decode/finite-signed-byte-model/5",
+    "decode/finite-signed-byte-model/6",
+    "decode/finite-signed-byte-model/7",
+    "encode/ephemeral-presence-product/0",
+    "decode/ephemeral-presence-product/0",
+    "encode/mute-two-boolean-presence-product/0",
+    "decode/mute-two-boolean-presence-product/0",
+    "encode/pin-absence-false-true/0",
+    "decode/pin-absence-false-true/0",
+    "encode/star-absence-false-true/0",
+    "decode/star-absence-false-true/0",
+    "encode/money-currency-utf8/0",
+    "decode/money-currency-utf8/0",
+    "encode/contact-high-field-tags-utf8/0",
+    "decode/contact-high-field-tags-utf8/0",
+    "encode/location-ieee-double-little-endian/0",
+    "decode/location-ieee-double-little-endian/0",
+    "encode/location-ieee-float-exact-values/0",
+    "decode/location-ieee-float-exact-values/0",
+    "encode/emoji-float-and-string/0",
+    "decode/emoji-float-and-string/0",
+    "encode/poll-repeated-bytes-order-empty-duplicates/0",
+    "decode/poll-repeated-bytes-order-empty-duplicates/0",
+    "encode/quick-reply-repeated-strings/0",
+    "decode/quick-reply-repeated-strings/0",
+    "encode/nested-emoji-weights/0",
+    "decode/nested-emoji-weights/0",
+    "encode/label-all-declared-enums/0",
+    "decode/label-all-declared-enums/0",
+    "encode/required-epoch-explicit-zero/0",
+    "decode/required-epoch-explicit-zero/0",
+    "encode/required-participant-empty-is-present/0",
+    "decode/required-participant-empty-is-present/0",
+    "encode/signature-required-presence/0",
+    "decode/signature-required-presence/0",
+    "encode/meta-proof-repeated-audit-bytes/0",
+    "decode/meta-proof-repeated-audit-bytes/0",
+    "encode/cloudflare-optional-bytes-presence/0",
+    "decode/cloudflare-optional-bytes-presence/0",
+    "decode/money-field-order",
+    "decode/label-closed-enum-unknown",
+    "decode/money-last-singular",
+    "decode/contact-unknown-future-field",
+    "decode/pin-noncanonical-bool",
+    "decode/ephemeral-malformed-fixed-width",
+    "decode/money-malformed-varint",
+    "decode/poll-malformed-length",
+    "decode/invalid-wire-types",
+    "decode/known-wrong-wire",
+    "decode/required-epoch-missing",
+    "decode/required-participant-missing",
+    "decode/signature-each-required-field-omission",
+    "validate/required-fields-independent-of-decoding",
+    "lifetime/reject-recover-replay",
+    "roundtrip/known-wire-before-decoder",
+    "required/signature-all32-presence-assignments/encode",
+    "required/signature-all32-presence-assignments/decode",
+    "required/signature-all32-presence-assignments/validate",
+    "encode/optional-null-retains-input-distinction"
+  ],
+  "operations": [
+    "wa.protobuf.schema-encode@1",
+    "wa.protobuf.schema-decode@1",
+    "wa.protobuf.schema-validate@1"
+  ],
+  "sourcePins": [
+    {
+      "module": "WAWebHatchAttestationTransparencyProofProto.pb",
+      "rawSha256": "e064c0b3fc63edbae394da6d21ac96a93e36269f6453687ffec50d1abb044566",
+      "storedSha256": "7a4d9ce05904c29d184fdf110174ae20ff0f7384c61f2f654de2d238b231b979",
+      "variant": "primary",
+      "alternateRawSha256": ["5e83a4d3e59a526c8f4c69cf1c716a78a209ab41d644d3fca2d8496b2d5f483e"]
+    },
+    {
+      "module": "WAProtoConst",
+      "rawSha256": "d05cfab265e230e7eb0555cdc8939059f4d441d42c09ca58802a256b31c20e90",
+      "storedSha256": "81df9db77fae48ee6663df7c35e94a6f2f6a33675abc65029c5236b743076cfe",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "WAWebProtobufsEphemeral.pb",
+      "rawSha256": "10dc0ad78238c82eef4a757fbfc8e96d7747f98e2fddbb0cdb54bbc7e6faa5c2",
+      "storedSha256": "9a15144bd45d49e44ed8c1209ac8c12c411ff00dfc269eb0f597bdfa47b10895",
+      "variant": "primary",
+      "alternateRawSha256": ["799ae29ab84cb0cf548ad9cdf65a7b6e08382bb8bcbc8b90fb9eab2c828b2917"]
+    },
+    {
+      "module": "WAWebProtobufSyncAction.pb",
+      "rawSha256": "0dcc7c187c252238d1a7d101e28f5388769ed48d1ba9495164d331ef3f362faf",
+      "storedSha256": "025e426711dd3b813aecc156c2e93cc3632d4eeec78d9e79f9a06710a543d7cb",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "WAWebProtobufsProtocol.pb",
+      "rawSha256": "fca91cb07e3b5ab9fe1a31e46dad833abc6b359203658e790156a6c395e64ea5",
+      "storedSha256": "a9e25d2572eac4c0bf68e46bc70e39de53a794d176087f7205d4d17c90d0b668",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "$InternalEnum",
+      "rawSha256": "82b7b18d50af52e7f59e70338c869994bbfe707f85df522835b9c4d4b95cddb0",
+      "storedSha256": "2ceb4779145d3f716cdabff27facf6fec30f45f844896ccd78300320a44a69a9",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "WAWebProtobufsDeviceCapabilities.pb",
+      "rawSha256": "dc467f09b1bb0a36777b49d8e06793c85d74aa9f003421d1958a969aa385b831",
+      "storedSha256": "2ff163d4fd5cf9faccff1b3383c1e11eba19da5b93a78ad53867dc0a79876b8e",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "WAWebProtobufsChatLockSettings.pb",
+      "rawSha256": "3fcd17f54ccb0d292664f46c274fa5a8412f9969bb96c6dd14623dc9eddb34ab",
+      "storedSha256": "dae28862150b0fd568efeaa454a39909423b3a8fb671e2dc39106abe4502ec3e",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "WAWebProtobufsUserPassword.pb",
+      "rawSha256": "9f99fde18c0bb802bac829817d20fe06ab0b414067605df4bc14a51e03f216c0",
+      "storedSha256": "d980ff55b3a6678cf4cd702970940cc80439991021545847c5345fa0d04e0b84",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "WAWebProtobufsE2E.pb",
+      "rawSha256": "2231c0d391ab09a74bbcb1c0267acf3c595967145abfc9715f883947aef7e1a5",
+      "storedSha256": "8e7cf5459cf2dbe215cdb6891278ed766b499c77cb97f752fb9bc3fd366f29e4",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "WAWebProtobufsStatusAttributions.pb",
+      "rawSha256": "f4513ff8b2cc88c18104ff2061e8061882288062fdff1259adf95e177bd3a484",
+      "storedSha256": "426caa5c59676a6a6fcaf804d2cca3aedacd6554e6eacba29dfbe688619b4fb8",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "WAWebProtobufsServerSync.pb",
+      "rawSha256": "32855a0c4d17f23b0d70a2f687d347d3dccaf2b07c751821d5c89ff797920e21",
+      "storedSha256": "10dc12ef6fa467a64502a9ee19be09be0be5d765c916f4668949715ea9863b81",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "WAWebProtobufsMmsRetry.pb",
+      "rawSha256": "77f4803a2b817c11cc9b8156796743d497f731481b0c52189c7e2f7be73e6419",
+      "storedSha256": "a5bdd4473f1cdce82da349e8a4240a6c656c154b832c8bb18df5e3de5d610470",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "WAWebProtobufsCompanionReg.pb",
+      "rawSha256": "bda466b7ea82e54c8ab926f3601a869bae40171ffd9805fa747c1656fe073961",
+      "storedSha256": "e4a96af614c19f840b7dffbbf979245f35c201b4f2ca79bdeaba6bdb12bd6386",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "WAWebProtobufsAea.pb",
+      "rawSha256": "7de41e67c655032ad71ade2384be95ac8358eee358179edb47f7dc86c4814d11",
+      "storedSha256": "417518c72cc3fcac34d0b29fb922a512ef8b6347b6662030de916833b4bead23",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "WAWebProtobufsAdv.pb",
+      "rawSha256": "438d3b35b0190472513af55daf5e663997cebcee8fde56a6360de67e9e437a86",
+      "storedSha256": "4f1bc3f160ff0e5685abcd626eb5a8dcf46fc0ecfaa1757d638cc2765481e8f0",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "WAWebProtobufsAICommonDeprecated.pb",
+      "rawSha256": "fcc562ae5921d23281df3ee94b125bd5731a033ff2cd0c52dc582dc0236341fc",
+      "storedSha256": "69ea9ff12f6b8d25bda38a08aa315e9151942d16a1bb0ceaf7e031392500850f",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "WAWebProtobufsAICommon.pb",
+      "rawSha256": "5e5d305d38a59fb304a50a81a1abb8806797217fa8a82811d54896de14305911",
+      "storedSha256": "a4a57c0e89e3dbd94eaf4c50e8f64700efc1249118e9868d923cfc548ee0e9c9",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "WAProtoValidate",
+      "rawSha256": "c1950baf10dac4d4bd9664c2d3b4b67e2d4a36c19ba92446169da3e13596e519",
+      "storedSha256": "60238656810c762dd7c4c14456d822a84ca179860b16ec61c9c0009cc09a885d",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "WAProtoCompile",
+      "rawSha256": "8372d6032049844d9a2193c08157ae2cd8a188327ebd8a9a9bc8915f1873908e",
+      "storedSha256": "5a13a0d788df776bccf3f31d0ac029d176ebbba783b8dfcd0f78322527e7be15",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "WALogger",
+      "rawSha256": "618329aa38be2e70081c28fa8fa1d5909ca84c7e9ce0347998780e50a33e84e2",
+      "storedSha256": "0406e777eb10eef04870576148db402f9aa20fe709545e0701a314d5b8583837",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "WATagsLogger",
+      "rawSha256": "bf922bed57f3274bd89a9c987a8e5c723ad4af6c82df6da8a82b27a15a39c292",
+      "storedSha256": "670d58ecff95ae56c45a6af8dfb57d2e129954f5b6d28d9ae670e906c7a625cf",
+      "variant": "primary",
+      "alternateRawSha256": ["4dc70c45f02174308b53bf8edd43813800ac490a791d7b57b9dd64c2ad0ee2d6"]
+    },
+    {
+      "module": "asyncToGeneratorRuntime",
+      "rawSha256": "1eb042a0c4b98020d1c25e2929ef5b4c3968ca801aaa113b1edffa0e0914aac8",
+      "storedSha256": "147052b2a1cdc6d21087a611043d0974d5babedeeee624185babb023bbcf72f3",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "Promise",
+      "rawSha256": "4185157686bf2c25facb2123f150e193ae7d908015bd599b207427cdfcaee362",
+      "storedSha256": "155f9db49618c55f808a982e38a99e12be212c0e24bf1f4de19ec624bd588957",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "WALoggerUtils",
+      "rawSha256": "ee08bc6b954c7fcee8a7e2356984b73502c54d35ffaff1a348869eabda967fc8",
+      "storedSha256": "e1baf5e4850088801148e9a6a46e6720e52efba4aca6f4a139f585fd162f364b",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "WAHex",
+      "rawSha256": "de6998dd66231e1c5f8b9a92804f2eec83cb16b1ec50ce09345b45ad0b00efc9",
+      "storedSha256": "3d28ad9eb342f6715bec66c8c38fd57a14497e07101f5f9b67fc3c9838e72ffe",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "err",
+      "rawSha256": "dc56a5a7e56ebe34cddb9c95d63544c3a25143c93ceb1c40f5c5ba61b6a56153",
+      "storedSha256": "a26a1f88fe2c09505c0ec8e43d1a43c2299b6126ea7ea305c567bf7634fbeea0",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "fb-error",
+      "rawSha256": "05d167b7cd3aba9a5d59756a574d4eaff6eafd8b858b332413159f8a6abd00ea",
+      "storedSha256": "307b6ca497892e25dd4728993180402c12424f69f9c41d495324fbbf57cbe8d1",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "removeFromArray",
+      "rawSha256": "7706b13108c193d904cfc7ea9b810e7086a8ae8f11098346f0a27cac0492be8f",
+      "storedSha256": "c8e194de9e9463716c2f383406ae8269ddff1a9fe5fbc1a7559abcd2aaa666bb",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "performanceNow",
+      "rawSha256": "52b394d8670c08b9dcbcc4d3f0e232b86300c7529dd9534bdfc3c0659aa4c302",
+      "storedSha256": "415e5327e020372f7789e27dc42266a9cb3d6bbc2d8c47d0b751b93517a0475f",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "performance",
+      "rawSha256": "ed577c7e117be405f928e104b42958095350e36a37ad99abb5c4665bd3307278",
+      "storedSha256": "9bee7ad7d1941af3432757b1ce55c980030f812f0a5fb00916e906b8a0b6ced9",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "FBLogger",
+      "rawSha256": "5fedc569fa305315cd22d7642c3cfae01bf198f919c8cd1929f5dba60c44bb0f",
+      "storedSha256": "5b78358a73a6900d013f27628afaffe9b58fdb92dc37233690ec50441114c7c2",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "WAHasProperty",
+      "rawSha256": "ce805505984adefc3405eccc0d05bd3a69e50f7076bf9c6d3026fbc65753b772",
+      "storedSha256": "cf0558a470139e372976955e35563f61a6c158418a4a061dfd9bc8f487cbd1aa",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "decodeProtobuf",
+      "rawSha256": "1b6fd7d5a3dc759102296308184b6e800ee3ba5989f04925b68cd1095495ab7e",
+      "storedSha256": "a1dacb249671eedf03408e0f2b6e6fd992964fac7f8c292b378d56ea3f5eec42",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "justknobx",
+      "rawSha256": "35b69bfb6eb2529ac0ca18f9b9093192fa76803756e34f8cef416b6938b09406",
+      "storedSha256": "f42afc172240cd5ff466368ab522c6b917cdf148a6527126ecf1052ed718ec9e",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "invariant",
+      "rawSha256": "6f45b9e8cfbefb97fbd2228b6c44ec129c23fd9f341258b4b6d5f02d0c1fb20d",
+      "storedSha256": "0b18aa70ee3ce63e33985c19e80ed59bcfb9750b19af6dbe3469d4f0de08e4da",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "sprintf",
+      "rawSha256": "e62bca763481846a083dd6054df1b660ee8127310e500ae89e156dcc1ce611f8",
+      "storedSha256": "7860c49011bd89ed50d0db8ed061d00ec9a2ba42b75f298a10c3d6ef98888361",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "fb-error-lite",
+      "rawSha256": "f8129fa8f648b72f8140b44d5b22a2a9a389dc01c90d62c89b3631447650f5e3",
+      "storedSha256": "70182c28f267319e6122d9da5fa9d01bc3c60775130d33429a71874503924b64",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "Env",
+      "rawSha256": "9d791db81e07fd56c9a6f17a680be92f36b81ed201eb6a5c1c102e1bcd9dc523",
+      "storedSha256": "ad5c3d19c3db7a10d569dceb202b62801ac1014c42a99cf21d3249a124319082",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "WAProtoUtils",
+      "rawSha256": "a743ae3c1e39b0a606693fbbddafae3e2abc7f97d5d300db31b92a9a3e883206",
+      "storedSha256": "2885fa318ebb830e60a7e5f86e9a0237ba353f5230efa9c1ee30178d0ee9633a",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "WAProtoEntryLimitError",
+      "rawSha256": "0468d6eb6050a1ad3de0e9240148a7c8b2aaecc91a8f08c38dc695f8e21e1af2",
+      "storedSha256": "363485154d6d592262cb853382dd102cf723ecc6ad3f57f8972b8b1d15149cad",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "WACustomError",
+      "rawSha256": "14681a84ec4a6aa216e815d6ae20a51b3758a17eface443b2bb3a2b0a98b8007",
+      "storedSha256": "5d1bdf0db1fc7934930362079c89db68a32e685cc1fa69bf80b922c5bfd883fa",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "WABinary",
+      "rawSha256": "bf9bfee6dbcf637bf2ec2e028af3ba2ad237b71028e658e82a197a8190d74885",
+      "storedSha256": "03edbd33455894b148adb38944ff3c6a27b3102631d3c00bf1cdeea5480884d4",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "WABaseProto",
+      "rawSha256": "e58322b917ee94dae1d3b13f56edc4168ee259b35e04934ba2c4642fa40e9d16",
+      "storedSha256": "17b2a75f1d4c2f1197bff1188d215e276359284153652ddac757d63bccbf4b94",
+      "variant": "primary",
+      "alternateRawSha256": []
+    },
+    {
+      "module": "encodeProtobuf",
+      "rawSha256": "544e01930b2c0d9f232209556f80edb0e78eb9d3a96ea7c325805ce0aa028232",
+      "storedSha256": "35c9a8b1927c7a1d546e1960f4398293f060f7ff470d11c7d0a484014302a819",
+      "variant": "primary",
+      "alternateRawSha256": []
+    }
+  ],
+  "metrics": {
+    "authoredUniqueObligationGroups": 45,
+    "executableCells": 136,
+    "generatedProbePairs": 1293,
+    "plannedOperationProbes": 2739,
+    "originalExecutedCells": 0,
+    "libraryExecutedCells": 0,
+    "contextRepetitions": 0,
+    "statementCoverage": null,
+    "branchCoverage": null
+  },
+  "inputGroups": [
+    {
+      "id": "ephemeral-sfixed32-boundaries",
+      "probes": 11
+    },
+    {
+      "id": "ephemeral-sfixed64-boundaries-seed",
+      "probes": 437
+    },
+    {
+      "id": "money-int64-twos-complement-boundaries-seed",
+      "probes": 437
+    },
+    {
+      "id": "label-negative-int32-ten-byte-wire",
+      "probes": 11
+    },
+    {
+      "id": "money-offset-uint32-boundaries",
+      "probes": 9
+    },
+    {
+      "id": "reaction-signed-timestamp",
+      "probes": 5
+    },
+    {
+      "id": "finite-signed-byte-model",
+      "probes": 256
+    },
+    {
+      "id": "ephemeral-presence-product",
+      "probes": 9
+    },
+    {
+      "id": "mute-two-boolean-presence-product",
+      "probes": 9
+    },
+    {
+      "id": "pin-absence-false-true",
+      "probes": 3
+    },
+    {
+      "id": "star-absence-false-true",
+      "probes": 3
+    },
+    {
+      "id": "money-currency-utf8",
+      "probes": 7
+    },
+    {
+      "id": "contact-high-field-tags-utf8",
+      "probes": 14
+    },
+    {
+      "id": "location-ieee-double-little-endian",
+      "probes": 9
+    },
+    {
+      "id": "location-ieee-float-exact-values",
+      "probes": 7
+    },
+    {
+      "id": "emoji-float-and-string",
+      "probes": 7
+    },
+    {
+      "id": "poll-repeated-bytes-order-empty-duplicates",
+      "probes": 9
+    },
+    {
+      "id": "quick-reply-repeated-strings",
+      "probes": 4
+    },
+    {
+      "id": "nested-emoji-weights",
+      "probes": 4
+    },
+    {
+      "id": "label-all-declared-enums",
+      "probes": 21
+    },
+    {
+      "id": "required-epoch-explicit-zero",
+      "probes": 2
+    },
+    {
+      "id": "required-participant-empty-is-present",
+      "probes": 7
+    },
+    {
+      "id": "signature-required-presence",
+      "probes": 1
+    },
+    {
+      "id": "meta-proof-repeated-audit-bytes",
+      "probes": 5
+    },
+    {
+      "id": "cloudflare-optional-bytes-presence",
+      "probes": 6
+    }
+  ],
+  "caseCoverage": [
+    {
+      "id": "encode/ephemeral-sfixed32-boundaries/0",
+      "plannedProbes": 11,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/ephemeral-sfixed32-boundaries/0",
+      "plannedProbes": 11,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/ephemeral-sfixed64-boundaries-seed/0",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/ephemeral-sfixed64-boundaries-seed/1",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/ephemeral-sfixed64-boundaries-seed/2",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/ephemeral-sfixed64-boundaries-seed/3",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/ephemeral-sfixed64-boundaries-seed/4",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/ephemeral-sfixed64-boundaries-seed/5",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/ephemeral-sfixed64-boundaries-seed/6",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/ephemeral-sfixed64-boundaries-seed/7",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/ephemeral-sfixed64-boundaries-seed/8",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/ephemeral-sfixed64-boundaries-seed/9",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/ephemeral-sfixed64-boundaries-seed/10",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/ephemeral-sfixed64-boundaries-seed/11",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/ephemeral-sfixed64-boundaries-seed/12",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/ephemeral-sfixed64-boundaries-seed/13",
+      "plannedProbes": 21,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/ephemeral-sfixed64-boundaries-seed/0",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/ephemeral-sfixed64-boundaries-seed/1",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/ephemeral-sfixed64-boundaries-seed/2",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/ephemeral-sfixed64-boundaries-seed/3",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/ephemeral-sfixed64-boundaries-seed/4",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/ephemeral-sfixed64-boundaries-seed/5",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/ephemeral-sfixed64-boundaries-seed/6",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/ephemeral-sfixed64-boundaries-seed/7",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/ephemeral-sfixed64-boundaries-seed/8",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/ephemeral-sfixed64-boundaries-seed/9",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/ephemeral-sfixed64-boundaries-seed/10",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/ephemeral-sfixed64-boundaries-seed/11",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/ephemeral-sfixed64-boundaries-seed/12",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/ephemeral-sfixed64-boundaries-seed/13",
+      "plannedProbes": 21,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/money-int64-twos-complement-boundaries-seed/0",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/money-int64-twos-complement-boundaries-seed/1",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/money-int64-twos-complement-boundaries-seed/2",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/money-int64-twos-complement-boundaries-seed/3",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/money-int64-twos-complement-boundaries-seed/4",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/money-int64-twos-complement-boundaries-seed/5",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/money-int64-twos-complement-boundaries-seed/6",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/money-int64-twos-complement-boundaries-seed/7",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/money-int64-twos-complement-boundaries-seed/8",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/money-int64-twos-complement-boundaries-seed/9",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/money-int64-twos-complement-boundaries-seed/10",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/money-int64-twos-complement-boundaries-seed/11",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/money-int64-twos-complement-boundaries-seed/12",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/money-int64-twos-complement-boundaries-seed/13",
+      "plannedProbes": 21,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/money-int64-twos-complement-boundaries-seed/0",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/money-int64-twos-complement-boundaries-seed/1",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/money-int64-twos-complement-boundaries-seed/2",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/money-int64-twos-complement-boundaries-seed/3",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/money-int64-twos-complement-boundaries-seed/4",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/money-int64-twos-complement-boundaries-seed/5",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/money-int64-twos-complement-boundaries-seed/6",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/money-int64-twos-complement-boundaries-seed/7",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/money-int64-twos-complement-boundaries-seed/8",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/money-int64-twos-complement-boundaries-seed/9",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/money-int64-twos-complement-boundaries-seed/10",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/money-int64-twos-complement-boundaries-seed/11",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/money-int64-twos-complement-boundaries-seed/12",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/money-int64-twos-complement-boundaries-seed/13",
+      "plannedProbes": 21,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/label-negative-int32-ten-byte-wire/0",
+      "plannedProbes": 11,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["label"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/label-negative-int32-ten-byte-wire/0",
+      "plannedProbes": 11,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["label"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/money-offset-uint32-boundaries/0",
+      "plannedProbes": 9,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/money-offset-uint32-boundaries/0",
+      "plannedProbes": 9,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/reaction-signed-timestamp/0",
+      "plannedProbes": 5,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["reaction"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/reaction-signed-timestamp/0",
+      "plannedProbes": 5,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["reaction"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/finite-signed-byte-model/0",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/finite-signed-byte-model/1",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/finite-signed-byte-model/2",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/finite-signed-byte-model/3",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/finite-signed-byte-model/4",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/finite-signed-byte-model/5",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/finite-signed-byte-model/6",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/finite-signed-byte-model/7",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/finite-signed-byte-model/0",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/finite-signed-byte-model/1",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/finite-signed-byte-model/2",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/finite-signed-byte-model/3",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/finite-signed-byte-model/4",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/finite-signed-byte-model/5",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/finite-signed-byte-model/6",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/finite-signed-byte-model/7",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/ephemeral-presence-product/0",
+      "plannedProbes": 9,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/ephemeral-presence-product/0",
+      "plannedProbes": 9,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/mute-two-boolean-presence-product/0",
+      "plannedProbes": 9,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["mute"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/mute-two-boolean-presence-product/0",
+      "plannedProbes": 9,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["mute"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/pin-absence-false-true/0",
+      "plannedProbes": 3,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["pin"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/pin-absence-false-true/0",
+      "plannedProbes": 3,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["pin"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/star-absence-false-true/0",
+      "plannedProbes": 3,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["star"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/star-absence-false-true/0",
+      "plannedProbes": 3,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["star"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/money-currency-utf8/0",
+      "plannedProbes": 7,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/money-currency-utf8/0",
+      "plannedProbes": 7,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/contact-high-field-tags-utf8/0",
+      "plannedProbes": 14,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["contact"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/contact-high-field-tags-utf8/0",
+      "plannedProbes": 14,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["contact"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/location-ieee-double-little-endian/0",
+      "plannedProbes": 9,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["location"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/location-ieee-double-little-endian/0",
+      "plannedProbes": 9,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["location"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/location-ieee-float-exact-values/0",
+      "plannedProbes": 7,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["location"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/location-ieee-float-exact-values/0",
+      "plannedProbes": 7,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["location"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/emoji-float-and-string/0",
+      "plannedProbes": 7,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["emoji-weight"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/emoji-float-and-string/0",
+      "plannedProbes": 7,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["emoji-weight"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/poll-repeated-bytes-order-empty-duplicates/0",
+      "plannedProbes": 9,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["poll-vote"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/poll-repeated-bytes-order-empty-duplicates/0",
+      "plannedProbes": 9,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["poll-vote"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/quick-reply-repeated-strings/0",
+      "plannedProbes": 4,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["quick-reply"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/quick-reply-repeated-strings/0",
+      "plannedProbes": 4,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["quick-reply"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/nested-emoji-weights/0",
+      "plannedProbes": 4,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["emoji-weights"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/nested-emoji-weights/0",
+      "plannedProbes": 4,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["emoji-weights"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/label-all-declared-enums/0",
+      "plannedProbes": 21,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["label"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/label-all-declared-enums/0",
+      "plannedProbes": 21,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["label"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/required-epoch-explicit-zero/0",
+      "plannedProbes": 2,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["epoch"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/required-epoch-explicit-zero/0",
+      "plannedProbes": 2,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["epoch"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/required-participant-empty-is-present/0",
+      "plannedProbes": 7,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["participant"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/required-participant-empty-is-present/0",
+      "plannedProbes": 7,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["participant"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/signature-required-presence/0",
+      "plannedProbes": 1,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["signature"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/signature-required-presence/0",
+      "plannedProbes": 1,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["signature"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/meta-proof-repeated-audit-bytes/0",
+      "plannedProbes": 5,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["meta-proof"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/meta-proof-repeated-audit-bytes/0",
+      "plannedProbes": 5,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["meta-proof"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/cloudflare-optional-bytes-presence/0",
+      "plannedProbes": 6,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["cloudflare-proof"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/cloudflare-optional-bytes-presence/0",
+      "plannedProbes": 6,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["cloudflare-proof"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/money-field-order",
+      "plannedProbes": 6,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/label-closed-enum-unknown",
+      "plannedProbes": 2,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["label"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/money-last-singular",
+      "plannedProbes": 1,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/contact-unknown-future-field",
+      "plannedProbes": 4,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["contact"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/pin-noncanonical-bool",
+      "plannedProbes": 2,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["pin"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/ephemeral-malformed-fixed-width",
+      "plannedProbes": 8,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/money-malformed-varint",
+      "plannedProbes": 4,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/poll-malformed-length",
+      "plannedProbes": 4,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["poll-vote"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/invalid-wire-types",
+      "plannedProbes": 3,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["contact"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/known-wrong-wire",
+      "plannedProbes": 1,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["ephemeral"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/required-epoch-missing",
+      "plannedProbes": 1,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["epoch"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/required-participant-missing",
+      "plannedProbes": 1,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["participant"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "decode/signature-each-required-field-omission",
+      "plannedProbes": 5,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["signature"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "validate/required-fields-independent-of-decoding",
+      "plannedProbes": 4,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["epoch", "participant"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "lifetime/reject-recover-replay",
+      "plannedProbes": 6,
+      "invocations": 2,
+      "assertions": 2,
+      "schemas": ["ephemeral", "money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "roundtrip/known-wire-before-decoder",
+      "plannedProbes": 2,
+      "invocations": 2,
+      "assertions": 2,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "required/signature-all32-presence-assignments/encode",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["signature"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "required/signature-all32-presence-assignments/decode",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["signature"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "required/signature-all32-presence-assignments/validate",
+      "plannedProbes": 32,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["signature"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    },
+    {
+      "id": "encode/optional-null-retains-input-distinction",
+      "plannedProbes": 3,
+      "invocations": 1,
+      "assertions": 1,
+      "schemas": ["money"],
+      "gateInventory": "scenario-and-callers-current-primary",
+      "runtimeStatus": "pending-admission-and-lease"
+    }
+  ],
+  "gates": {
+    "revision": "1054085650",
+    "scope": "Primary codec/schema closure with separately inventoried caller superset",
+    "scenarioModules": 45,
+    "scenarioGates": [
+      {
+        "kind": "knobs",
+        "key": "2451",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "decodeProtobuf",
+            "variant": "primary",
+            "line": 120,
+            "column": 85,
+            "method": "_",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "knobs",
+        "key": "7544",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "decodeProtobuf",
+            "variant": "primary",
+            "line": 33,
+            "column": 9,
+            "method": "_",
+            "timing": "function-body"
+          }
+        ]
+      }
+    ],
+    "scenarioIssues": [
+      {
+        "code": "missing-module",
+        "module": "cr:6640"
+      }
+    ],
+    "callersModules": 83,
+    "callerGates": [
+      {
+        "kind": "abprops",
+        "key": "acp2_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebLimitSharingGatingUtils",
+            "variant": "primary",
+            "line": 15,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "acp2_futureproof_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebLimitSharingGatingUtils",
+            "variant": "primary",
+            "line": 18,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "acp2_group_chats_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebLimitSharingGatingUtils",
+            "variant": "primary",
+            "line": 21,
+            "column": 16,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "after_read_fallback_duration",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebAfterReadUtils",
+            "variant": "primary",
+            "line": 11,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "after_read_receiver_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebAfterReadUtils",
+            "variant": "primary",
+            "line": 8,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "after_read_sending_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebAfterReadUtils",
+            "variant": "primary",
+            "line": 5,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "ai_3p_bot_product_chat_rendering_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebBotBaseGating",
+            "variant": "primary",
+            "line": 48,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "ai_account_linking_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebBotBaseGating",
+            "variant": "primary",
+            "line": 63,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "ai_all_languages_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebBotBaseGating",
+            "variant": "primary",
+            "line": 39,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "ai_chat_meta_ai_home_default_landing_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebBotBaseGating",
+            "variant": "primary",
+            "line": 30,
+            "column": 16,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "ai_chat_meta_ai_home_web_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebBotBaseGating",
+            "variant": "primary",
+            "line": 27,
+            "column": 16,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "ai_chat_threads_infra_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebBotBaseGating",
+            "variant": "primary",
+            "line": 66,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "ai_fbid_migration_invoke_receive_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebSimpleSignalPNToFBIDMigration",
+            "variant": "primary",
+            "line": 226,
+            "column": 6,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "ai_forward_attribution_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebBotBaseGating",
+            "variant": "primary",
+            "line": 54,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "ai_group_participation_add_tee_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebBotGroupGatingUtils",
+            "variant": "primary",
+            "line": 37,
+            "column": 91,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "ai_group_participation_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebBotGroupGatingUtils",
+            "variant": "primary",
+            "line": 34,
+            "column": 91,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "ai_hatch_3p_bot_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebBotGroupGatingUtils",
+            "variant": "primary",
+            "line": 19,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "ai_hatch_3p_bot_group_add_companion_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebBotGroupGatingUtils",
+            "variant": "primary",
+            "line": 22,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "ai_hatch_3p_bot_group_add_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebBotGroupGatingUtils",
+            "variant": "primary",
+            "line": 22,
+            "column": 119,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "ai_reminders_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebBotBaseGating",
+            "variant": "primary",
+            "line": 36,
+            "column": 16,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "ai_retrigger_null_state_main_gate_v2_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebBotBaseGating",
+            "variant": "primary",
+            "line": 33,
+            "column": 45,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "ai_rich_response_forward_media_receiving_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebBotBaseGating",
+            "variant": "primary",
+            "line": 72,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "ai_rich_response_forward_receiving_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebBotBaseGating",
+            "variant": "primary",
+            "line": 69,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "ai_rich_response_forward_sending_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebBotBaseGating",
+            "variant": "primary",
+            "line": 75,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "ai_rich_response_grid_image_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebGenerateBotMetadata",
+            "variant": "primary",
+            "line": 140,
+            "column": 371,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "ai_rich_response_inline_links_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebGenerateBotMetadata",
+            "variant": "primary",
+            "line": 140,
+            "column": 1236,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "ai_rich_response_jarvis_forward_receiving_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebBotBaseGating",
+            "variant": "primary",
+            "line": 84,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "ai_rich_response_jarvis_forward_sending_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebBotBaseGating",
+            "variant": "primary",
+            "line": 81,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "ai_rich_response_post_citations_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebGenerateBotMetadata",
+            "variant": "primary",
+            "line": 140,
+            "column": 833,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "ai_rich_response_side_by_side_survey_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebGenerateBotMetadata",
+            "variant": "primary",
+            "line": 140,
+            "column": 1811,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "ai_rich_response_source_reporting_long_press_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebBotBaseGating",
+            "variant": "primary",
+            "line": 78,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "ai_rich_response_ur_media_grid_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebGenerateBotMetadata",
+            "variant": "primary",
+            "line": 140,
+            "column": 1432,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "ai_rich_response_zeitgeist_carousel_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebGenerateBotMetadata",
+            "variant": "primary",
+            "line": 140,
+            "column": 1033,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "ai_standard_bot_profile_group_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebBotGroupGatingUtils",
+            "variant": "primary",
+            "line": 13,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "ai_subscription_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebBotBaseGating",
+            "variant": "primary",
+            "line": 60,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "ai_subscription_metering_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebBotBaseGating",
+            "variant": "primary",
+            "line": 57,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "album_v2_min_items_to_send_album_with_caption",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebNewsletterGatingUtils",
+            "variant": "primary",
+            "line": 310,
+            "column": 13,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "album_v2_min_items_to_send_as_album_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebNewsletterGatingUtils",
+            "variant": "primary",
+            "line": 310,
+            "column": 103,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "bonsai_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebBotBaseGating",
+            "variant": "primary",
+            "line": 24,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "bonsai_supported_languages",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebBotBaseGating",
+            "variant": "primary",
+            "line": 20,
+            "column": 15,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "bot_3p_status",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebBotBaseGating",
+            "variant": "primary",
+            "line": 45,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "channel_status_forwarding_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebNewsletterGatingUtils",
+            "variant": "primary",
+            "line": 398,
+            "column": 17,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "channel_status_resharing_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebNewsletterGatingUtils",
+            "variant": "primary",
+            "line": 395,
+            "column": 17,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "channel_view_counts_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebNewsletterGatingUtils",
+            "variant": "primary",
+            "line": 65,
+            "column": 8,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          },
+          {
+            "module": "WAWebNewsletterGatingUtils",
+            "variant": "primary",
+            "line": 68,
+            "column": 8,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          },
+          {
+            "module": "WAWebNewsletterGatingUtils",
+            "variant": "primary",
+            "line": 71,
+            "column": 8,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "channels_capabilities_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebNewsletterGatingUtils",
+            "variant": "primary",
+            "line": 405,
+            "column": 391,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "channels_creation_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebNewsletterGatingUtils",
+            "variant": "primary",
+            "line": 80,
+            "column": 72,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "channels_creation_entrypoint_in_directory_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebNewsletterGatingUtils",
+            "variant": "primary",
+            "line": 334,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "channels_directory_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebNewsletterGatingUtils",
+            "variant": "primary",
+            "line": 102,
+            "column": 72,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "channels_directory_search_debounce_ms",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebNewsletterGatingUtils",
+            "variant": "primary",
+            "line": 105,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "channels_max_messages_batch_pull",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebNewsletterGatingUtils",
+            "variant": "primary",
+            "line": 157,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "channels_producer_insights_hide_deltas",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebNewsletterGatingUtils",
+            "variant": "primary",
+            "line": 262,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "channels_producer_insights_min_followers",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebNewsletterGatingUtils",
+            "variant": "primary",
+            "line": 259,
+            "column": 14,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "channels_ptv_forwarding_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebNewsletterGatingUtils",
+            "variant": "primary",
+            "line": 187,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "channels_quick_forwarding_button_mode",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebNewsletterGatingUtils",
+            "variant": "primary",
+            "line": 322,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "channels_recommended_v3_ui_limit",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebNewsletterGatingUtils",
+            "variant": "primary",
+            "line": 160,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "channels_status_consumption_entrypoints",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebNewsletterGatingUtils",
+            "variant": "primary",
+            "line": 414,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "directory_categories_display_newsletters_per_category_limit",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebNewsletterGatingUtils",
+            "variant": "primary",
+            "line": 117,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "dm_receiver_after_read_allow_values",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebAfterReadUtils",
+            "variant": "primary",
+            "line": 17,
+            "column": 10,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "ft_validation_failure_drop_placeholder",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebMessagingGatingUtils",
+            "variant": "primary",
+            "line": 28,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "group_size_bypassing_sampling",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebMessagingGatingUtils",
+            "variant": "primary",
+            "line": 4,
+            "column": 14,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "interactive_message_native_flow_killswitch",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebE2EProtoUtils",
+            "variant": "primary",
+            "line": 154,
+            "column": 63,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "limit_sharing_protocol_message_receiver_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebLimitSharingGatingUtils",
+            "variant": "primary",
+            "line": 12,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "meta_ai_in_app_survey_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebGenerateBotMetadata",
+            "variant": "primary",
+            "line": 140,
+            "column": 1630,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "newsletter_admin_invite_tos_id",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebNewsletterGatingUtils",
+            "variant": "primary",
+            "line": 96,
+            "column": 128,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "newsletter_admin_invite_tos_id_smb_web",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebNewsletterGatingUtils",
+            "variant": "primary",
+            "line": 96,
+            "column": 45,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "newsletter_creation_nux_id",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebNewsletterGatingUtils",
+            "variant": "primary",
+            "line": 99,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "newsletter_creation_tos_id",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebNewsletterGatingUtils",
+            "variant": "primary",
+            "line": 93,
+            "column": 124,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "newsletter_creation_tos_id_smb_web",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebNewsletterGatingUtils",
+            "variant": "primary",
+            "line": 93,
+            "column": 45,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "newsletter_tos_notice_id",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebNewsletterGatingUtils",
+            "variant": "primary",
+            "line": 90,
+            "column": 122,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "newsletter_tos_notice_id_smb_web",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebNewsletterGatingUtils",
+            "variant": "primary",
+            "line": 90,
+            "column": 45,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "opus_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebLimitSharingGatingUtils",
+            "variant": "primary",
+            "line": 4,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "opus_t",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebLimitSharingGatingUtils",
+            "variant": "primary",
+            "line": 8,
+            "column": 10,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "rt_receive_reporting_tag",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebMessagingGatingUtils",
+            "variant": "primary",
+            "line": 13,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "rt_receiver_missing_reporting_token_detection",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebMessagingGatingUtils",
+            "variant": "primary",
+            "line": 16,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "rt_sender_reporting_token_version",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebMessagingGatingUtils",
+            "variant": "primary",
+            "line": 22,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "rt_sender_v3_hybrid_mode",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebMessagingGatingUtils",
+            "variant": "primary",
+            "line": 10,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "rt_sync_reporting_tag",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebMessagingGatingUtils",
+            "variant": "primary",
+            "line": 19,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "rt_web_delay_processing",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebMessagingGatingUtils",
+            "variant": "primary",
+            "line": 25,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "saga_protobuf_ai_stardust_web",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebABPropsSaga",
+            "variant": "primary",
+            "line": 12,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "saga_v1_carousel",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebABPropsSaga",
+            "variant": "primary",
+            "line": 9,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "saga_v1_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebABPropsSaga",
+            "variant": "primary",
+            "line": 3,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "saga_v1_nux_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebABPropsSaga",
+            "variant": "primary",
+            "line": 15,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "saga_v1_reengagement_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebABPropsSaga",
+            "variant": "primary",
+            "line": 6,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "similar_channels_min_limit",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebNewsletterGatingUtils",
+            "variant": "primary",
+            "line": 247,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "smb_web_meta_ai_assistant_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebBotBaseGating",
+            "variant": "primary",
+            "line": 42,
+            "column": 45,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "status_chain_from_my_interaction_limit",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebStatusGatingUtils",
+            "variant": "primary",
+            "line": 119,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "status_companion_read_sync_fix_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebStatusGatingUtils",
+            "variant": "primary",
+            "line": 128,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "status_e2ee_send_over_status_stanza",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebStatusGatingUtils",
+            "variant": "primary",
+            "line": 89,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "status_full_my_status_header_is_posting_entrypoint_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebStatusGatingUtils",
+            "variant": "primary",
+            "line": 107,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "status_mentions_receiver",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebStatusGatingUtils",
+            "variant": "primary",
+            "line": 64,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "status_notify_broadcast_addressing_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebStatusGatingUtils",
+            "variant": "primary",
+            "line": 85,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "status_player_avatar_status_creation_entrypoint",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebStatusGatingUtils",
+            "variant": "primary",
+            "line": 104,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "status_pog_id_rotation_window_days",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebStatusGatingUtils",
+            "variant": "primary",
+            "line": 70,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "status_reaction_emojis",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebStatusGatingUtils",
+            "variant": "primary",
+            "line": 41,
+            "column": 22,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "status_viewer_action_psa_link_click_logging_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebStatusGatingUtils",
+            "variant": "primary",
+            "line": 76,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "support_message_feedback_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebABPropsSaga",
+            "variant": "primary",
+            "line": 18,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "visible_message_drop_placeholder_enabled_internal_only",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebMessagingGatingUtils",
+            "variant": "primary",
+            "line": 31,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "wa_status_chain_unseen_min_pog",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebStatusGatingUtils",
+            "variant": "primary",
+            "line": 113,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "wa_web_chaining_from_my_status",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebStatusGatingUtils",
+            "variant": "primary",
+            "line": 116,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "wa_web_enable_mention_message",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebStatusGatingUtils",
+            "variant": "primary",
+            "line": 67,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "wa_web_expansion_countries_bonsai_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebBotBaseGating",
+            "variant": "primary",
+            "line": 24,
+            "column": 76,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "wa_web_imagine_ur_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebGenerateBotMetadata",
+            "variant": "primary",
+            "line": 140,
+            "column": 11,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "wa_web_status_chain_from_chatlist",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebStatusGatingUtils",
+            "variant": "primary",
+            "line": 122,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "wa_web_status_chain_new_at_end",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebStatusGatingUtils",
+            "variant": "primary",
+            "line": 110,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "wa_web_status_composer_quick_replies_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebStatusGatingUtils",
+            "variant": "primary",
+            "line": 134,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "wa_web_status_resharer_flow_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebStatusGatingUtils",
+            "variant": "primary",
+            "line": 82,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "wa_web_status_viewer_side_poster_identifiers_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebStatusGatingUtils",
+            "variant": "primary",
+            "line": 73,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "wa_web_ur_bloks_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebGenerateBotMetadata",
+            "variant": "primary",
+            "line": 140,
+            "column": 655,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "wa_web_ur_imagine_video_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebGenerateBotMetadata",
+            "variant": "primary",
+            "line": 140,
+            "column": 185,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "wa_web_wrap_associated_child_message_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebE2EProtoGenerator",
+            "variant": "primary",
+            "line": 295,
+            "column": 341,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "wabai_message_rendering_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebBotBaseGating",
+            "variant": "primary",
+            "line": 51,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "waweb_status_close_friends_viewer_side_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebStatusGatingUtils",
+            "variant": "primary",
+            "line": 79,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "web_ai_group_open_support",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebBotGroupGatingUtils",
+            "variant": "primary",
+            "line": 34,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          },
+          {
+            "module": "WAWebBotGroupGatingUtils",
+            "variant": "primary",
+            "line": 37,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          },
+          {
+            "module": "WAWebBotGroupGatingUtils",
+            "variant": "primary",
+            "line": 50,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "web_batched_status_sending_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebStatusGatingUtils",
+            "variant": "primary",
+            "line": 101,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "web_biz_simple_signal_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebMessagingGatingUtils",
+            "variant": "primary",
+            "line": 34,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "web_channel_video_server_transcode_upload",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebChannelVideoServerTranscodeGating",
+            "variant": "primary",
+            "line": 3,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "web_shop_storefront_message",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebE2EProtoUtils",
+            "variant": "primary",
+            "line": 154,
+            "column": 208,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "web_status_bad_ux_logging_parity_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebStatusGatingUtils",
+            "variant": "primary",
+            "line": 131,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "web_status_drag_and_drop_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebStatusGatingUtils",
+            "variant": "primary",
+            "line": 125,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "web_status_likes_poster_counter_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebStatusGatingUtils",
+            "variant": "primary",
+            "line": 55,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "web_status_likes_send_v2_enabled",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebStatusGatingUtils",
+            "variant": "primary",
+            "line": 52,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "web_status_recv_via_smax",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebStatusGatingUtils",
+            "variant": "primary",
+            "line": 98,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "abprops",
+        "key": "web_status_send_via_smax",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebStatusGatingUtils",
+            "variant": "primary",
+            "line": 95,
+            "column": 9,
+            "method": "getABPropConfigValue",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "gkx",
+        "key": "13983",
+        "valueType": "boolean",
+        "reads": [
+          {
+            "module": "WAWebNewsletterGatingUtils",
+            "variant": "primary",
+            "line": 319,
+            "column": 9,
+            "method": "gkx",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "gkx",
+        "key": "16539",
+        "valueType": "boolean",
+        "reads": [
+          {
+            "module": "WAWebABProps",
+            "variant": "primary",
+            "line": 37,
+            "column": 24,
+            "method": "gkx",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "gkx",
+        "key": "20694",
+        "valueType": "boolean",
+        "reads": [
+          {
+            "module": "WAWebNewsletterGatingUtils",
+            "variant": "primary",
+            "line": 319,
+            "column": 30,
+            "method": "gkx",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "gkx",
+        "key": "26022",
+        "valueType": "boolean",
+        "reads": [
+          {
+            "module": "WAWebMessagePluginParseProtobuf",
+            "variant": "primary",
+            "line": 42,
+            "column": 28,
+            "method": "gkx",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "gkx",
+        "key": "26258",
+        "valueType": "boolean",
+        "reads": [
+          {
+            "module": "WAWebWid",
+            "variant": "primary",
+            "line": 51,
+            "column": 58,
+            "method": "gkx",
+            "timing": "function-body"
+          },
+          {
+            "module": "WAWebCrashlog",
+            "variant": "primary",
+            "line": 103,
+            "column": 10,
+            "method": "gkx",
+            "timing": "function-body"
+          },
+          {
+            "module": "WAWebCrashlog",
+            "variant": "primary",
+            "line": 163,
+            "column": 73,
+            "method": "gkx",
+            "timing": "function-body"
+          },
+          {
+            "module": "WAWebCrashlog",
+            "variant": "primary",
+            "line": 265,
+            "column": 51,
+            "method": "gkx",
+            "timing": "function-body"
+          },
+          {
+            "module": "WAWebCrashlog",
+            "variant": "primary",
+            "line": 304,
+            "column": 4,
+            "method": "gkx",
+            "timing": "function-body"
+          },
+          {
+            "module": "WAWebMessagePluginParseProtobuf",
+            "variant": "primary",
+            "line": 17,
+            "column": 8,
+            "method": "gkx",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "gkx",
+        "key": "26259",
+        "valueType": "boolean",
+        "reads": [
+          {
+            "module": "WAWebCrashlog",
+            "variant": "primary",
+            "line": 166,
+            "column": 5,
+            "method": "gkx",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "gkx",
+        "key": "9092",
+        "valueType": "boolean",
+        "reads": [
+          {
+            "module": "WAWebWid",
+            "variant": "primary",
+            "line": 51,
+            "column": 38,
+            "method": "gkx",
+            "timing": "function-body"
+          },
+          {
+            "module": "WAWebCrashlog",
+            "variant": "primary",
+            "line": 265,
+            "column": 32,
+            "method": "gkx",
+            "timing": "function-body"
+          },
+          {
+            "module": "WAWebCrashlog",
+            "variant": "primary",
+            "line": 304,
+            "column": 59,
+            "method": "gkx",
+            "timing": "function-body"
+          },
+          {
+            "module": "WAWebCrashlog",
+            "variant": "primary",
+            "line": 332,
+            "column": 59,
+            "method": "gkx",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "knobs",
+        "key": "2451",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebE2EProtoParser",
+            "variant": "primary",
+            "line": 285,
+            "column": 31,
+            "method": "_",
+            "timing": "function-body"
+          },
+          {
+            "module": "WAWebE2EProtoParser",
+            "variant": "primary",
+            "line": 303,
+            "column": 6,
+            "method": "_",
+            "timing": "function-body"
+          },
+          {
+            "module": "WAWebE2EProtoParser",
+            "variant": "primary",
+            "line": 322,
+            "column": 31,
+            "method": "_",
+            "timing": "function-body"
+          },
+          {
+            "module": "WAWebE2EProtoUtils",
+            "variant": "primary",
+            "line": 45,
+            "column": 6,
+            "method": "_",
+            "timing": "function-body"
+          },
+          {
+            "module": "decodeProtobuf",
+            "variant": "primary",
+            "line": 120,
+            "column": 85,
+            "method": "_",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "knobs",
+        "key": "2517",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebMessagePluginParseProtobuf",
+            "variant": "primary",
+            "line": 17,
+            "column": 29,
+            "method": "_",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "knobs",
+        "key": "4767",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebBotBaseGating",
+            "variant": "primary",
+            "line": 33,
+            "column": 17,
+            "method": "_",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "knobs",
+        "key": "5352",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebBotBaseGating",
+            "variant": "primary",
+            "line": 87,
+            "column": 51,
+            "method": "_",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "knobs",
+        "key": "7009",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "WAWebWid",
+            "variant": "primary",
+            "line": 51,
+            "column": 11,
+            "method": "_",
+            "timing": "function-body"
+          },
+          {
+            "module": "WAWebCrashlog",
+            "variant": "primary",
+            "line": 265,
+            "column": 4,
+            "method": "_",
+            "timing": "function-body"
+          }
+        ]
+      },
+      {
+        "kind": "knobs",
+        "key": "7544",
+        "valueType": "unknown",
+        "reads": [
+          {
+            "module": "decodeProtobuf",
+            "variant": "primary",
+            "line": 33,
+            "column": 9,
+            "method": "_",
+            "timing": "function-body"
+          }
+        ]
+      }
+    ],
+    "callerIssues": [
+      {
+        "code": "work-budget",
+        "module": "WAWebABPropsConfigs"
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 405
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebExperienceIdReceive",
+        "line": 10
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebWid",
+        "line": 158
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebFutureproofProtoUtils",
+        "line": 16
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebWid",
+        "line": 160
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebAssociationProtoUtils",
+        "line": 27
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebGenerateBotMetadata",
+        "line": 129
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebLimitSharingProtoUtils",
+        "line": 142
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebGenerateBotMetadata",
+        "line": 145
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebWid",
+        "line": 227
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebWid",
+        "line": 237
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebE2EProtoGenerator",
+        "line": 380
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebGenerateBotMetadata",
+        "line": 108
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebGenerateBotMetadata",
+        "line": 111
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebGenerateBotMetadata",
+        "line": 117
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebGenerateBotMetadata",
+        "line": 120
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebFutureproofProtoUtils",
+        "line": 12
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebFutureproofProtoUtils",
+        "line": 12
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebE2EProtoParser",
+        "line": 340
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebE2EProtoGenerator",
+        "line": 371
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebLimitSharingProtoUtils",
+        "line": 95
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebE2EProtoParser",
+        "line": 181
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 120
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 57
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebWid",
+        "line": 158
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 325
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 343
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebWid",
+        "line": 160
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebE2EProtoParserForCtwaContext",
+        "line": 19
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebE2EProtoUtils",
+        "line": 116
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebE2EProtoParser",
+        "line": 275
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebLimitSharingProtoUtils",
+        "line": 331
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebABProps",
+        "line": 45
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebLimitSharingProtoUtils",
+        "line": 34
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebFutureproofProtoUtils",
+        "line": 16
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebGenerateBotMetadata",
+        "line": 114
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebGenerateBotGroupMetadata",
+        "line": 18
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebE2EProtoGenerator",
+        "line": 234
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebGenerateBotMetadata",
+        "line": 140
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebFutureproofProtoUtils",
+        "line": 16
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebLimitSharingProtoUtils",
+        "line": 26
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebQuestionsProtoUtils",
+        "line": 73
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebGenerateBotMetadata",
+        "line": 140
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebE2EProtoGenerator",
+        "line": 226
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebGenerateBotMetadata",
+        "line": 140
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebWid",
+        "line": 158
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebWid",
+        "line": 160
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebWid",
+        "line": 225
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebWid",
+        "line": 235
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebE2EProtoParser",
+        "line": 280
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebGenerateBotMetadata",
+        "line": 114
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebThreadsMetadataProtoUtils",
+        "line": 15
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebWid",
+        "line": 164
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebLimitSharingProtoUtils",
+        "line": 173
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebGenerateBotMetadata",
+        "line": 140
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebFutureproofProtoUtils",
+        "line": 12
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebE2EProtoGenerator",
+        "line": 197
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebWid",
+        "line": 222
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebLimitSharingProtoUtils",
+        "line": 23
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebWid",
+        "line": 232
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebFutureproofProtoUtils",
+        "line": 16
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebE2EProtoGenerator",
+        "line": 206
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebFutureproofProtoUtils",
+        "line": 12
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebGenerateBotMetadata",
+        "line": 114
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebFutureproofProtoUtils",
+        "line": 16
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebFutureproofProtoUtils",
+        "line": 12
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebE2EProtoParser",
+        "line": 347
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebLimitSharingProtoUtils",
+        "line": 194
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebWid",
+        "line": 228
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebWid",
+        "line": 238
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebLimitSharingProtoUtils",
+        "line": 227
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebE2EProtoParser",
+        "line": 232
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebFutureproofProtoUtils",
+        "line": 12
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebGenerateBotMetadata",
+        "line": 43
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebE2EProtoGenerator",
+        "line": 452
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebLimitSharingProtoUtils",
+        "line": 248
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebABProps",
+        "line": 45
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebThreadsMetadataProtoUtils",
+        "line": 79
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebGenerateBotMetadata",
+        "line": 80
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebQuestionsProtoUtils",
+        "line": 73
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebLimitSharingProtoUtils",
+        "line": 184
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebLimitSharingProtoUtils",
+        "line": 205
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebE2EProtoGenerator",
+        "line": 226
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebBotMetadataProtoUtils",
+        "line": 60
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebLimitSharingProtoUtils",
+        "line": 73
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebE2EProtoParser",
+        "line": 137
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebE2EProtoParser",
+        "line": 265
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 102
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 108
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 111
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 123
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 126
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 129
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 132
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 135
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 138
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 141
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 144
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 147
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 150
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 154
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 163
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 166
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 175
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 178
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 181
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 184
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 190
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 193
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 196
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 199
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 202
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 205
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 208
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 211
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 214
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 217
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 220
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 223
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 226
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 229
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 232
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 235
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 238
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 241
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 244
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 250
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 265
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 268
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 27
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 271
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebLimitSharingProtoUtils",
+        "line": 272
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 277
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 283
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 30
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 304
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 307
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 313
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 316
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 328
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 33
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 331
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 337
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 340
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 346
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 349
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebLimitSharingProtoUtils",
+        "line": 353
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 353
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 356
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 359
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 36
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 362
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 365
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 368
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 371
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 374
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 377
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 380
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 383
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 389
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 39
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 392
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 42
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 45
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 48
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 51
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 54
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebStatusGatingUtils",
+        "line": 58
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebStatusGatingUtils",
+        "line": 61
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 74
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 77
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 80
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 87
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 114
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebBotReplaceMentionWidsWithPushnames",
+        "line": 167
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 254
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebNewsletterGatingUtils",
+        "line": 386
+      },
+      {
+        "code": "unrecognized-gate-provider",
+        "module": "WAWebE2EProtoGenerator",
+        "line": 295
+      },
+      {
+        "code": "unresolved-bootstrap-provider",
+        "module": "WAWebStructuredClone",
+        "line": 3
+      }
+    ],
+    "runtimeReadsObserved": false,
+    "assignmentModel": "Boolean only where decoder conditional establishes Boolean input model; raw provider domain is unknown",
+    "plannedAssignments": [
+      {
+        "knob2451": false,
+        "knob7544": false
+      },
+      {
+        "knob2451": false,
+        "knob7544": true
+      },
+      {
+        "knob2451": true,
+        "knob7544": false
+      },
+      {
+        "knob2451": true,
+        "knob7544": true
+      }
+    ],
+    "variantsQualified": false
+  },
+  "gaps": [
+    "No original or library execution is implied by authoring or fixture controls.",
+    "Caller validation, persistence, browser/worker bootstrap and server acceptance remain separate.",
+    "Signed zigzag and packed numeric schemas are not selected here; existing Image packed suite has separate ownership.",
+    "Unknown-field retention, arbitrary recursive depth, nonfinite floats and absent/undefined native values require additional observations.",
+    "Assignment products are authored models; raw provider domains remain unknown.",
+    "Cross-version additions/removals require distinct admitted source pins and runs; static schema identity comparison alone is not execution.",
+    "Fixed shared CLI/global saved catalog and trusted profile dispatch await sole integration owner.",
+    "Hatch schema absent in Baileys is explicit unsupported capability.",
+    "All original/library runs are pending; generated fixture controls have zero qualification credit."
+  ]
+}

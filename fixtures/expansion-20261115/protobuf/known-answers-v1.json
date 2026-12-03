@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "kind": "authored-wire-known-answers",
+  "version": 1,
+  "basis": "Protobuf wire encoding and reviewed schema field numbers. Literal independent anchors supplement the generated arithmetic oracle.",
+  "vectors": [
+    { "schema": "ephemeral", "message": { "duration": -1 }, "wire": "0dffffffff" },
+    {
+      "schema": "ephemeral",
+      "message": { "timestamp": "-9223372036854775808" },
+      "wire": "110000000000000080"
+    },
+    { "schema": "money", "message": { "value": "-1" }, "wire": "08ffffffffffffffffff01" },
+    {
+      "schema": "money",
+      "message": { "value": "9223372036854775807" },
+      "wire": "08ffffffffffffffff7f"
+    },
+    { "schema": "location", "message": { "degreesLatitude": 1.5 }, "wire": "09000000000000f83f" },
+    { "schema": "location", "message": { "speedInMps": 1.5 }, "wire": "450000c03f" },
+    {
+      "schema": "signature",
+      "message": {
+        "version": 0,
+        "namespace": "",
+        "timestamp": "0",
+        "epoch": { "inner": "0" },
+        "digest": { "$type": "bytes", "base64": "" }
+      },
+      "wire": "080012001800220208002a00"
+    }
+  ],
+  "implementationExecution": false
+}

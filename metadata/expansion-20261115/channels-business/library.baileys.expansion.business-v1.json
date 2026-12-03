@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "library.baileys.expansion.business-v1",
+  "version": 1,
+  "file": "tests/expansion-20261115-channels-business.test.ts",
+  "contractFile": "contracts/expansion-20261115/channels-business/channels-business.contract.ts",
+  "contractSha256": "3907b89a54780411bb9469b77004f22b3270900e5d9b395c810b0bf19e878353",
+  "testIds": [
+    "library.baileys.business/product-0-false@1",
+    "library.baileys.business/product-0-true@1",
+    "library.baileys.business/product-1-false@1",
+    "library.baileys.business/product-1-true@1",
+    "library.baileys.business/product-1000-false@1",
+    "library.baileys.business/product-1000-true@1",
+    "library.baileys.business/product-2147483647-false@1",
+    "library.baileys.business/product-2147483647-true@1",
+    "library.baileys.business/product-9007199254740991-false@1",
+    "library.baileys.business/product-9007199254740991-true@1",
+    "library.baileys.business/product-missing-versus-empty-and-origin@1",
+    "library.baileys.business/order-0@1",
+    "library.baileys.business/order-1@1",
+    "library.baileys.business/order-2@1",
+    "library.baileys.business/order-8@1",
+    "library.baileys.business/order-32@1",
+    "library.baileys.business/product-image-uploaded-urls@1"
+  ],
+  "operations": ["library.baileys.product-node@1", "library.baileys.order-node@1"],
+  "qualification": "authored-obligations-not-original-or-library-execution",
+  "sourceRevision": "1054085650",
+  "libraryCommit": "cf399c9866dd5b855cd4b87cd65b306becb333f8"
+}

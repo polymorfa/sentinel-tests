@@ -1,0 +1,647 @@
+[
+  {
+    "schemaVersion": 1,
+    "id": "wa.history.config-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": [
+      "wa.history.config.encode/absent@1",
+      "wa.history.config.decode/absent@1",
+      "wa.history.config.encode/fullSyncDaysLimit-boundaries@1",
+      "wa.history.config.decode/fullSyncDaysLimit-boundaries@1",
+      "wa.history.config.encode/fullSyncSizeMbLimit-boundaries@1",
+      "wa.history.config.decode/fullSyncSizeMbLimit-boundaries@1",
+      "wa.history.config.encode/storageQuotaMb-boundaries@1",
+      "wa.history.config.decode/storageQuotaMb-boundaries@1",
+      "wa.history.config.encode/recentSyncDaysLimit-boundaries@1",
+      "wa.history.config.decode/recentSyncDaysLimit-boundaries@1",
+      "wa.history.config.encode/thumbnailSyncDaysLimit-boundaries@1",
+      "wa.history.config.decode/thumbnailSyncDaysLimit-boundaries@1",
+      "wa.history.config.encode/initialSyncMaxMessagesPerChat-boundaries@1",
+      "wa.history.config.decode/initialSyncMaxMessagesPerChat-boundaries@1",
+      "wa.history.config.encode/capability-presence-shard-0@1",
+      "wa.history.config.decode/capability-presence-shard-0@1",
+      "wa.history.config.encode/capability-presence-shard-1@1",
+      "wa.history.config.decode/capability-presence-shard-1@1",
+      "wa.history.config.encode/capability-presence-shard-2@1",
+      "wa.history.config.decode/capability-presence-shard-2@1",
+      "wa.history.config.encode/channels-20@1",
+      "wa.history.config.decode/channels-20@1",
+      "wa.history.config.encode/channels-22@1",
+      "wa.history.config.decode/channels-22@1",
+      "wa.history.config.encode/channels-24@1",
+      "wa.history.config.decode/channels-24@1",
+      "wa.history.config.encode/channels-26@1",
+      "wa.history.config.decode/channels-26@1",
+      "wa.history.config.encode/channels-28@1",
+      "wa.history.config.decode/channels-28@1",
+      "wa.history.config.encode/channels-30@1",
+      "wa.history.config.decode/channels-30@1",
+      "wa.history.config.decode/last-scalar-2@1",
+      "wa.history.config.decode/last-scalar-0@1"
+    ],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "wa.history.original-boundaries-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": [
+      "wa.history.primary-more/state-0@1",
+      "wa.history.primary-more/state-1@1",
+      "wa.history.primary-more/state-2@1",
+      "wa.history.primary-more/state-3@1",
+      "wa.history.primary-more/state-4@1",
+      "wa.history.primary-more/state-5@1",
+      "wa.history.notification/context-relay-type-5@1",
+      "wa.history.notification/context-relay-type-0@1",
+      "wa.history.notification/context-relay-type-1@1",
+      "wa.history.notification/context-relay-type-null@1",
+      "wa.history.notification/context-history-type-5@1",
+      "wa.history.notification/context-history-type-0@1",
+      "wa.history.notification/context-history-type-1@1",
+      "wa.history.notification/context-history-type-null@1",
+      "wa.history.notification/context-other-type-5@1",
+      "wa.history.notification/context-other-type-0@1",
+      "wa.history.notification/context-other-type-1@1",
+      "wa.history.notification/context-other-type-null@1",
+      "wa.history.notification/progress-0@1",
+      "wa.history.notification/progress-1@1",
+      "wa.history.notification/progress-50@1",
+      "wa.history.notification/progress-99@1",
+      "wa.history.notification/progress-100@1",
+      "wa.history.notification/progress-101@1",
+      "wa.history.notification/progress--1@1",
+      "wa.history.notification/generate-explicitly-unsupported@1"
+    ],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "library.baileys.history-application-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": [
+      "library.baileys.history/empty-type-0@1",
+      "library.baileys.history/empty-type-1@1",
+      "library.baileys.history/empty-type-2@1",
+      "library.baileys.history/empty-type-3@1",
+      "library.baileys.history/empty-type-4@1",
+      "library.baileys.history/empty-type-5@1",
+      "library.baileys.history/empty-type-6@1",
+      "library.baileys.history/conversion-type-0@1",
+      "library.baileys.history/conversion-type-2@1",
+      "library.baileys.history/conversion-type-3@1",
+      "library.baileys.history/conversion-type-6@1",
+      "library.baileys.history/name-precedence-0@1",
+      "library.baileys.history/name-precedence-1@1",
+      "library.baileys.history/name-precedence-2@1",
+      "library.baileys.history/name-precedence-3@1",
+      "library.baileys.history/name-precedence-4@1",
+      "library.baileys.history/mapping-10@lid@1",
+      "library.baileys.history/mapping-20@s.whatsapp.net@1",
+      "library.baileys.history/mapping-1@g.us@1",
+      "library.baileys.history/receipt-false-20@s.whatsapp.net@1",
+      "library.baileys.history/receipt-false-30@lid@1",
+      "library.baileys.history/receipt-false-40@g.us@1",
+      "library.baileys.history/receipt-true-20@s.whatsapp.net@1",
+      "library.baileys.history/receipt-true-30@lid@1",
+      "library.baileys.history/receipt-true-40@g.us@1",
+      "library.baileys.history/timestamp-existing-0@1",
+      "library.baileys.history/timestamp-existing-10@1",
+      "library.baileys.history/timestamp-existing-null@1",
+      "library.baileys.history/business-128-participant-false@1",
+      "library.baileys.history/business-128-participant-true@1",
+      "library.baileys.history/business-129-participant-false@1",
+      "library.baileys.history/business-129-participant-true@1",
+      "library.baileys.history/pushnames-order-duplicates-empty@1",
+      "library.baileys.history/explicit-mapping-filter-and-no-dedup@1",
+      "library.baileys.history/progress-null@1",
+      "library.baileys.history/progress-0@1",
+      "library.baileys.history/progress-1@1",
+      "library.baileys.history/progress-99@1",
+      "library.baileys.history/progress-100@1",
+      "library.baileys.history/progress-101@1",
+      "library.baileys.history/all-three-message-orders@1",
+      "library.baileys.history/replay-same-mutated-vs-fresh-input@1",
+      "library.baileys.history/extract-direct@1",
+      "library.baileys.history/extract-ephemeral@1",
+      "library.baileys.history/extract-viewOnce@1",
+      "library.baileys.history/extract-missing@1",
+      "library.baileys.history/generated-length-0-seed-4853594e@1",
+      "library.baileys.history/generated-length-1-seed-4853594e@1",
+      "library.baileys.history/generated-length-2-seed-4853594e@1",
+      "library.baileys.history/generated-length-3-seed-4853594e@1",
+      "library.baileys.history/generated-length-31-seed-4853594e@1",
+      "library.baileys.history/generated-length-32-seed-4853594e@1",
+      "library.baileys.history/generated-length-255-seed-4853594e@1",
+      "library.baileys.history/generated-length-256-seed-4853594e@1"
+    ],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "wa.history.date-000-0-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": ["wa.history.date/context-000-0@1"],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "wa.history.date-000-1-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": ["wa.history.date/context-000-1@1"],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "wa.history.date-000-90-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": ["wa.history.date/context-000-90@1"],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "wa.history.date-001-0-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": ["wa.history.date/context-001-0@1"],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "wa.history.date-001-1-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": ["wa.history.date/context-001-1@1"],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "wa.history.date-001-90-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": ["wa.history.date/context-001-90@1"],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "wa.history.date-010-0-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": ["wa.history.date/context-010-0@1"],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "wa.history.date-010-1-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": ["wa.history.date/context-010-1@1"],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "wa.history.date-010-90-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": ["wa.history.date/context-010-90@1"],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "wa.history.date-011-0-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": ["wa.history.date/context-011-0@1"],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "wa.history.date-011-1-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": ["wa.history.date/context-011-1@1"],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "wa.history.date-011-90-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": ["wa.history.date/context-011-90@1"],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "wa.history.date-100-0-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": ["wa.history.date/context-100-0@1"],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "wa.history.date-100-1-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": ["wa.history.date/context-100-1@1"],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "wa.history.date-100-90-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": ["wa.history.date/context-100-90@1"],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "wa.history.date-101-0-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": ["wa.history.date/context-101-0@1"],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "wa.history.date-101-1-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": ["wa.history.date/context-101-1@1"],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "wa.history.date-101-90-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": ["wa.history.date/context-101-90@1"],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "wa.history.date-110-0-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": ["wa.history.date/context-110-0@1"],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "wa.history.date-110-1-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": ["wa.history.date/context-110-1@1"],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "wa.history.date-110-90-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": ["wa.history.date/context-110-90@1"],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "wa.history.date-111-0-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": ["wa.history.date/context-111-0@1"],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "wa.history.date-111-1-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": ["wa.history.date/context-111-1@1"],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "wa.history.date-111-90-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": ["wa.history.date/context-111-90@1"],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "wa.history.omission-215-0-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": ["wa.history.omission/schema-force-215-0@1"],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "wa.history.omission-215-1-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": ["wa.history.omission/schema-force-215-1@1"],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "wa.history.omission-216-0-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": ["wa.history.omission/schema-force-216-0@1"],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "wa.history.omission-216-1-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": ["wa.history.omission/schema-force-216-1@1"],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "wa.history.omission--1-0-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": ["wa.history.omission/schema-force--1-0@1"],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "wa.history.omission--1-1-v1",
+    "version": 1,
+    "file": "tests/expansion-20261115-history.test.ts",
+    "contractFile": "contracts/expansion-20261115/history/history.contract.ts",
+    "contractSha256": "bed8239adebb00f69d07f4f5e75df430d80074b6c22bcf1d553eb106138e7cda",
+    "testIds": ["wa.history.omission/schema-force--1-1@1"],
+    "qualification": "authored-not-runtime-qualified",
+    "gaps": [
+      "Original factories require separately admitted provider/bootstrap/variant/runtime closure; no source or library has executed merely because these assertions exist.",
+      "Queue persistence, chunk ordering/deduplication, progress, restart/reconnect and worker application require actual storage and readiness; library conversion does not establish them.",
+      "Config field products below are input domains, not server gate assignments. Remaining raw gate domains are unknown.",
+      "Network download, media authentication, account/server acceptance, general recursion and arbitrary schedules remain unqualified."
+    ]
+  }
+]

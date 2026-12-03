@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.app-state-snapshot-verification",
+  "version": 1,
+  "title": "Authenticated app-state snapshot/patch verification and persistent-state requirements",
+  "file": "tests/critical-snapshot-verification.test.ts",
+  "contractFile": "contracts/critical-snapshot/verification.contract.ts",
+  "contractSha256": "210fd7d70a0371d8a0504d443b43f6b46e0e8709815cc0f8b8516cf9d821a2e9",
+  "operations": ["wa.app-state.verify-sequence@1"],
+  "testIds": [
+    "wa.app-state.verify-sequence/authenticated-snapshot-and-patch@1",
+    "wa.app-state.verify-sequence/snapshot-mac-tamper-and-recovery@1",
+    "wa.app-state.verify-sequence/snapshot-ciphertext-tamper@1",
+    "wa.app-state.verify-sequence/snapshot-index-mac-tamper@1",
+    "wa.app-state.verify-sequence/snapshot-value-mac-tamper@1",
+    "wa.app-state.verify-sequence/snapshot-missing-key@1",
+    "wa.app-state.verify-sequence/malformed-protobuf@1",
+    "wa.app-state.verify-sequence/truncated-record-reject-without-panic@1",
+    "wa.app-state.verify-sequence/patch-snapshot-mac-tamper@1",
+    "wa.app-state.verify-sequence/patch-mac-tamper@1",
+    "wa.app-state.verify-sequence/patch-ciphertext-tamper@1",
+    "wa.app-state.verify-sequence/synthetic-storage-fault-no-partial-publication@1",
+    "wa.app-state.verify-sequence/requires-replay-rejection-at-decode-boundary@1",
+    "wa.app-state.verify-sequence/requires-no-version-rollback-at-decode-boundary@1",
+    "wa.app-state.verify-sequence/ordered-empty-patches@1"
+  ],
+  "properties": [
+    "Independent synthetic protobuf/AES-CBC/HKDF/HMAC/LTHash snapshot and overwrite-patch known answers",
+    "Snapshot, patch, content and index MAC tampering rejects before persistent state publication",
+    "Actual key absence and malformed/truncated inputs reject without publishing state",
+    "Latest per-index MAC, version and LTHash survive actual database connection reopen",
+    "Explicit decode-boundary replay/rollback and synthetic storage-fault atomicity requirements"
+  ],
+  "inputDomains": {
+    "collection": "critical_block",
+    "keyBytes": 32,
+    "indexMacBytes": 32,
+    "lthashBytes": 128,
+    "knownVersions": [0, 1, 2, 3],
+    "cases": 15,
+    "storageFaults": ["none", "fail-mac-insert"],
+    "storageFaultDefinition": "Fixed authored BEFORE INSERT trigger raises SQLite ABORT on the mutation-MAC table; no mocked store"
+  },
+  "gaps": [
+    "Original archived snapshot/patch binding requires real IndexedDB/Dexie storage and application/bootstrap providers; missing admission remains P0blocked",
+    "Gate domains, worker/bootstrap context and missing original providers are not supplied by these assertions",
+    "Processor/decode/storage API boundary differs from full application caller/event transaction boundaries",
+    "Replay/rollback and storage-fault rows express requirements and can remain failed; do not replace them with current target behavior",
+    "No universal proof, arbitrary snapshot history, real account/server acceptance or application UI/event publication claim"
+  ]
+}

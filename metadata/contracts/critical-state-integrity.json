@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.critical-state-integrity",
+  "version": 1,
+  "title": "Shared HKDF, authenticated AES-GCM and app-state LTHash contracts",
+  "file": "tests/critical-state-integrity.test.ts",
+  "contractFile": "contracts/critical-state/integrity.contract.ts",
+  "contractSha256": "fa8f56ba41ab16918eb0b443a97a757eff911b631783b18c23ac1a9789e223b1",
+  "operations": [
+    "wa.crypto.hkdf-sha256@1",
+    "wa.app-state.lthash@1",
+    "wa.crypto.aes-gcm-encrypt@1",
+    "wa.crypto.aes-gcm-decrypt@1"
+  ],
+  "testIds": [
+    "wa.crypto.hkdf-sha256/rfc5869-a1@1",
+    "wa.crypto.hkdf-sha256/rfc5869-a3@1",
+    "wa.crypto.hkdf-sha256/zero-length@1",
+    "wa.crypto.aes-gcm/nist-empty-encrypt@1",
+    "wa.crypto.aes-gcm/nist-four-block-encrypt@1",
+    "wa.crypto.aes-gcm/nist-four-block-decrypt@1",
+    "wa.crypto.aes-gcm/reject-ciphertext@1",
+    "wa.crypto.aes-gcm/reject-tag@1",
+    "wa.crypto.aes-gcm/reject-key@1",
+    "wa.crypto.aes-gcm/reject-iv@1",
+    "wa.crypto.aes-gcm/reject-aad@1",
+    "wa.crypto.aes-gcm/reject-truncated-tag@1",
+    "wa.app-state.lthash/independent-anchor-0@1",
+    "wa.app-state.lthash/independent-anchor-1@1",
+    "wa.app-state.lthash/independent-anchor-2@1",
+    "wa.app-state.lthash/exhaustive-three-values-length-0@1",
+    "wa.app-state.lthash/exhaustive-three-values-length-1@1",
+    "wa.app-state.lthash/exhaustive-three-values-length-2@1",
+    "wa.app-state.lthash/exhaustive-three-values-length-3@1",
+    "wa.app-state.lthash/subtract-wrap-and-order@1"
+  ],
+  "properties": [
+    "RFC5869 SHA256 known answers with explicit salt/default salt and zero output length",
+    "NIST GCM known ciphertext/tag and authenticated plaintext",
+    "Ciphertext, tag, key, IV, AAD and truncation tamper rejection followed by valid recovery",
+    "Independent 128-byte LTHash expansion anchors with little-endian modular arithmetic",
+    "All 40 sequences over three fixed mutation MACs at lengths0–3, including duplicates and reverse cancellation"
+  ],
+  "inputDomains": {
+    "hkdfOutputLengths": [0, 42],
+    "gcmIVBytes": 12,
+    "gcmTagBytes": 16,
+    "gcmKnownPlaintextBytes": [0, 64],
+    "lthashBytes": 128,
+    "lthashMutationValues": 3,
+    "lthashSequenceLengths": [0, 1, 2, 3],
+    "lthashSequences": 40
+  },
+  "gaps": [
+    "Authenticated Syncd snapshot/patch MAC validation and version/order/persistence atomicity remain unverified",
+    "Signal/Noise/session/sender-key and GraphQL server behavior remain unverified",
+    "Historical WA1052828872/1052834804 execution does not establish current-revision behavior",
+    "Caller/variant/bootstrap/gate scope outside the admitted three-root closure remains unverified",
+    "HKDF lengths beyond255, arbitrary GCM parameters, unbounded inputs/histories and side channels remain unverified",
+    "Finite known answers and exhaustive finite sequences are not a universal security or formal proof"
+  ]
+}

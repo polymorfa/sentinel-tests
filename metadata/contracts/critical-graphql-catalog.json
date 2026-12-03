@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.graphql.catalog",
+  "version": 1,
+  "title": "Persisted catalog document, variable and response compatibility",
+  "file": "tests/critical-graphql-catalog.test.ts",
+  "contractFile": "contracts/critical-graphql-catalog.contract.ts",
+  "contractSha256": "bc5cc9758f1ce33464af7d9315070555da7cbcedeb5ecf8cb503e766b1b09c58",
+  "operations": [
+    "wa.graphql.catalog-document@1",
+    "wa.graphql.catalog-wire-variables@1",
+    "wa.graphql.catalog-friendly-variables@1",
+    "wa.graphql.catalog-page@1"
+  ],
+  "testIds": [
+    "wa.graphql.catalog/document-catalog@1",
+    "wa.graphql.catalog/document-product@1",
+    "wa.graphql.catalog/document-collections@1",
+    "wa.graphql.catalog/wire-variables-missing-request@1",
+    "wa.graphql.catalog/wire-variables-null-request@1",
+    "wa.graphql.catalog/wire-variables-nested-unknown@1",
+    "wa.graphql.catalog/wire-variables-numeric-boolean-array@1",
+    "wa.graphql.catalog/friendly-defaults@1",
+    "wa.graphql.catalog/friendly-explicit@1",
+    "wa.graphql.catalog/friendly-limit-low@1",
+    "wa.graphql.catalog/friendly-limit-high@1",
+    "wa.graphql.catalog/friendly-dimension-low@1",
+    "wa.graphql.catalog/friendly-dimension-high@1",
+    "wa.graphql.catalog/friendly-cursor-boundary@1",
+    "wa.graphql.catalog/friendly-cursor-overflow@1",
+    "wa.graphql.catalog/page-empty@1",
+    "wa.graphql.catalog/page-single@1",
+    "wa.graphql.catalog/page-order-123@1",
+    "wa.graphql.catalog/page-order-321@1",
+    "wa.graphql.catalog/page-unicode@1",
+    "wa.graphql.catalog/page-empty-cursors@1",
+    "wa.graphql.catalog/page-large-string-id@1",
+    "wa.graphql.catalog/page-unknown-fields@1",
+    "wa.graphql.catalog/page-products-null@1",
+    "wa.graphql.catalog/page-paging-null@1",
+    "wa.graphql.catalog/page-missing-root@1",
+    "wa.graphql.catalog/page-null-root@1",
+    "wa.graphql.catalog/page-null-data@1",
+    "wa.graphql.catalog/page-products-number@1",
+    "wa.graphql.catalog/page-products-object@1",
+    "wa.graphql.catalog/page-products-string@1",
+    "wa.graphql.catalog/page-numeric-product-id@1",
+    "wa.graphql.catalog/page-duplicate-id@1",
+    "wa.graphql.catalog/page-null-product@1"
+  ],
+  "properties": [
+    "Persisted catalog, product and collection documents retain their exact local ID, operation kind and response discriminator.",
+    "Original Relay filters declared top-level variables, supplies its document default and derives the stable JSON request identifier; nested values remain intact.",
+    "The native friendly builder retains its stated numeric-string, dimension, cursor and JID policies; the original full caller is a separate unbound operation.",
+    "Document-bound response decoding retains selected product IDs/names, ordering, opaque cursors and Unicode; unselected extra fields do not appear in observations.",
+    "The finite malformed/null/missing/duplicate-ID cases retain literal expected local observations, including implementation policy disagreements."
+  ],
+  "inputDomains": {
+    "documents": 3,
+    "wireVariableCases": 4,
+    "friendlyBuilderCases": 8,
+    "responseCases": 19,
+    "maxProducts": 3,
+    "maxCursorBytes": 2049,
+    "maxInvocationsPerTest": 1
+  },
+  "oracleProvenance": [
+    {
+      "url": "https://raw.githubusercontent.com/polymorfa/hypermeow/7852ff1c171870a1fe43ce366799a00385572fd9/mex/spec.json",
+      "fileSha256": "35d8df331baae0e637b22b77f02b1df7736ba1b3615c213531fd2d6caac44c5f",
+      "scope": "Public persisted IDs, query kind and response discriminator; identity characterization only, not server registration"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/polymorfa/hypermeow/7852ff1c171870a1fe43ce366799a00385572fd9/business.go",
+      "fileSha256": "500155aaa511672f63a61aa4e95e305cd447f869ca76c4bcd7b5b6e0cac5c985",
+      "scope": "Friendly builder and page decoder local native API policy; no transport qualification"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/oxidezap/whatsapp-rust/1fcb58a272334604261eb23f5e2a3f1b54059a33/wacore/src/iq/mex_operations.rs",
+      "fileSha256": "ca62dec410314d5c118d1874dfd82e7ee81bd2f7ba95ff1960140b77f7d8da0a",
+      "scope": "Public catalog variable and response field shapes, explicitly heuristic and not server requiredness"
+    }
+  ],
+  "gaps": [
+    "Original Relay wire-variable filtering and native friendly construction are distinct operations; unsupported operations remain binding-unavailable.",
+    "Only the stated product ID/name and cursor observation projection is shared. Original normalization uses selected document fields; native domain decoding has its own policies.",
+    "No complete original request caller, account/sanction checks, transport, authentication, HTTP/MEX envelope, GraphQL server schema validation or server acceptance.",
+    "No full browser Relay configuration, gate domain closure, cross-page store publication/merging, deferred/streamed results, retries or universal proof.",
+    "Null/missing/duplicate-identity behavior is explicitly scoped local characterization; library differences require a policy decision before any fix."
+  ],
+  "groups": [
+    {
+      "id": "persisted-document-identity",
+      "prefix": "wa.graphql.catalog/document-",
+      "classification": "local-document-identity-characterization",
+      "expected": 3,
+      "testIds": [
+        "wa.graphql.catalog/document-catalog@1",
+        "wa.graphql.catalog/document-product@1",
+        "wa.graphql.catalog/document-collections@1"
+      ]
+    },
+    {
+      "id": "relay-wire-variable-pipeline",
+      "prefix": "wa.graphql.catalog/wire-variables-",
+      "classification": "original-relay-local-variable-and-identifier-semantics",
+      "expected": 4,
+      "testIds": [
+        "wa.graphql.catalog/wire-variables-missing-request@1",
+        "wa.graphql.catalog/wire-variables-null-request@1",
+        "wa.graphql.catalog/wire-variables-nested-unknown@1",
+        "wa.graphql.catalog/wire-variables-numeric-boolean-array@1"
+      ]
+    },
+    {
+      "id": "native-friendly-builder",
+      "prefix": "wa.graphql.catalog/friendly-",
+      "classification": "native-library-policy-original-caller-unbound",
+      "expected": 8,
+      "testIds": [
+        "wa.graphql.catalog/friendly-defaults@1",
+        "wa.graphql.catalog/friendly-explicit@1",
+        "wa.graphql.catalog/friendly-limit-low@1",
+        "wa.graphql.catalog/friendly-limit-high@1",
+        "wa.graphql.catalog/friendly-dimension-low@1",
+        "wa.graphql.catalog/friendly-dimension-high@1",
+        "wa.graphql.catalog/friendly-cursor-boundary@1",
+        "wa.graphql.catalog/friendly-cursor-overflow@1"
+      ]
+    },
+    {
+      "id": "document-bound-page-projection",
+      "prefix": "wa.graphql.catalog/page-",
+      "classification": "local-response-shape-cursor-order-and-normalization-policy",
+      "expected": 19,
+      "testIds": [
+        "wa.graphql.catalog/page-empty@1",
+        "wa.graphql.catalog/page-single@1",
+        "wa.graphql.catalog/page-order-123@1",
+        "wa.graphql.catalog/page-order-321@1",
+        "wa.graphql.catalog/page-unicode@1",
+        "wa.graphql.catalog/page-empty-cursors@1",
+        "wa.graphql.catalog/page-large-string-id@1",
+        "wa.graphql.catalog/page-unknown-fields@1",
+        "wa.graphql.catalog/page-products-null@1",
+        "wa.graphql.catalog/page-paging-null@1",
+        "wa.graphql.catalog/page-missing-root@1",
+        "wa.graphql.catalog/page-null-root@1",
+        "wa.graphql.catalog/page-null-data@1",
+        "wa.graphql.catalog/page-products-number@1",
+        "wa.graphql.catalog/page-products-object@1",
+        "wa.graphql.catalog/page-products-string@1",
+        "wa.graphql.catalog/page-numeric-product-id@1",
+        "wa.graphql.catalog/page-duplicate-id@1",
+        "wa.graphql.catalog/page-null-product@1"
+      ]
+    }
+  ],
+  "oracleBoundaries": {
+    "documentIdentity": "Fixed public native operation map metadata compared with separately admitted original documents; not a server registration oracle.",
+    "response": "Manually authored synthetic ID/name/list/cursor/shape literals. Null, missing and duplicate-ID expectations state local compatibility policy; GraphQL server type requiredness is unknown.",
+    "variables": "Original Relay variable filtering and native friendly construction are separate operations with visible support gaps. Neither qualifies a complete original request caller.",
+    "configuration": "Reference runtime/context admissions and library pins stay in private execution receipts; authored rules alone do not establish execution or browser rollout."
+  }
+}

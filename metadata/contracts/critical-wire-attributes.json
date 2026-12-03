@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.critical-wire-attributes",
+  "version": 1,
+  "title": "Shared string attribute presence and encoding contracts",
+  "file": "tests/critical-wire-attributes.test.ts",
+  "contractFile": "contracts/critical-wire-attributes.contract.ts",
+  "contractSha256": "646eced4dc08637a0744db74f69c8c38a7185b4c71308ad2dad9f5bcc6380f25",
+  "operations": ["wa.node.encode@1", "wa.node.decode@1"],
+  "testIds": [
+    "wa.critical-wire-attributes.encode/empty-null-content@1",
+    "wa.critical-wire-attributes.decode/empty-null-content@1",
+    "wa.critical-wire-attributes.encode/empty-empty-content@1",
+    "wa.critical-wire-attributes.decode/empty-empty-content@1",
+    "wa.critical-wire-attributes.encode/empty-byte-content@1",
+    "wa.critical-wire-attributes.decode/empty-byte-content@1",
+    "wa.critical-wire-attributes.encode/utf8-value@1",
+    "wa.critical-wire-attributes.decode/utf8-value@1",
+    "wa.critical-wire-attributes.encode/numeric-value@1",
+    "wa.critical-wire-attributes.decode/numeric-value@1",
+    "wa.critical-wire-attributes.encode/hex-value@1",
+    "wa.critical-wire-attributes.decode/hex-value@1"
+  ],
+  "properties": [
+    "A present empty-string attribute survives exact encoding and decoding",
+    "Attribute presence is independent of null, empty-byte and nonempty-byte content",
+    "One raw UTF-8, numeric-nibble and hexadecimal-nibble string attribute has literal known answers"
+  ],
+  "gaps": [
+    "One attribute only; multi-attribute map ordering is not qualified",
+    "This operation preserves input presence; live-server acceptance and library policy intent remain unobserved",
+    "JID values, unknown tokens, nested children, all strings and latest-revision behavior remain unverified"
+  ],
+  "inputDomains": {
+    "attributesPerNode": 1,
+    "attributeKey": "zq",
+    "stringValues": ["", "λ", "12345", "DEADBEEF"],
+    "emptyStringContentStates": ["null", "empty-bytes", "nonempty-bytes"]
+  }
+}

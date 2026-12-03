@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.mex-x.fatal-select",
+  "version": 1,
+  "title": "MEX fatal-extension selection breadth",
+  "file": "tests/expansion-20261115-mex.test.ts",
+  "contractFile": "contracts/expansion-20261115/mex/fatal-select.contract.ts",
+  "contractSha256": "5fafad3a4d51936dba6918623ff31dcd8cbee56990f5c0d4d95db494d5e6574f",
+  "operations": ["wa.graphql.mex-fatal-error.select@1"],
+  "testIds": [
+    "wa.mex-x.fatal-select/ordered-0@1",
+    "wa.mex-x.fatal-select/ordered-1@1",
+    "wa.mex-x.fatal-select/ordered-2@1",
+    "wa.mex-x.fatal-select/ordered-3@1",
+    "wa.mex-x.fatal-select/ordered-00@1",
+    "wa.mex-x.fatal-select/ordered-10@1",
+    "wa.mex-x.fatal-select/ordered-20@1",
+    "wa.mex-x.fatal-select/ordered-30@1",
+    "wa.mex-x.fatal-select/ordered-01@1",
+    "wa.mex-x.fatal-select/ordered-11@1",
+    "wa.mex-x.fatal-select/ordered-21@1",
+    "wa.mex-x.fatal-select/ordered-31@1",
+    "wa.mex-x.fatal-select/ordered-02@1",
+    "wa.mex-x.fatal-select/ordered-12@1",
+    "wa.mex-x.fatal-select/ordered-22@1",
+    "wa.mex-x.fatal-select/ordered-32@1",
+    "wa.mex-x.fatal-select/ordered-03@1",
+    "wa.mex-x.fatal-select/ordered-13@1",
+    "wa.mex-x.fatal-select/ordered-23@1",
+    "wa.mex-x.fatal-select/ordered-33@1",
+    "wa.mex-x.fatal-select/ordered-000@1",
+    "wa.mex-x.fatal-select/ordered-100@1",
+    "wa.mex-x.fatal-select/ordered-200@1",
+    "wa.mex-x.fatal-select/ordered-300@1",
+    "wa.mex-x.fatal-select/ordered-010@1",
+    "wa.mex-x.fatal-select/ordered-110@1",
+    "wa.mex-x.fatal-select/ordered-210@1",
+    "wa.mex-x.fatal-select/ordered-310@1",
+    "wa.mex-x.fatal-select/ordered-020@1",
+    "wa.mex-x.fatal-select/ordered-120@1",
+    "wa.mex-x.fatal-select/ordered-220@1",
+    "wa.mex-x.fatal-select/ordered-320@1",
+    "wa.mex-x.fatal-select/ordered-030@1",
+    "wa.mex-x.fatal-select/ordered-130@1",
+    "wa.mex-x.fatal-select/ordered-230@1",
+    "wa.mex-x.fatal-select/ordered-330@1",
+    "wa.mex-x.fatal-select/ordered-001@1",
+    "wa.mex-x.fatal-select/ordered-101@1",
+    "wa.mex-x.fatal-select/ordered-201@1",
+    "wa.mex-x.fatal-select/ordered-301@1",
+    "wa.mex-x.fatal-select/ordered-011@1",
+    "wa.mex-x.fatal-select/ordered-111@1",
+    "wa.mex-x.fatal-select/ordered-211@1",
+    "wa.mex-x.fatal-select/ordered-311@1",
+    "wa.mex-x.fatal-select/ordered-021@1",
+    "wa.mex-x.fatal-select/ordered-121@1",
+    "wa.mex-x.fatal-select/ordered-221@1",
+    "wa.mex-x.fatal-select/ordered-321@1",
+    "wa.mex-x.fatal-select/ordered-031@1",
+    "wa.mex-x.fatal-select/ordered-131@1",
+    "wa.mex-x.fatal-select/ordered-231@1",
+    "wa.mex-x.fatal-select/ordered-331@1",
+    "wa.mex-x.fatal-select/ordered-002@1",
+    "wa.mex-x.fatal-select/ordered-102@1",
+    "wa.mex-x.fatal-select/ordered-202@1",
+    "wa.mex-x.fatal-select/ordered-302@1",
+    "wa.mex-x.fatal-select/ordered-012@1",
+    "wa.mex-x.fatal-select/ordered-112@1",
+    "wa.mex-x.fatal-select/ordered-212@1",
+    "wa.mex-x.fatal-select/ordered-312@1",
+    "wa.mex-x.fatal-select/ordered-022@1",
+    "wa.mex-x.fatal-select/ordered-122@1",
+    "wa.mex-x.fatal-select/ordered-222@1",
+    "wa.mex-x.fatal-select/ordered-322@1",
+    "wa.mex-x.fatal-select/ordered-032@1",
+    "wa.mex-x.fatal-select/ordered-132@1",
+    "wa.mex-x.fatal-select/ordered-232@1",
+    "wa.mex-x.fatal-select/ordered-332@1",
+    "wa.mex-x.fatal-select/ordered-003@1",
+    "wa.mex-x.fatal-select/ordered-103@1",
+    "wa.mex-x.fatal-select/ordered-203@1",
+    "wa.mex-x.fatal-select/ordered-303@1",
+    "wa.mex-x.fatal-select/ordered-013@1",
+    "wa.mex-x.fatal-select/ordered-113@1",
+    "wa.mex-x.fatal-select/ordered-213@1",
+    "wa.mex-x.fatal-select/ordered-313@1",
+    "wa.mex-x.fatal-select/ordered-023@1",
+    "wa.mex-x.fatal-select/ordered-123@1",
+    "wa.mex-x.fatal-select/ordered-223@1",
+    "wa.mex-x.fatal-select/ordered-323@1",
+    "wa.mex-x.fatal-select/ordered-033@1",
+    "wa.mex-x.fatal-select/ordered-133@1",
+    "wa.mex-x.fatal-select/ordered-233@1",
+    "wa.mex-x.fatal-select/ordered-333@1",
+    "wa.mex-x.fatal-select/code-value-false@1",
+    "wa.mex-x.fatal-select/code-value-zero@1",
+    "wa.mex-x.fatal-select/code-value-empty-string@1",
+    "wa.mex-x.fatal-select/code-value-string-zero@1",
+    "wa.mex-x.fatal-select/code-value-object@1",
+    "wa.mex-x.fatal-select/code-value-negative@1",
+    "wa.mex-x.fatal-select/code-value-array@1",
+    "wa.mex-x.fatal-select/short-circuit-summary-then-null@1",
+    "wa.mex-x.fatal-select/short-circuit-summary-then-number@1",
+    "wa.mex-x.fatal-select/short-circuit-null-then-summary@1",
+    "wa.mex-x.fatal-select/short-circuit-coded-then-null@1",
+    "wa.mex-x.fatal-select/short-circuit-missing-extensions-then-summary@1",
+    "wa.mex-x.fatal-select/short-circuit-missing-extensions-then-coded@1",
+    "wa.mex-x.fatal-select/short-circuit-missing-extensions-only@1",
+    "wa.mex-x.fatal-select/short-circuit-null-extensions-only@1",
+    "wa.mex-x.fatal-select/short-circuit-eighth-summary@1",
+    "wa.mex-x.fatal-select/primitive-extensions-string@1",
+    "wa.mex-x.fatal-select/primitive-extensions-empty-string@1",
+    "wa.mex-x.fatal-select/primitive-extensions-number@1",
+    "wa.mex-x.fatal-select/primitive-extensions-true@1",
+    "wa.mex-x.fatal-select/primitive-extensions-false@1",
+    "wa.mex-x.fatal-select/container-empty-string@1",
+    "wa.mex-x.fatal-select/container-zero-length-object@1",
+    "wa.mex-x.fatal-select/container-string@1",
+    "wa.mex-x.fatal-select/container-number-zero@1",
+    "wa.mex-x.fatal-select/container-true@1",
+    "wa.mex-x.fatal-select/container-false@1",
+    "wa.mex-x.fatal-select/container-object-with-errors@1",
+    "wa.mex-x.fatal-select/container-nested-array@1",
+    "wa.mex-x.fatal-select/fallback-null-code-overwritten@1",
+    "wa.mex-x.fatal-select/fallback-path-and-locations-kept@1",
+    "wa.mex-x.fatal-select/fallback-truthy-non-true-summary-is-plain@1"
+  ],
+  "properties": [
+    "A summary marker without any error code still outranks every coded error, at any position.",
+    "error_code:null is uncoded; only null/undefined codes are skipped (false, 0, empty string and objects are coded).",
+    "With neither summary nor non-null code, only errors[0].extensions.error_code becomes 500; sibling fields and other errors stay unchanged.",
+    "Selection short-circuits: malformed elements after the winning element are never inspected; malformed elements before it reject.",
+    "Non-object extensions on errors[0] are not coerced and produce no fallback write in the observed sloppy-mode selector.",
+    "Non-array errors containers follow length/find semantics: empty-length values select nothing, other non-arrays reject."
+  ],
+  "gaps": [
+    "Input domain is a finite shape model, not all JSON values or error arrays.",
+    "Array-valued extensions are excluded because returnByValue observation cannot show a non-index property write.",
+    "Selection does not establish server error semantics, retry policy or transport behavior.",
+    "Strictness-dependent fallback writes characterize the observed compiled module, not every possible build."
+  ],
+  "inputDomains": {
+    "orderedKinds": ["plain", "null-code", "coded", "summary-uncoded"],
+    "orderedLengths": [1, 2, 3],
+    "orderedAssignments": 84,
+    "codeValueCases": 7,
+    "shortCircuitCases": 9,
+    "extensionTypeCases": 5,
+    "containerCases": 8,
+    "fallbackPreservationCases": 3,
+    "maxErrors": 8
+  },
+  "oracle": "Independent decision procedure written from the stated selection rule (summary === true first, then first non-nullish error_code, else index 0 receives 500). Source characterization of WAWebMexRelayEnvironment parseFatalExtensionError at 1052834804 and 1054085650; not a server or GraphQL-specification oracle.",
+  "waBoundary": "admitted-caller-operations",
+  "caseAccounting": {
+    "tests": 116,
+    "groups": [
+      {
+        "prefix": "ordered-",
+        "class": "generated",
+        "tests": 84,
+        "note": "exhaustive ordered product, 4 kinds x lengths 1..3"
+      },
+      {
+        "prefix": "code-value-",
+        "class": "authored",
+        "tests": 7
+      },
+      {
+        "prefix": "short-circuit-",
+        "class": "authored",
+        "tests": 9
+      },
+      {
+        "prefix": "primitive-extensions-",
+        "class": "authored",
+        "tests": 5
+      },
+      {
+        "prefix": "container-",
+        "class": "authored",
+        "tests": 8
+      },
+      {
+        "prefix": "fallback-",
+        "class": "authored",
+        "tests": 3
+      }
+    ],
+    "authored": 32,
+    "generated": 84,
+    "fieldRepetitions": 0,
+    "contextRepetitions": "separate per executed target; see coverage backlog"
+  },
+  "sourceIdentities": {
+    "characterizedRevisions": ["1052834804", "1054085650"],
+    "staticInventory": {
+      "revision": "1054085650",
+      "sourceForm": "cellar-pretty; raw SHA-256 recorded separately",
+      "roots": ["WAWebMexRelayEnvironment", "WAWebMexNativeClient"],
+      "rootRawSha256": {
+        "WAWebMexRelayEnvironment": "f1537f9688702bb7d7728f520c0e3bb65aeedc71ad60371aa7f20a1e7372272a",
+        "WAWebMexNativeClient": "0cfe8580e8adbd82c33762c51bae5a93b7a78f9abbc9a64d4bb412bf1c03c16d"
+      },
+      "closureModules": 101,
+      "missingModules": ["cr:6640", "cr:8712"],
+      "gateKeys": [
+        "gkx:26258:boolean",
+        "gkx:26259:boolean",
+        "gkx:27245:boolean",
+        "gkx:28506:boolean",
+        "gkx:6446:boolean",
+        "gkx:9841:boolean",
+        "knobs:1600:unknown",
+        "knobs:2451:unknown",
+        "knobs:7544:unknown"
+      ],
+      "unresolvedCodes": {
+        "missing-module": 2,
+        "unresolved-bootstrap-provider": 1
+      },
+      "complete": false,
+      "totalAssignments": null,
+      "analyzer": {
+        "version": 5,
+        "sourceSha256": "227dc637e157fb8708c4f58e3c7fd821d78fdff3fc3ad7ec48ff6b5818e54f82"
+      }
+    }
+  },
+  "referenceExecutionClass": "admitted-historical-caller-context-reference-v32-pending-lease",
+  "libraries": {
+    "baileys": {
+      "commit": "81345beb67ca3fb0eb79a2c20cd4ac24da517929",
+      "status": "binding-unavailable"
+    },
+    "zapo": {
+      "commit": "bceb268c846763a2cd0b494da830a54aacdc3818",
+      "status": "blocked-missing-generated-mex-module"
+    },
+    "hypermeow": {
+      "commit": "7852ff1c171870a1fe43ce366799a00385572fd9",
+      "status": "adapter-not-authored"
+    },
+    "whatsmeow": {
+      "commit": "2fc844fe169316190810ddc7983ce1ce53b99ab5",
+      "status": "adapter-not-authored"
+    }
+  },
+  "qualification": {
+    "serverAcceptance": false,
+    "wholeClientOrLibraryCompliance": false,
+    "gateDomainClosed": false,
+    "formalProof": false,
+    "controlSubject": "authored-fixture reference model and 20 named mutations"
+  }
+}

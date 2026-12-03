@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.app-state-unit-publication",
+  "version": 1,
+  "title": "Authenticated app-state unit publication",
+  "file": "tests/appstate-unit-publication.test.ts",
+  "contractFile": "contracts/appstate-unit-publication.contract.ts",
+  "contractFactory": "appStateUnitSuite",
+  "contractSha256": "81bbdd44d32ae5e64eb1ecf2cd31db9166cf8fe551c1198f0669eb0c304de3fa",
+  "testIds": [
+    "wa.app-state.unit-publication/valid-multi-record-snapshot@1",
+    "wa.app-state.unit-publication/valid-multi-record-patch@1",
+    "wa.app-state.unit-publication/late-value-mac-snapshot-recovery@1",
+    "wa.app-state.unit-publication/late-value-mac-patch-recovery@1",
+    "wa.app-state.unit-publication/late-ciphertext-snapshot-recovery@1",
+    "wa.app-state.unit-publication/late-ciphertext-patch-recovery@1",
+    "wa.app-state.unit-publication/late-index-mac-snapshot-recovery@1",
+    "wa.app-state.unit-publication/late-index-mac-patch-recovery@1"
+  ],
+  "operations": ["wa.app-state.unit-publication@1"],
+  "inputDomains": {
+    "recordsPerUnit": 2,
+    "failureRecordOrdinal": 2,
+    "baselineRecords": 1,
+    "corruptionKinds": 3,
+    "caseCount": 8,
+    "wholeBatchAtomicity": false,
+    "ciphertextMutationRequiresMACRejection": true,
+    "CBCMalformedPaddingQualified": false,
+    "localeFieldPresence": "message-present-locale-omitted",
+    "unboundedRecordsAndSchedules": true
+  },
+  "oracle": "Independently composed synthetic authenticated protobuf/AES-CBC/HKDF/HMAC/LTHash unit bytes and selected publication invariants. Published primitive controls qualify the first-party producer; this is not a published whole-protocol KAT or proof.",
+  "gaps": [
+    "Two records/failure ordinal2 and one inspected MAC row are bounded inputs; every store row, action, ordering and schedule remain open.",
+    "One actual push-name publication plus distinct source-characterized omitted-locale record; no locale application or two-published-action claim.",
+    "Ciphertext tamper with stale MAC verifies authentication rejection only; malformed CBC padding and deeper decryption failures remain separate.",
+    "Whole batch atomicity, account/channel authorization, source/provider/gate domains, server acceptance and current revision qualification remain open."
+  ],
+  "coverage": {
+    "statement": null,
+    "branch": null,
+    "formalProofs": 0,
+    "wholeProtocolKnownAnswer": false,
+    "executionEvidenceIncluded": false
+  },
+  "privacy": "Generic executable assertions and independent synthetic data only. No vendor source, private findings/pins/results/receipts."
+}

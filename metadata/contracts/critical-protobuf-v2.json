@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.protobuf.server-sync-v2",
+  "version": 2,
+  "title": "ServerSync protobuf wire answers, malformed input bounds and explicit schema-policy characterization",
+  "file": "tests/critical-protobuf-v2.test.ts",
+  "contractFile": "contracts/critical-protobuf-v2.contract.ts",
+  "contractSha256": "76bca791cd4e16e727c3905ced528f487e9a5c9befd8d595f5d374ef08174cfe",
+  "parent": {
+    "id": "wa.protobuf.server-sync",
+    "version": 1,
+    "sourceSha256": "fa97abff07a427db3820896b1b816b3220a07ae1f218e7c0081eab8ca3130526"
+  },
+  "migration": "All V1 assertions and inputs retained; add invalid unknown-field wire types6/7 to the malformed input family",
+  "operations": ["wa.protobuf.server-sync.encode@1", "wa.protobuf.server-sync.decode@1"],
+  "testIds": [
+    "wa.protobuf.server-sync-v2.encode/literal-wire-and-profile-order@2",
+    "wa.protobuf.server-sync-v2.decode/literal-wire@2",
+    "wa.protobuf.server-sync-v2.encode/uint64-boundaries-and-retained-seed@2",
+    "wa.protobuf.server-sync-v2.decode/uint64-boundaries-and-retained-seed@2",
+    "wa.protobuf.server-sync-v2.encode/finite-uint8-model@2",
+    "wa.protobuf.server-sync-v2.decode/finite-uint8-model@2",
+    "wa.protobuf.server-sync-v2.encode/uint32-boundaries@2",
+    "wa.protobuf.server-sync-v2.decode/uint32-boundaries@2",
+    "wa.protobuf.server-sync-v2.decode/field-order-six-permutations@2",
+    "wa.protobuf.server-sync-v2.decode/singular-last-value-and-submessage-merge@2",
+    "wa.protobuf.server-sync-v2.decode/repeated-message-order@2",
+    "wa.protobuf.server-sync-v2.decode/known-fields-with-unknown-wire0-1-2-5@2",
+    "wa.protobuf.server-sync-v2.decode/malformed-length-varint-overflow-and-invalid-tag@2",
+    "wa.protobuf.server-sync-v2.decode/all-nonempty-proper-prefixes-of-one-length-delimited-message@2",
+    "wa.protobuf.server-sync-v2.decode/characterization-known-field-wrong-wire-policy@2",
+    "wa.protobuf.server-sync-v2.decode/characterization-uint32-overflow-policy@2",
+    "wa.protobuf.server-sync-v2.decode/characterization-closed-enum-unknown-policy@2"
+  ],
+  "properties": [
+    "Literal ServerSync version, index, value, key ID, record, mutation, mutations, snapshot, patch, external blob and exit-code bytes",
+    "Proto2 optional presence distinguishes absent values, explicit zero, explicit empty bytes and empty nested messages",
+    "Unsigned64 values retain exact decimal meaning across all256 stated low-byte values, power-of-two boundaries and retained deterministic samples",
+    "Decoder field order, last singular scalar, merging repeated singular submessages and repeated message order",
+    "Known fields remain correct alongside unknown VARINT, I64, LEN and I32 fields",
+    "Truncated known lengths/varints, invalid wire types and uint64 varint overflow cannot become a successful decoded message",
+    "Every nonempty proper prefix of one fixed complete length-delimited uint64-max nested message is rejected"
+  ],
+  "inputDomains": {
+    "maxCases": 256,
+    "maxWireBytes": 4096,
+    "seed": "0x51c0d17",
+    "finiteUint8Values": 256
+  },
+  "classification": {
+    "schemaPolicyCharacterizationTestIds": [
+      "wa.protobuf.server-sync-v2.decode/characterization-known-field-wrong-wire-policy@2",
+      "wa.protobuf.server-sync-v2.decode/characterization-uint32-overflow-policy@2",
+      "wa.protobuf.server-sync-v2.decode/characterization-closed-enum-unknown-policy@2"
+    ],
+    "encoderOrdering": "Output byte ordering is a deterministic profile characterization; protobuf serialization is not canonical",
+    "knownFieldProjection": "Unknown field storage/re-emission is not observed by this contract"
+  },
+  "oracleBasis": [
+    {
+      "url": "https://protobuf.dev/programming-guides/encoding/",
+      "scope": "Independent literal field tags, base128 integers, length framing, field order and duplicate/message merge rules"
+    },
+    {
+      "url": "https://protobuf.dev/programming-guides/proto2/",
+      "scope": "Optional field presence, actual field type domains and schema rules; source-characterization rows remain explicitly distinct"
+    }
+  ],
+  "gaps": [
+    "This actual ServerSync schema has no signed scalar or packed repeated numeric field; those codec branches remain unverified",
+    "Known-field projection does not qualify unknown-field preservation/re-encoding or all protobuf schemas and extensions",
+    "Selected nonrecursive schemas have bounded schema nesting; recursive Message depth, arbitrary groups and general resource exhaustion remain unqualified",
+    "Raw justknob domains, caller configuration, browser bootstrap, app-state authentication/publication and server acceptance remain separate obligations",
+    "Finite enumeration and deterministic sampling are not formal, security or universal protocol proofs"
+  ]
+}

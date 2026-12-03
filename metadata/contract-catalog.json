@@ -1,0 +1,770 @@
+{
+  "schemaVersion": 1,
+  "scope": "authored shared CLI selections",
+  "suites": [
+    {
+      "id": "wa.wam.web-record-numeric-v1",
+      "version": 1,
+      "cases": 108,
+      "contract": "contracts/expansion-20261115/wam/wam-wire.contract.ts"
+    },
+    {
+      "id": "wa.wam.web-record-text-v1",
+      "version": 1,
+      "cases": 103,
+      "contract": "contracts/expansion-20261115/wam/wam-wire.contract.ts"
+    },
+    {
+      "id": "wa.wam.core-buffer-v1",
+      "version": 1,
+      "cases": 168,
+      "contract": "contracts/expansion-20261115/wam/wam-wire.contract.ts"
+    },
+    {
+      "id": "wa.wam.stream-portable-v1",
+      "version": 1,
+      "cases": 77,
+      "contract": "contracts/expansion-20261115/wam/wam-wire.contract.ts"
+    },
+    {
+      "id": "wa.workers-storage.queues-v1",
+      "version": 1,
+      "cases": 173,
+      "contract": "contracts/expansion-20261115/workers-storage/queues.contract.ts"
+    },
+    {
+      "id": "library.portability.value-fidelity-v1",
+      "version": 1,
+      "cases": 42,
+      "contract": "contracts/expansion-20261115/portability/value-fidelity-v1.contract.ts"
+    },
+    {
+      "id": "wa.portability.session-lifetime.node-v1",
+      "version": 1,
+      "cases": 17,
+      "contract": "contracts/expansion-20261115/portability/session-lifetime-v1.contract.ts"
+    },
+    {
+      "id": "wa.portability.session-lifetime.curve-v1",
+      "version": 1,
+      "cases": 23,
+      "contract": "contracts/expansion-20261115/portability/session-lifetime-v1.contract.ts"
+    },
+    {
+      "id": "library.portability.signal-session-store-v1",
+      "version": 1,
+      "cases": 26,
+      "contract": "contracts/expansion-20261115/portability/signal-session-store-v1.contract.ts"
+    },
+    {
+      "id": "wa.identity.wid-v1",
+      "version": 1,
+      "cases": 146,
+      "contract": "contracts/expansion-20261115/addressing/identity.contract.ts"
+    },
+    {
+      "id": "wa.identity.presence-chatstate-v1",
+      "version": 1,
+      "cases": 43,
+      "contract": "contracts/expansion-20261115/addressing/identity.contract.ts"
+    },
+    {
+      "id": "wa.message.addon-crypto-v1",
+      "version": 1,
+      "cases": 78,
+      "contract": "contracts/expansion-20261115/messaging/messaging.contract.ts"
+    },
+    {
+      "id": "wa.message.poll-votes-v1",
+      "version": 1,
+      "cases": 70,
+      "contract": "contracts/expansion-20261115/messaging/messaging.contract.ts"
+    },
+    {
+      "id": "wa.message.envelope-policy-v1",
+      "version": 1,
+      "cases": 38,
+      "contract": "contracts/expansion-20261115/messaging/messaging.contract.ts"
+    },
+    {
+      "id": "wa.config.parser-expansion-v1",
+      "version": 1,
+      "cases": 195,
+      "contract": "contracts/expansion-20261115/gates/gates.contract.ts"
+    },
+    {
+      "id": "wa.config.provider-expansion-v1",
+      "version": 1,
+      "cases": 96,
+      "contract": "contracts/expansion-20261115/gates/gates.contract.ts"
+    },
+    {
+      "id": "wa.config.url-expansion-v1",
+      "version": 1,
+      "cases": 18,
+      "contract": "contracts/expansion-20261115/gates/gates.contract.ts"
+    },
+    {
+      "id": "wa.config.worker-lifetime-expansion-v1",
+      "version": 1,
+      "cases": 50,
+      "contract": "contracts/expansion-20261115/gates/gates.contract.ts"
+    },
+    {
+      "id": "wa.config.storage-lifetime-expansion-v1",
+      "version": 1,
+      "cases": 108,
+      "contract": "contracts/expansion-20261115/gates/gates.contract.ts"
+    },
+    {
+      "id": "library.config.props-dictionary-expansion-v1",
+      "version": 1,
+      "cases": 34,
+      "contract": "contracts/expansion-20261115/gates/gates.contract.ts"
+    },
+    {
+      "id": "wa.protobuf.schema-scalars-expansion-v1",
+      "version": 1,
+      "cases": 136,
+      "contract": "contracts/expansion-20261115/protobuf/schema-scalars-v1.contract.ts"
+    },
+    {
+      "id": "wa.measurement.byte-content-v1",
+      "version": 1,
+      "cases": 29,
+      "contract": "contracts/expansion-20261115/measurement/wire-measurement.contract.ts"
+    },
+    {
+      "id": "wa.mex-x.fatal-select",
+      "version": 1,
+      "cases": 116,
+      "contract": "contracts/expansion-20261115/mex/fatal-select.contract.ts"
+    },
+    {
+      "id": "wa.mex-x.iq-error",
+      "version": 1,
+      "cases": 85,
+      "contract": "contracts/expansion-20261115/mex/iq-error.contract.ts"
+    },
+    {
+      "id": "wa.mex-x.result-utf8",
+      "version": 1,
+      "cases": 83,
+      "contract": "contracts/expansion-20261115/mex/result-utf8.contract.ts"
+    },
+    {
+      "id": "wa.mex-x.payload-validate",
+      "version": 1,
+      "cases": 32,
+      "contract": "contracts/expansion-20261115/mex/payload-validate.contract.ts"
+    },
+    {
+      "id": "wa.mex-x.variables-json",
+      "version": 1,
+      "cases": 44,
+      "contract": "contracts/expansion-20261115/mex/variables-json.contract.ts"
+    },
+    {
+      "id": "wa.mex-x.request-typed",
+      "version": 1,
+      "cases": 32,
+      "contract": "contracts/expansion-20261115/mex/request-typed.contract.ts"
+    },
+    {
+      "id": "wa.mex-x.native-client",
+      "version": 1,
+      "cases": 64,
+      "contract": "contracts/expansion-20261115/mex/native-client.contract.ts"
+    },
+    {
+      "id": "wa.mex-x.response-outcome",
+      "version": 1,
+      "cases": 62,
+      "contract": "contracts/expansion-20261115/mex/response-outcome.contract.ts"
+    },
+    {
+      "id": "wa.mex-x.iq-structure",
+      "version": 1,
+      "cases": 22,
+      "contract": "contracts/expansion-20261115/mex/iq-structure.contract.ts"
+    },
+    {
+      "id": "wa.mex-x.service-request",
+      "version": 1,
+      "cases": 27,
+      "contract": "contracts/expansion-20261115/mex/service-request.contract.ts"
+    },
+    {
+      "id": "wa.mex-x.retry-backoff",
+      "version": 1,
+      "cases": 16,
+      "contract": "contracts/expansion-20261115/mex/retry-backoff.contract.ts"
+    },
+    {
+      "id": "wa.app-state.expansion-keys-v1",
+      "version": 1,
+      "cases": 75,
+      "contract": "contracts/expansion-20261115/appstate/appstate.contract.ts"
+    },
+    {
+      "id": "wa.app-state.expansion-mac-v1",
+      "version": 1,
+      "cases": 190,
+      "contract": "contracts/expansion-20261115/appstate/appstate.contract.ts"
+    },
+    {
+      "id": "wa.app-state.expansion-lthash-v1",
+      "version": 1,
+      "cases": 64,
+      "contract": "contracts/expansion-20261115/appstate/appstate.contract.ts"
+    },
+    {
+      "id": "wa.app-state.expansion-snapshot-0-v1",
+      "version": 1,
+      "cases": 158,
+      "contract": "contracts/expansion-20261115/appstate/appstate.contract.ts"
+    },
+    {
+      "id": "wa.app-state.expansion-snapshot-1-v1",
+      "version": 1,
+      "cases": 158,
+      "contract": "contracts/expansion-20261115/appstate/appstate.contract.ts"
+    },
+    {
+      "id": "wa.app-state.expansion-patch-0-v1",
+      "version": 1,
+      "cases": 158,
+      "contract": "contracts/expansion-20261115/appstate/appstate.contract.ts"
+    },
+    {
+      "id": "wa.app-state.expansion-patch-1-v1",
+      "version": 1,
+      "cases": 158,
+      "contract": "contracts/expansion-20261115/appstate/appstate.contract.ts"
+    },
+    {
+      "id": "wa.groups.authority-v1",
+      "version": 1,
+      "cases": 20,
+      "contract": "contracts/expansion-20261115/groups/groups.contract.ts"
+    },
+    {
+      "id": "wa.groups.authority-history-v1",
+      "version": 1,
+      "cases": 100,
+      "contract": "contracts/expansion-20261115/groups/groups.contract.ts"
+    },
+    {
+      "id": "wa.groups.type-v1",
+      "version": 1,
+      "cases": 106,
+      "contract": "contracts/expansion-20261115/groups/groups.contract.ts"
+    },
+    {
+      "id": "wa.groups.invite-link-v1",
+      "version": 1,
+      "cases": 64,
+      "contract": "contracts/expansion-20261115/groups/groups.contract.ts"
+    },
+    {
+      "id": "wa.groups.identity-disabled-v1",
+      "version": 1,
+      "cases": 12,
+      "contract": "contracts/expansion-20261115/groups/groups.contract.ts"
+    },
+    {
+      "id": "wa.groups.identity-enabled-v1",
+      "version": 1,
+      "cases": 12,
+      "contract": "contracts/expansion-20261115/groups/groups.contract.ts"
+    },
+    {
+      "id": "wa.groups.metadata-v1",
+      "version": 1,
+      "cases": 224,
+      "contract": "contracts/expansion-20261115/groups/groups.contract.ts"
+    },
+    {
+      "id": "wa.history.config-v1",
+      "version": 1,
+      "cases": 34,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "wa.history.original-boundaries-v1",
+      "version": 1,
+      "cases": 26,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "library.baileys.history-application-v1",
+      "version": 1,
+      "cases": 54,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "wa.history.date-000-0-v1",
+      "version": 1,
+      "cases": 1,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "wa.history.date-000-1-v1",
+      "version": 1,
+      "cases": 1,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "wa.history.date-000-90-v1",
+      "version": 1,
+      "cases": 1,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "wa.history.date-001-0-v1",
+      "version": 1,
+      "cases": 1,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "wa.history.date-001-1-v1",
+      "version": 1,
+      "cases": 1,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "wa.history.date-001-90-v1",
+      "version": 1,
+      "cases": 1,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "wa.history.date-010-0-v1",
+      "version": 1,
+      "cases": 1,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "wa.history.date-010-1-v1",
+      "version": 1,
+      "cases": 1,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "wa.history.date-010-90-v1",
+      "version": 1,
+      "cases": 1,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "wa.history.date-011-0-v1",
+      "version": 1,
+      "cases": 1,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "wa.history.date-011-1-v1",
+      "version": 1,
+      "cases": 1,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "wa.history.date-011-90-v1",
+      "version": 1,
+      "cases": 1,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "wa.history.date-100-0-v1",
+      "version": 1,
+      "cases": 1,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "wa.history.date-100-1-v1",
+      "version": 1,
+      "cases": 1,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "wa.history.date-100-90-v1",
+      "version": 1,
+      "cases": 1,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "wa.history.date-101-0-v1",
+      "version": 1,
+      "cases": 1,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "wa.history.date-101-1-v1",
+      "version": 1,
+      "cases": 1,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "wa.history.date-101-90-v1",
+      "version": 1,
+      "cases": 1,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "wa.history.date-110-0-v1",
+      "version": 1,
+      "cases": 1,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "wa.history.date-110-1-v1",
+      "version": 1,
+      "cases": 1,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "wa.history.date-110-90-v1",
+      "version": 1,
+      "cases": 1,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "wa.history.date-111-0-v1",
+      "version": 1,
+      "cases": 1,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "wa.history.date-111-1-v1",
+      "version": 1,
+      "cases": 1,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "wa.history.date-111-90-v1",
+      "version": 1,
+      "cases": 1,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "wa.history.omission-215-0-v1",
+      "version": 1,
+      "cases": 1,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "wa.history.omission-215-1-v1",
+      "version": 1,
+      "cases": 1,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "wa.history.omission-216-0-v1",
+      "version": 1,
+      "cases": 1,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "wa.history.omission-216-1-v1",
+      "version": 1,
+      "cases": 1,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "wa.history.omission--1-0-v1",
+      "version": 1,
+      "cases": 1,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "wa.history.omission--1-1-v1",
+      "version": 1,
+      "cases": 1,
+      "contract": "contracts/expansion-20261115/history/history.contract.ts"
+    },
+    {
+      "id": "wa.calling.state-v1",
+      "version": 1,
+      "cases": 52,
+      "contract": "contracts/expansion-20261115/calling/contract.ts"
+    },
+    {
+      "id": "wa.calling.boundaries-v1",
+      "version": 1,
+      "cases": 56,
+      "contract": "contracts/expansion-20261115/calling/contract.ts"
+    },
+    {
+      "id": "wa.calling.offer-v1",
+      "version": 1,
+      "cases": 16,
+      "contract": "contracts/expansion-20261115/calling/contract.ts"
+    },
+    {
+      "id": "library.calling.signaling-v1",
+      "version": 1,
+      "cases": 75,
+      "contract": "contracts/expansion-20261115/calling/contract.ts"
+    },
+    {
+      "id": "library.calling.control-v1",
+      "version": 1,
+      "cases": 65,
+      "contract": "contracts/expansion-20261115/calling/contract.ts"
+    },
+    {
+      "id": "library.calling.accept-v1",
+      "version": 1,
+      "cases": 192,
+      "contract": "contracts/expansion-20261115/calling/contract.ts"
+    },
+    {
+      "id": "wa.expansion.channels-v1",
+      "version": 1,
+      "cases": 55,
+      "contract": "contracts/expansion-20261115/channels-business/channels-business.contract.ts"
+    },
+    {
+      "id": "wa.expansion.catalog-v1",
+      "version": 1,
+      "cases": 121,
+      "contract": "contracts/expansion-20261115/channels-business/channels-business.contract.ts"
+    },
+    {
+      "id": "wa.expansion.orders-v1",
+      "version": 1,
+      "cases": 54,
+      "contract": "contracts/expansion-20261115/channels-business/channels-business.contract.ts"
+    },
+    {
+      "id": "wa.expansion.broadcast-v1",
+      "version": 1,
+      "cases": 42,
+      "contract": "contracts/expansion-20261115/channels-business/channels-business.contract.ts"
+    },
+    {
+      "id": "library.baileys.expansion.business-v1",
+      "version": 1,
+      "cases": 17,
+      "contract": "contracts/expansion-20261115/channels-business/channels-business.contract.ts"
+    },
+    {
+      "id": "wa.expansion.status-mention-enabled-v1",
+      "version": 1,
+      "cases": 7,
+      "contract": "contracts/expansion-20261115/channels-business/channels-business.contract.ts"
+    },
+    {
+      "id": "wa.expansion.status-mention-disabled-v1",
+      "version": 1,
+      "cases": 7,
+      "contract": "contracts/expansion-20261115/channels-business/channels-business.contract.ts"
+    },
+    {
+      "id": "wa.offline-protocol",
+      "version": 1,
+      "cases": 8,
+      "contract": "contracts/offline-protocol.contract.ts"
+    },
+    {
+      "id": "wa.wire.packed-grammar-v1",
+      "version": 1,
+      "cases": 133,
+      "contract": "contracts/critical-wire-breadth-packed.contract.ts"
+    },
+    {
+      "id": "wa.app-state-authenticated-store-fault-v4",
+      "version": 1,
+      "cases": 12,
+      "contract": "contracts/appstate-store-fault-v4.contract.ts"
+    },
+    {
+      "id": "wa.app-state-authenticated-publication-v3",
+      "version": 2,
+      "cases": 12,
+      "contract": "contracts/appstate-authenticated-publication-v3.contract.ts"
+    },
+    {
+      "id": "wa.signal.client-authenticated-identity-replacement-v2",
+      "version": 2,
+      "cases": 16,
+      "contract": "contracts/critical-signal-client-authenticated-replacement-v2.contract.ts"
+    },
+    {
+      "id": "wa.signal.client-identity-failure-state",
+      "version": 2,
+      "cases": 16,
+      "contract": "contracts/critical-signal-client-contract.ts"
+    },
+    {
+      "id": "wa.signal.session-state",
+      "version": 1,
+      "cases": 137,
+      "contract": "contracts/critical-signal-session-contract.ts"
+    },
+    {
+      "id": "wa.app-state-unit-publication-v2",
+      "version": 2,
+      "cases": 8,
+      "contract": "contracts/appstate-unit-publication-v2.contract.ts"
+    },
+    {
+      "id": "wa.app-state-unit-publication",
+      "version": 1,
+      "cases": 8,
+      "contract": "contracts/appstate-unit-publication.contract.ts"
+    },
+    {
+      "id": "wa.graphql.caller-local",
+      "version": 2,
+      "cases": 50,
+      "contract": "contracts/critical-graphql-caller-v2.contract.ts"
+    },
+    {
+      "id": "wa.app-state-caller-publication",
+      "version": 1,
+      "cases": 7,
+      "contract": "contracts/appstate-caller-publication.contract.ts"
+    },
+    {
+      "id": "wa.wire.unsigned-length-v1",
+      "version": 1,
+      "cases": 41,
+      "contract": "contracts/critical-wire-unsigned-length.contract.ts"
+    },
+    {
+      "id": "wa.sender-key-lifecycle",
+      "version": 1,
+      "cases": 13,
+      "contract": "contracts/sender-key-lifecycle.contract.ts"
+    },
+    {
+      "id": "wa.critical-wire-unicode.encode-low",
+      "version": 2,
+      "cases": 256,
+      "contract": "contracts/critical-wire-unicode.contract.ts"
+    },
+    {
+      "id": "wa.critical-wire-unicode.encode-high",
+      "version": 2,
+      "cases": 16,
+      "contract": "contracts/critical-wire-unicode.contract.ts"
+    },
+    {
+      "id": "wa.critical-wire-unicode.decode-low",
+      "version": 2,
+      "cases": 256,
+      "contract": "contracts/critical-wire-unicode.contract.ts"
+    },
+    {
+      "id": "wa.critical-wire-unicode.decode-high",
+      "version": 2,
+      "cases": 16,
+      "contract": "contracts/critical-wire-unicode.contract.ts"
+    },
+    {
+      "id": "wa.critical-wire-unicode.edges",
+      "version": 2,
+      "cases": 19,
+      "contract": "contracts/critical-wire-unicode.contract.ts"
+    },
+    {
+      "id": "libsignal.sender-key-affected-callers-v2",
+      "version": 2,
+      "cases": 3,
+      "contract": "contracts/critical-sender-key-callers-v2.contract.ts"
+    },
+    {
+      "id": "libsignal.sender-key-affected-callers",
+      "version": 1,
+      "cases": 3,
+      "contract": "contracts/critical-sender-key-callers.contract.ts"
+    },
+    {
+      "id": "wa.sender-key.group-session",
+      "version": 1,
+      "cases": 47,
+      "contract": "contracts/critical-sender-key.contract.ts"
+    },
+    {
+      "id": "wa.signal.receive-v2",
+      "version": 2,
+      "cases": 79,
+      "contract": "contracts/critical-signal-v2.contract.ts"
+    },
+    {
+      "id": "wa.protobuf.server-sync-v2",
+      "version": 2,
+      "cases": 17,
+      "contract": "contracts/critical-protobuf-v2.contract.ts"
+    },
+    {
+      "id": "wa.graphql.catalog-v2",
+      "version": 2,
+      "cases": 38,
+      "contract": "contracts/critical-graphql-catalog-v2.contract.ts"
+    },
+    {
+      "id": "wa.critical-wire-jid",
+      "version": 1,
+      "cases": 54,
+      "contract": "contracts/critical-wire-jid.contract.ts"
+    },
+    {
+      "id": "wa.critical-curve",
+      "version": 1,
+      "cases": 21,
+      "contract": "contracts/critical-curve.contract.ts"
+    },
+    {
+      "id": "wa.noise.symmetric-sequence",
+      "version": 1,
+      "cases": 61,
+      "contract": "contracts/critical-noise.contract.ts"
+    },
+    {
+      "id": "library.app-state.store-atomicity",
+      "version": 2,
+      "cases": 14,
+      "contract": "contracts/critical-store-atomicity.contract.ts"
+    },
+    {
+      "id": "wa.app-state-snapshot-verification",
+      "version": 1,
+      "cases": 15,
+      "contract": "contracts/critical-snapshot/verification.contract.ts"
+    },
+    {
+      "id": "wa.critical-wire",
+      "version": 1,
+      "cases": 81,
+      "contract": "contracts/critical-wire.contract.ts"
+    },
+    {
+      "id": "wa.critical-wire-attributes",
+      "version": 1,
+      "cases": 12,
+      "contract": "contracts/critical-wire-attributes.contract.ts"
+    },
+    {
+      "id": "wa.critical-state-integrity",
+      "version": 1,
+      "cases": 20,
+      "contract": "contracts/critical-state/integrity.contract.ts"
+    },
+    {
+      "id": "wa.app-state-authentication",
+      "version": 1,
+      "cases": 12,
+      "contract": "contracts/critical-state/authentication.contract.ts"
+    },
+    {
+      "id": "wa.graphql.mex-fatal",
+      "version": 1,
+      "cases": 39,
+      "contract": "contracts/critical-graphql/mex-fatal-error.contract.ts"
+    }
+  ],
+  "suiteCount": 127,
+  "caseSelections": 6303
+}

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "family": "app-state",
+  "suiteCount": 7,
+  "generatedCases": 961,
+  "authoredObligations": 13,
+  "obligationCountsArePerFamilyNotPerShard": true,
+  "obligations": [
+    "five HKDF subkey slices",
+    "index HMAC bytes",
+    "key-device network order",
+    "key epoch/network order and next epoch boundary",
+    "short key-ID native range rejection",
+    "mutation operation/key-ID/ciphertext/length MAC framing",
+    "snapshot collection/version/hash MAC composition",
+    "patch ordered value-MAC composition",
+    "16-bit modular LT algebra/ordered finite traces/base ownership",
+    "empty snapshot authentication bit tampering",
+    "empty patch authentication bit tampering",
+    "missing key selection",
+    "wrong key rejection"
+  ],
+  "originalExecuted": 0,
+  "libraryExecuted": 0,
+  "contextRepetitionsExecuted": 0,
+  "passingFixtureCasesAreOriginalCoverage": false,
+  "uniqueGeneratedInputRows": 961,
+  "formalCoverageClaim": false,
+  "statementCoverage": null,
+  "branchCoverage": null,
+  "backlog": [
+    {
+      "id": "runtime-lease",
+      "status": "blocked",
+      "reason": "No lease granted; shared exact-controller stream owns VM."
+    },
+    {
+      "id": "saved-admission",
+      "status": "blocked",
+      "reason": "Global catalog/CLI/profile and immutable controller/public Git pin owned by coordinator."
+    },
+    {
+      "id": "original-closure",
+      "status": "blocked",
+      "reason": "Authentic provider/bootstrap unresolved; missing conditional modules and AST work-budget diagnostics retained."
+    },
+    {
+      "id": "baileys-pin",
+      "status": "blocked",
+      "reason": "Canonical package/bridge/source identity and sandbox bootstrap await coordinator."
+    },
+    {
+      "id": "snapshot-mutation-application",
+      "status": "untested",
+      "reason": "Empty decoded records do not cover nonempty decrypted mutation application."
+    },
+    {
+      "id": "store-publication-rollback",
+      "status": "untested",
+      "reason": "Existing v4/atomic owners retained; no infrastructure changes."
+    },
+    {
+      "id": "reconnect-restart-concurrency",
+      "status": "untested",
+      "reason": "Requires actual caller transactions/persistence/barriers and current runtime lease."
+    },
+    {
+      "id": "malformed-duplicate-out-of-order",
+      "status": "partial-authored",
+      "reason": "Short key-ID and finite LT sequences authored; wire malformed records, duplicate-index/version/caller recovery remain unbound."
+    },
+    {
+      "id": "gate-lifetimes",
+      "status": "blocked",
+      "reason": "No closed domains or original worker/config transition runtime."
+    },
+    {
+      "id": "other-libraries",
+      "status": "untested",
+      "reason": "No additional admitted appstate API/runner granted."
+    }
+  ]
+}

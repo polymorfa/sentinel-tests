@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.sender-key-lifecycle",
+  "version": 1,
+  "title": "Sender-key distribution, rotation and state lifecycle contracts",
+  "file": "tests/sender-key-lifecycle.test.ts",
+  "contractFile": "contracts/sender-key-lifecycle.contract.ts",
+  "contractFactory": "criticalSenderKeyLifecycleSuite",
+  "contractSha256": "fad7be0d955fbac0645cdeeaca93e71d5650253e66a4a481f4d26f4046359305",
+  "testIds": [
+    "wa.sender-key-lifecycle/all24-two-key-two-message-orders@1",
+    "wa.sender-key-lifecycle/physical-native-state-order-compatibility@1",
+    "wa.sender-key-lifecycle/rotation-retained-skipped-key-reopen-and-replay@1",
+    "wa.sender-key-lifecycle/distinct-rotation-counts-retained-window-boundaries@1",
+    "wa.sender-key-lifecycle/all5-retained-state-positions-decrypt-after-rotation@1",
+    "wa.sender-key-lifecycle/eviction-rejects-old-key-without-damaging-current@1",
+    "wa.sender-key-lifecycle/repeated-distribution-after-advance-stable-selection@1",
+    "wa.sender-key-lifecycle/repeated-distribution-retention-boundary@1",
+    "wa.sender-key-lifecycle/same-id-changed-chain-stable-first-selection@1",
+    "wa.sender-key-lifecycle/same-id-changed-signing-key-stable-first-selection@1",
+    "wa.sender-key-lifecycle/wrong-signing-key-rejects-across-rotation-with-recovery@1",
+    "wa.sender-key-lifecycle/tampered-message-cannot-publish-any-retained-state@1",
+    "wa.sender-key-lifecycle/all10-malformed-distributions-no-publication-and-recovery@1"
+  ],
+  "operations": ["wa.sender-key.sign@1", "wa.sender-key.lifecycle@1"],
+  "inputDomains": {
+    "twoKeyTwoMessageOrders": 24,
+    "retainedStatePositions": 5,
+    "distinctDistributionCounts": [1, 2, 4, 5, 6, 7],
+    "sameIdDistributions": [2, 6],
+    "malformedDistributions": 10,
+    "scenariosPerInvocation": 24,
+    "stepsPerScenario": 32,
+    "totalSteps": 256,
+    "wireBytes": 8192,
+    "requestFrameBytes": 256000,
+    "responseFrameBytes": 512000
+  },
+  "oracle": "Independent HMAC/HKDF/AES chain model and legacy signature conversion qualified by5 published primitive KATs and512 signature controls. No published whole sender-key lifecycle KAT or universal security proof.",
+  "oracleDependency": {
+    "file": "contracts/critical-sender-key.contract.ts",
+    "sha256": "70de5f45b544208ed9e4a94fb7883cb26454e3419a43083d2d07965d2078a885"
+  },
+  "gaps": [
+    "Unsigned distribution input is not authenticated pairwise transport. Sender/group/device channel identity, membership authorization, distribution delivery and caller rotation triggers are outside scope.",
+    "A fixed retention/selection compatibility requirement is not a universal published Signal security requirement.",
+    "Adapters retain their actual functional, serialized or persistent boundaries; one boundary does not qualify another.",
+    "Raw gate/provider/bootstrap domains, every ID/counter/sequence/schedule, full client liveness, entropy and cryptographic security remain unqualified."
+  ],
+  "coverage": {
+    "statement": null,
+    "branch": null,
+    "formalProofs": 0,
+    "observedMatchingInputs": null,
+    "wholeProtocolKnownAnswer": false,
+    "executionEvidenceIncluded": false
+  },
+  "privacy": "This package contains generic executable assertions and independent synthetic fixtures only. Vendor source/provider implementations, private context pins, findings and execution receipts are not included."
+}

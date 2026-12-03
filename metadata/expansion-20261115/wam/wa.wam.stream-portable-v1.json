@@ -1,0 +1,587 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.wam.stream-portable-v1",
+  "version": 1,
+  "title": "Portable WAM stream encoding across WhatsApp and libraries",
+  "file": "tests/expansion-20261115-wam.test.ts",
+  "contractFile": "contracts/expansion-20261115/wam/wam-wire.contract.ts",
+  "contractSha256": "95bfaa36a355ea12cf0f04bcd4da43f2cc63fc4d9eee88c2e79d6dea64e152f5",
+  "factory": "wamStreamPortableSuite({contractTest,bytes})",
+  "operations": ["wa.wam.stream.encode@1"],
+  "testIds": [
+    "wa.wam.stream-portable-v1/wire-grammar/sequence-0@1",
+    "wa.wam.stream-portable-v1/wire-grammar/sequence-1@1",
+    "wa.wam.stream-portable-v1/wire-grammar/sequence-255@1",
+    "wa.wam.stream-portable-v1/wire-grammar/sequence-256@1",
+    "wa.wam.stream-portable-v1/wire-grammar/sequence-257@1",
+    "wa.wam.stream-portable-v1/wire-grammar/sequence-4660@1",
+    "wa.wam.stream-portable-v1/wire-grammar/sequence-65535@1",
+    "wa.wam.stream-portable-v1/wire-grammar/int-0@1",
+    "wa.wam.stream-portable-v1/wire-grammar/int-1@1",
+    "wa.wam.stream-portable-v1/wire-grammar/int--1@1",
+    "wa.wam.stream-portable-v1/wire-grammar/int-127@1",
+    "wa.wam.stream-portable-v1/wire-grammar/int-128@1",
+    "wa.wam.stream-portable-v1/wire-grammar/int--128@1",
+    "wa.wam.stream-portable-v1/wire-grammar/int--129@1",
+    "wa.wam.stream-portable-v1/wire-grammar/int-32767@1",
+    "wa.wam.stream-portable-v1/wire-grammar/int-32768@1",
+    "wa.wam.stream-portable-v1/wire-grammar/int--32768@1",
+    "wa.wam.stream-portable-v1/wire-grammar/int--32769@1",
+    "wa.wam.stream-portable-v1/wire-grammar/int-2147483647@1",
+    "wa.wam.stream-portable-v1/wire-grammar/int--2147483648@1",
+    "wa.wam.stream-portable-v1/wire-grammar/float-0@1",
+    "wa.wam.stream-portable-v1/wire-grammar/float-1@1",
+    "wa.wam.stream-portable-v1/wire-grammar/float-2@1",
+    "wa.wam.stream-portable-v1/wire-grammar/float-3@1",
+    "wa.wam.stream-portable-v1/wire-grammar/string-empty@1",
+    "wa.wam.stream-portable-v1/wire-grammar/string-ascii@1",
+    "wa.wam.stream-portable-v1/wire-grammar/string-ascii-255@1",
+    "wa.wam.stream-portable-v1/wire-grammar/string-ascii-256@1",
+    "wa.wam.stream-portable-v1/wire-grammar/string-two-byte-256@1",
+    "wa.wam.stream-portable-v1/wire-grammar/string-astral@1",
+    "wa.wam.stream-portable-v1/source-characterization/string-lone-high@1",
+    "wa.wam.stream-portable-v1/wire-grammar/string-ascii-4000@1",
+    "wa.wam.stream-portable-v1/wire-grammar/bool-true@1",
+    "wa.wam.stream-portable-v1/wire-grammar/bool-false@1",
+    "wa.wam.stream-portable-v1/wire-grammar/fields-2@1",
+    "wa.wam.stream-portable-v1/wire-grammar/fields-3@1",
+    "wa.wam.stream-portable-v1/wire-grammar/fields-4@1",
+    "wa.wam.stream-portable-v1/wire-grammar/dropped-event-three@1",
+    "wa.wam.stream-portable-v1/wire-grammar/counts-high-ids@1",
+    "wa.wam.stream-portable-v1/wire-grammar/counts-extended-field-id-265@1",
+    "wa.wam.stream-portable-v1/wire-grammar/null-trailing@1",
+    "wa.wam.stream-portable-v1/wire-grammar/null-leading@1",
+    "wa.wam.stream-portable-v1/wire-grammar/null-middle@1",
+    "wa.wam.stream-portable-v1/wire-grammar/null-all@1",
+    "wa.wam.stream-portable-v1/wire-grammar/no-fields@1",
+    "wa.wam.stream-portable-v1/wire-grammar/globals-null@1",
+    "wa.wam.stream-portable-v1/wire-grammar/globals-int@1",
+    "wa.wam.stream-portable-v1/wire-grammar/globals-string@1",
+    "wa.wam.stream-portable-v1/wire-grammar/globals-bool@1",
+    "wa.wam.stream-portable-v1/wire-grammar/globals-extended-string@1",
+    "wa.wam.stream-portable-v1/wire-grammar/globals-extended-int@1",
+    "wa.wam.stream-portable-v1/wire-grammar/globals-several@1",
+    "wa.wam.stream-portable-v1/wire-grammar/two-events-with-globals@1",
+    "wa.wam.stream-portable-v1/wire-grammar/e2e-weight-26258-false-26259-false@1",
+    "wa.wam.stream-portable-v1/wire-grammar/e2e-weight-26258-false-26259-true@1",
+    "wa.wam.stream-portable-v1/wire-grammar/e2e-weight-26258-true-26259-false@1",
+    "wa.wam.stream-portable-v1/wire-grammar/e2e-weight-26258-true-26259-true@1",
+    "wa.wam.stream-portable-v1/wire-grammar/commit-0@1",
+    "wa.wam.stream-portable-v1/wire-grammar/commit-999@1",
+    "wa.wam.stream-portable-v1/wire-grammar/commit-1000@1",
+    "wa.wam.stream-portable-v1/wire-grammar/commit-1700000000123@1",
+    "wa.wam.stream-portable-v1/wire-grammar/generated-seed-1@1",
+    "wa.wam.stream-portable-v1/wire-grammar/generated-seed-2@1",
+    "wa.wam.stream-portable-v1/wire-grammar/generated-seed-3@1",
+    "wa.wam.stream-portable-v1/wire-grammar/generated-seed-4@1",
+    "wa.wam.stream-portable-v1/wire-grammar/generated-seed-5@1",
+    "wa.wam.stream-portable-v1/wire-grammar/generated-seed-6@1",
+    "wa.wam.stream-portable-v1/wire-grammar/generated-seed-7@1",
+    "wa.wam.stream-portable-v1/wire-grammar/generated-seed-8@1",
+    "wa.wam.stream-portable-v1/wire-grammar/generated-seed-9@1",
+    "wa.wam.stream-portable-v1/wire-grammar/generated-seed-10@1",
+    "wa.wam.stream-portable-v1/wire-grammar/generated-seed-11@1",
+    "wa.wam.stream-portable-v1/wire-grammar/generated-seed-12@1",
+    "wa.wam.stream-portable-v1/wire-grammar/generated-seed-13@1",
+    "wa.wam.stream-portable-v1/wire-grammar/generated-seed-14@1",
+    "wa.wam.stream-portable-v1/wire-grammar/generated-seed-15@1",
+    "wa.wam.stream-portable-v1/wire-grammar/generated-seed-16@1"
+  ],
+  "caseScopes": [
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/sequence-0@1",
+      "scope": "wire-grammar",
+      "family": "stream-header-sequence",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/sequence-1@1",
+      "scope": "wire-grammar",
+      "family": "stream-header-sequence",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/sequence-255@1",
+      "scope": "wire-grammar",
+      "family": "stream-header-sequence",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/sequence-256@1",
+      "scope": "wire-grammar",
+      "family": "stream-header-sequence",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/sequence-257@1",
+      "scope": "wire-grammar",
+      "family": "stream-header-sequence",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/sequence-4660@1",
+      "scope": "wire-grammar",
+      "family": "stream-header-sequence",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/sequence-65535@1",
+      "scope": "wire-grammar",
+      "family": "stream-header-sequence",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/int-0@1",
+      "scope": "wire-grammar",
+      "family": "stream-int-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/int-1@1",
+      "scope": "wire-grammar",
+      "family": "stream-int-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/int--1@1",
+      "scope": "wire-grammar",
+      "family": "stream-int-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/int-127@1",
+      "scope": "wire-grammar",
+      "family": "stream-int-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/int-128@1",
+      "scope": "wire-grammar",
+      "family": "stream-int-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/int--128@1",
+      "scope": "wire-grammar",
+      "family": "stream-int-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/int--129@1",
+      "scope": "wire-grammar",
+      "family": "stream-int-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/int-32767@1",
+      "scope": "wire-grammar",
+      "family": "stream-int-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/int-32768@1",
+      "scope": "wire-grammar",
+      "family": "stream-int-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/int--32768@1",
+      "scope": "wire-grammar",
+      "family": "stream-int-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/int--32769@1",
+      "scope": "wire-grammar",
+      "family": "stream-int-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/int-2147483647@1",
+      "scope": "wire-grammar",
+      "family": "stream-int-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/int--2147483648@1",
+      "scope": "wire-grammar",
+      "family": "stream-int-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/float-0@1",
+      "scope": "wire-grammar",
+      "family": "stream-float-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/float-1@1",
+      "scope": "wire-grammar",
+      "family": "stream-float-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/float-2@1",
+      "scope": "wire-grammar",
+      "family": "stream-float-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/float-3@1",
+      "scope": "wire-grammar",
+      "family": "stream-float-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/string-empty@1",
+      "scope": "wire-grammar",
+      "family": "stream-string-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/string-ascii@1",
+      "scope": "wire-grammar",
+      "family": "stream-string-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/string-ascii-255@1",
+      "scope": "wire-grammar",
+      "family": "stream-string-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/string-ascii-256@1",
+      "scope": "wire-grammar",
+      "family": "stream-string-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/string-two-byte-256@1",
+      "scope": "wire-grammar",
+      "family": "stream-string-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/string-astral@1",
+      "scope": "wire-grammar",
+      "family": "stream-string-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/source-characterization/string-lone-high@1",
+      "scope": "source-characterization",
+      "family": "stream-string-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/string-ascii-4000@1",
+      "scope": "wire-grammar",
+      "family": "stream-string-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/bool-true@1",
+      "scope": "wire-grammar",
+      "family": "stream-bool-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/bool-false@1",
+      "scope": "wire-grammar",
+      "family": "stream-bool-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/fields-2@1",
+      "scope": "wire-grammar",
+      "family": "stream-multi-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/fields-3@1",
+      "scope": "wire-grammar",
+      "family": "stream-multi-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/fields-4@1",
+      "scope": "wire-grammar",
+      "family": "stream-multi-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/dropped-event-three@1",
+      "scope": "wire-grammar",
+      "family": "stream-multi-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/counts-high-ids@1",
+      "scope": "wire-grammar",
+      "family": "stream-multi-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/counts-extended-field-id-265@1",
+      "scope": "wire-grammar",
+      "family": "stream-multi-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/null-trailing@1",
+      "scope": "wire-grammar",
+      "family": "stream-null-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/null-leading@1",
+      "scope": "wire-grammar",
+      "family": "stream-null-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/null-middle@1",
+      "scope": "wire-grammar",
+      "family": "stream-null-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/null-all@1",
+      "scope": "wire-grammar",
+      "family": "stream-null-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/no-fields@1",
+      "scope": "wire-grammar",
+      "family": "stream-null-field",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/globals-null@1",
+      "scope": "wire-grammar",
+      "family": "stream-globals",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/globals-int@1",
+      "scope": "wire-grammar",
+      "family": "stream-globals",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/globals-string@1",
+      "scope": "wire-grammar",
+      "family": "stream-globals",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/globals-bool@1",
+      "scope": "wire-grammar",
+      "family": "stream-globals",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/globals-extended-string@1",
+      "scope": "wire-grammar",
+      "family": "stream-globals",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/globals-extended-int@1",
+      "scope": "wire-grammar",
+      "family": "stream-globals",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/globals-several@1",
+      "scope": "wire-grammar",
+      "family": "stream-globals",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/two-events-with-globals@1",
+      "scope": "wire-grammar",
+      "family": "stream-globals",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/e2e-weight-26258-false-26259-false@1",
+      "scope": "wire-grammar",
+      "family": "stream-gkx-weight-injection",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/e2e-weight-26258-false-26259-true@1",
+      "scope": "wire-grammar",
+      "family": "stream-gkx-weight-injection",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/e2e-weight-26258-true-26259-false@1",
+      "scope": "wire-grammar",
+      "family": "stream-gkx-weight-injection",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/e2e-weight-26258-true-26259-true@1",
+      "scope": "wire-grammar",
+      "family": "stream-gkx-weight-injection",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/commit-0@1",
+      "scope": "wire-grammar",
+      "family": "stream-commit-time",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/commit-999@1",
+      "scope": "wire-grammar",
+      "family": "stream-commit-time",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/commit-1000@1",
+      "scope": "wire-grammar",
+      "family": "stream-commit-time",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/commit-1700000000123@1",
+      "scope": "wire-grammar",
+      "family": "stream-commit-time",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/generated-seed-1@1",
+      "scope": "wire-grammar",
+      "family": "stream-generated-sequence",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/generated-seed-2@1",
+      "scope": "wire-grammar",
+      "family": "stream-generated-sequence",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/generated-seed-3@1",
+      "scope": "wire-grammar",
+      "family": "stream-generated-sequence",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/generated-seed-4@1",
+      "scope": "wire-grammar",
+      "family": "stream-generated-sequence",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/generated-seed-5@1",
+      "scope": "wire-grammar",
+      "family": "stream-generated-sequence",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/generated-seed-6@1",
+      "scope": "wire-grammar",
+      "family": "stream-generated-sequence",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/generated-seed-7@1",
+      "scope": "wire-grammar",
+      "family": "stream-generated-sequence",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/generated-seed-8@1",
+      "scope": "wire-grammar",
+      "family": "stream-generated-sequence",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/generated-seed-9@1",
+      "scope": "wire-grammar",
+      "family": "stream-generated-sequence",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/generated-seed-10@1",
+      "scope": "wire-grammar",
+      "family": "stream-generated-sequence",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/generated-seed-11@1",
+      "scope": "wire-grammar",
+      "family": "stream-generated-sequence",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/generated-seed-12@1",
+      "scope": "wire-grammar",
+      "family": "stream-generated-sequence",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/generated-seed-13@1",
+      "scope": "wire-grammar",
+      "family": "stream-generated-sequence",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/generated-seed-14@1",
+      "scope": "wire-grammar",
+      "family": "stream-generated-sequence",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/generated-seed-15@1",
+      "scope": "wire-grammar",
+      "family": "stream-generated-sequence",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.stream-portable-v1/wire-grammar/generated-seed-16@1",
+      "scope": "wire-grammar",
+      "family": "stream-generated-sequence",
+      "probes": 1
+    }
+  ],
+  "inputDomains": {
+    "recordIds": [0, 255, 256, 65535],
+    "largeTextIds": [0, 65535],
+    "largeTextEventFieldIds": [65535],
+    "invalidIds": ["65536", "-1", "1.5", "NaN", "\"5\"", "256.5"],
+    "headerChannels": ["regular", "realtime", "private", "REGULAR", "undefined"],
+    "headerStreamIds": [0, 1, 255],
+    "headerSequences": [0, 1, 255, 256, 65535],
+    "fieldTypes": ["INT=0", "BOOL=1", "STRING=2", "FLOAT=3", "7", "\"INT\""],
+    "nullMaskWidth": 4,
+    "fuzzSeeds": 16,
+    "gkxWeightAssignments": [
+      "26258=false,26259=false",
+      "26258=false,26259=true",
+      "26258=true,26259=false",
+      "26258=true,26259=true"
+    ]
+  },
+  "oracle": {
+    "grammar": "WAM record = flag byte (bits0-1 kind global/event/field, bit2 last/extended, bit3 two-byte id, bits4-7 value type) + id (uint8 or uint16 LE) + payload. Types 0 null,1 zero,2 one,3 int8,4 int16LE,5 int32LE,6 int64LE,7 float64LE,8/9/10 UTF-8 with uint8/uint16LE/uint32LE byte length. Header = \"WAM\", protocol 5, stream id uint8, sequence uint16LE, channel byte.",
+    "numbers": "IEEE-754 binary64 little-endian bytes from DataView and two-complement integers from BigInt arithmetic; no target arithmetic.",
+    "text": "WHATWG UTF-8 encoding of the JavaScript UTF-16 code units, lone surrogates replaced by EF BF BD.",
+    "characterization": "Rows labelled source-characterization encode reviewed WA source decisions (boolean/object writes ignored by the web writer, -0 as the zero record, non-int32 numbers as float64 on the web path and int64 on the core path, WABinary integer guards, partial prefixes before a thrown write, numUtf8Bytes of non-strings). A disagreement is a source change or a library divergence, not a security or server-acceptance claim.",
+    "decoder": "An independent record decoder projects observed and expected bytes for diagnostics; byte equality remains the authoritative assertion."
+  },
+  "gaps": [
+    "No WAM decoder ships in the selected WA web closure; the decoder here is an authored diagnostic, not a target operation.",
+    "WAWebWamLibContext global deltas, sampling weights, private-stats ids, timer omission and WAWebWam rotation (50,000-byte budget) are outside these operations.",
+    "WAWam core manager batching/drop/sink transitions depend on Promise -> cr:6640 at 1054085650 and remain unexecuted here.",
+    "Event weight inputs derived from the E2eMessageSend descriptor under four GKX assignments are synthetic injections; defineEvents gate execution is not part of these operations.",
+    "Arbitrary numbers, strings, ids and write histories are unbounded; listed classes are boundary probes, not exhaustive value coverage.",
+    "Server ingestion, telemetry delivery, browser bootstrap, current primary provider closure and security claims are unqualified."
+  ]
+}

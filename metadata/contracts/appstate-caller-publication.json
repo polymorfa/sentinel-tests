@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.app-state-caller-publication",
+  "version": 1,
+  "title": "Authenticated app-state caller publication contracts",
+  "file": "tests/appstate-caller-publication.test.ts",
+  "contractFile": "contracts/appstate-caller-publication.contract.ts",
+  "contractFactory": "appStateCallerSuite",
+  "contractSha256": "ab88e436fcd75b46d5763e366d35ce13ddf09148b458cb340504c76a796397a2",
+  "testIds": [
+    "wa.app-state.caller-publication/forward-authenticated-application-and-cold-storage@1",
+    "wa.app-state.caller-publication/stale-snapshot-selected-state-and-application-publication@1",
+    "wa.app-state.caller-publication/lower-version-patch-selected-state-and-publication@1",
+    "wa.app-state.caller-publication/replayed-empty-patch-preserves-state-and-publication@1",
+    "wa.app-state.caller-publication/tampered-snapshot-cannot-publish-over-live-state@1",
+    "wa.app-state.caller-publication/tampered-patch-cannot-publish-and-recovery-applies@1",
+    "wa.app-state.caller-publication/initial-authentication-failure-cannot-publish-and-recovery-applies@1"
+  ],
+  "operations": ["wa.app-state.caller-publication@1"],
+  "inputDomains": {
+    "authoredScenarios": 7,
+    "totalSteps": 19,
+    "maxStepsPerInvocation": 8,
+    "maxKeys": 4,
+    "maxInspectedIndexes": 8,
+    "encodedBytesPerSnapshotOrPatch": 65536,
+    "subjectRequestFrameBytes": 256000
+  },
+  "oracle": "Independently composed synthetic protobuf/AES-CBC/HKDF/HMAC/LTHash bytes and publication invariants. Published HMAC/HKDF/AES primitive KATs qualify the authored producer; this is not a published whole app-state vector or cryptographic proof.",
+  "gaps": [
+    "Accepted/no-op/rejected decoder status requirements remain a separate contract. This suite asserts publication/state requirements without redefining those statuses.",
+    "Offline caller adapters have distinct actual event boundaries. Event streams, authenticated transport, server acceptance and full client synchronization are not equivalent by assumption.",
+    "Raw source/provider/bootstrap/gate assignments, all schedules, arbitrary records and versions, concurrent writers, transaction commit-outcome faults, full application state and current-revision qualification remain open."
+  ],
+  "coverage": {
+    "statement": null,
+    "branch": null,
+    "formalProofs": 0,
+    "wholeProtocolKnownAnswer": false,
+    "executionEvidenceIncluded": false
+  },
+  "privacy": "Generic executable assertions and independent synthetic data only. No vendor source, private findings/results/context pins or execution receipts are included."
+}

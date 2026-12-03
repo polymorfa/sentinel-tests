@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.calling.offer-v1",
+  "version": 1,
+  "file": "tests/expansion-20261115-calling.test.ts",
+  "contractFile": "contracts/expansion-20261115/calling/contract.ts",
+  "contractSha256": "a3da733110b264ebe57041d7602eb012fe9c8266f8b938650516a0ad8a40d2d0",
+  "testIds": [
+    "calling.offer/fields-false-false-false@1",
+    "calling.offer/fields-false-false-true@1",
+    "calling.offer/fields-false-true-false@1",
+    "calling.offer/fields-false-true-true@1",
+    "calling.offer/fields-true-false-false@1",
+    "calling.offer/fields-true-false-true@1",
+    "calling.offer/fields-true-true-false@1",
+    "calling.offer/fields-true-true-true@1",
+    "calling.offer/reject-wrong-envelope@1",
+    "calling.offer/reject-empty@1",
+    "calling.offer/reject-reject@1",
+    "calling.offer/reject-terminate@1",
+    "calling.offer/reject-nonfirst-offer@1",
+    "calling.offer/reject-missing-id@1",
+    "calling.offer/reject-missing-creator@1",
+    "calling.offer/repeat-reject-recover@1"
+  ],
+  "operations": ["wa.calling.offer-placeholder@1"],
+  "qualification": "source-characterization-only",
+  "gaps": [
+    "No actual original or library execution until admitted sandbox, exact source/provider/runtime pins and runtime lease exist.",
+    "Predicates classify supplied states; timelines do not execute a call state machine or establish valid network transitions.",
+    "Source-exact offer parsing depends on original JID/parser/provider closure. Missing closure is infrastructure, never a null observation.",
+    "C1/C3 engine, matching WASM/glue/imports, sixteen workers, browser realms, codecs, devices and media delivery remain unqualified.",
+    "Full caller/bootstrap/gate/provider closure and unknown or unbounded assignment domains remain open; no observed server/cohort claim.",
+    "Native stanza construction is library-only characterization; no server/peer acceptance, signaling transport or library lifecycle claim."
+  ],
+  "properties": [
+    "Exact original leaf characterization or explicitly library-only native API outputs",
+    "Strict role booleans and absent/null/zero distinctions",
+    "Deterministic full declared finite input products; no whole-program or gate completeness claim"
+  ],
+  "inputDomains": {
+    "seed": 1427985,
+    "obligations": [
+      {
+        "id": "calling.offer/fields-false-false-false@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.offer-placeholder@1",
+            "sha256": "6a00068c2e96015018cf2182b5de3333c06ccb928134da060cb1e925fd1676be",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.offer/fields-false-false-true@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.offer-placeholder@1",
+            "sha256": "1ffc89022f7099b19ab5f2e9508c5d35a8239920c8bdaaeeeb1d84962f326fd2",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.offer/fields-false-true-false@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.offer-placeholder@1",
+            "sha256": "a84812b97557083be6f04d5aa86092bcea67eef921d435dbe409f4c1fbdea292",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.offer/fields-false-true-true@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.offer-placeholder@1",
+            "sha256": "31f116471e3733322bfce3ad3b5ec4f4b1b7b2abdd7fd7798d74481545ee681a",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.offer/fields-true-false-false@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.offer-placeholder@1",
+            "sha256": "7061099064668f798673059b82537acdf6780bbc55071411b4f99353f7a8431e",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.offer/fields-true-false-true@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.offer-placeholder@1",
+            "sha256": "cae273605fb5191c84795b7a11c7f8d3d319a8df7327b15b685fd6383b2de8ca",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.offer/fields-true-true-false@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.offer-placeholder@1",
+            "sha256": "9e41d1e79902504ea2c7c38781f0e60a9ca43441b7770c44e716f658689d456e",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.offer/fields-true-true-true@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.offer-placeholder@1",
+            "sha256": "36c5156ffe3fb54a8d18eb8ec7830dd26cb4b60cd99f890823ce4c2d070cd339",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.offer/reject-wrong-envelope@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.offer-placeholder@1",
+            "sha256": "14adbdfa37164c000587d55e0dc20ab1fd254b4bdac555dc6d4282a7ba990180",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.offer/reject-empty@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.offer-placeholder@1",
+            "sha256": "dd634a63d39ea12f17189aefaf9a8250de4e58a1911d198cc41149f534ed927d",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.offer/reject-reject@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.offer-placeholder@1",
+            "sha256": "344e85049bf1c0435c894461d20f5eafee8ae45580fabe826a87ecce559e7f4d",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.offer/reject-terminate@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.offer-placeholder@1",
+            "sha256": "3e64b543950798271a59bb6cc60ba4f6b43af7fc4a96073c1dbf14ed3326fceb",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.offer/reject-nonfirst-offer@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.offer-placeholder@1",
+            "sha256": "8b3fcc3b924b6a24a59b9ce932cd99f53a181864487b5e31022065f6677be2d2",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.offer/reject-missing-id@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.offer-placeholder@1",
+            "sha256": "e29ac6336950e9483c48e36e93586c05ee0e3542cf58c769c102829851e5f960",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.offer/reject-missing-creator@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.offer-placeholder@1",
+            "sha256": "3f98f5bd9925c68f82baaf03306690e03fbc09beeb67606d49561e741fb4061b",
+            "batchSize": 1
+          }
+        ]
+      },
+      {
+        "id": "calling.offer/repeat-reject-recover@1",
+        "inputs": [
+          {
+            "operation": "wa.calling.offer-placeholder@1",
+            "sha256": "ca40c6c496b3c7bc0cb2644cc72103691e3eecf781c1d5957b4c9e536a1ef66b",
+            "batchSize": 4
+          }
+        ]
+      }
+    ]
+  },
+  "execution": {
+    "original": "pending-admitted-source-provider-runtime-and-lease",
+    "library": "pending-admitted-build-and-lease",
+    "server": "not-authorized",
+    "engine": "NOT_ADMITTED"
+  },
+  "cliIntegration": "pending trusted catalog selection; arbitrary module paths are not admitted",
+  "sourceAnchors": {
+    "revision": "1054085650",
+    "sourceForm": "pretty",
+    "targets": [
+      {
+        "module": "WAWebVoipCallLinkUrl",
+        "rawSha256": "6703db47d9df8c54ee2b330628b352f8d6ff1127f9cf34d994c856c8bab247e0",
+        "sourceSha256": "23edc44b5dc223d5d3c3f2810ddc2ed91c4bbdadc5656093e5acb413f6305de5",
+        "variant": "primary",
+        "lines": 10
+      },
+      {
+        "module": "WAWebVoipJsonParserNative",
+        "rawSha256": "f5d08a3f5beb61a13efebc43b2209757c2c36e51f1c9497e950c2580414244b2",
+        "sourceSha256": "6d1f70b049f48b261a66afab3fb1a2d38e0cff876800d776cea1b40276c2da9c",
+        "variant": "primary",
+        "lines": 12
+      },
+      {
+        "module": "WAWebVoipCallStateUtils",
+        "rawSha256": "dfa168cb9fcaebcccdcadff078d8833f474d47588a92f310262c4b55efdb8728",
+        "sourceSha256": "71bc9d0ec267c4d21f356d1af2aa0db87f4778438acacf78ae3be54cb1f0f194",
+        "variant": "primary",
+        "lines": 35
+      },
+      {
+        "module": "WAWebVoipVideoStateUtils",
+        "rawSha256": "6e0929cba8e373004740d841e5b976c5dfc059cd2ba894566255a255316c0f7f",
+        "sourceSha256": "9add9631bd9ce7890c649866f3d97679e33c9855a5082c7b95b7365715f854be",
+        "variant": "primary",
+        "lines": 26
+      },
+      {
+        "module": "WAWebVoipIncomingSignalingFromHeap",
+        "rawSha256": "622b4ddb9c9c4ee1d5cf0c0927dcb5d9f3eb2d21135b6c0d5b6286b23f9827c4",
+        "sourceSha256": "76adbcee748d9399e2cb7554aa348d1f2dd603df4bd51eb8adae0d080f585aa7",
+        "variant": "primary",
+        "lines": 17
+      },
+      {
+        "module": "WAWebVoipWasmHeapBuffer",
+        "rawSha256": "771220bcbc850df930f9cafc7b347f12e69505f8fede1b5144d6140f96e019c9",
+        "sourceSha256": "746d7494647ca660cac0a049ddcb3de62de6dedf82f5e5692cf9237f57053f9f",
+        "variant": "primary",
+        "lines": 22
+      },
+      {
+        "module": "WAWebVoipWorkerHandler",
+        "rawSha256": "9507647a7bf8105260a9b5ef14f690ff4451863842a666c5632e7bd9d20435d9",
+        "sourceSha256": "feeb633f9c2fd900ea68e1ddfad28e31238e8aa48a3f472f8f2c13e59cd863cf",
+        "variant": "primary",
+        "lines": 344
+      },
+      {
+        "module": "WAWebVoipJsWorkerMessageHandler",
+        "rawSha256": "253e9f363fb6b5fba94f68bc01ff16223caddd61c7c6dd2f7e056c0c6ddb2204",
+        "sourceSha256": "2c191e53dbd390b1dc10c1a3cbb45db304117e32104bcaa9188195f4e36a6e37",
+        "variant": "primary",
+        "lines": 464
+      },
+      {
+        "module": "WAWebVoipCallOfferStanzaParser",
+        "rawSha256": "9d1a5d7056f907d062714043f22c929882da90e167e450f53ec875e3d584142c",
+        "sourceSha256": "921f850c84d9797d0e5d78c934508fafb93ce1f04f00b0fcc503785adf3bb4a2",
+        "variant": "primary",
+        "lines": 27
+      }
+    ],
+    "originalRawBytesIncluded": false,
+    "bootstrapProviderRuntimePin": null
+  },
+  "libraryPin": null,
+  "gateInventory": {
+    "scope": "offer",
+    "status": "full-scenario-incomplete",
+    "fullFiniteCardinality": null,
+    "sourceExactDependencyInventorySha256": "d812b7d0ffed56fe1089c8036022fb1dac253a08e8f2818308bd3c4c615e811a",
+    "callerClosure": "not-analyzed",
+    "originalAssignmentRuns": 0,
+    "libraryGoAstClosure": null
+  }
+}

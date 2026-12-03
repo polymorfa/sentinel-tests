@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "kind": "portability-targets@1",
+  "targets": [
+    {
+      "library": "hypermeow",
+      "repository": "https://github.com/polymorfa/hypermeow",
+      "commit": "7852ff1c171870a1fe43ce366799a00385572fd9",
+      "language": "go",
+      "adapter": [
+        "contracts/expansion-20261115/portability/adapters/go/kit/subject.go",
+        "contracts/expansion-20261115/portability/adapters/go/hypermeow/binding.go"
+      ],
+      "operations": [
+        "portability.value-shape@1",
+        "portability.provenance@1",
+        "wa.node.encode@1",
+        "wa.node.decode@1",
+        "wa.crypto.x25519-public@1",
+        "wa.crypto.x25519-agreement@1",
+        "library.signal-session-store.sequence@1"
+      ],
+      "build": "copy kit/subject.go and hypermeow/binding.go into <checkout>/sentinel-portability-subject/, add modernc.org/sqlite v1.59.0, then: CGO_ENABLED=0 GOPROXY=off go build -mod=readonly -trimpath -ldflags \"-X main.libraryCommit=<commit> -X main.adapterSourceSHA256=<sha>\" ./sentinel-portability-subject"
+    },
+    {
+      "library": "whatsmeow",
+      "repository": "https://github.com/tulir/whatsmeow",
+      "commit": "2fc844fe169316190810ddc7983ce1ce53b99ab5",
+      "language": "go",
+      "adapter": [
+        "contracts/expansion-20261115/portability/adapters/go/kit/subject.go",
+        "contracts/expansion-20261115/portability/adapters/go/whatsmeow/binding.go"
+      ],
+      "build": "same as hypermeow with the whatsmeow binding"
+    },
+    {
+      "library": "zapo",
+      "repository": "https://github.com/vinikjkkj/zapo",
+      "commit": "bceb268c846763a2cd0b494da830a54aacdc3818",
+      "language": "typescript",
+      "adapter": [
+        "contracts/expansion-20261115/portability/adapters/typescript/kit.ts",
+        "contracts/expansion-20261115/portability/adapters/typescript/zapo-subject.ts"
+      ],
+      "operations": [
+        "portability.value-shape@1",
+        "portability.provenance@1",
+        "wa.node.encode@1",
+        "wa.node.decode@1",
+        "wa.crypto.x25519-public@1",
+        "wa.crypto.x25519-agreement@1"
+      ],
+      "configuration": {
+        "ZAPO_NATIVE_BACKEND": ["js", "auto"]
+      },
+      "run": "ZAPO_NATIVE_BACKEND=js bun --no-env-file contracts/expansion-20261115/portability/adapters/typescript/zapo-subject.ts <ZAPO_ROOT> <commit>"
+    },
+    {
+      "library": "whatsapp-rust",
+      "repository": "https://github.com/oxidezap/whatsapp-rust",
+      "commit": "1fcb58a272334604261eb23f5e2a3f1b54059a33",
+      "language": "rust",
+      "adapter": [
+        "contracts/expansion-20261115/portability/adapters/rust/Cargo.toml",
+        "contracts/expansion-20261115/portability/adapters/rust/src/main.rs"
+      ]
+    },
+    {
+      "library": "cobalt",
+      "language": "java",
+      "adapter": ["contracts/expansion-20261115/portability/adapters/java/SentinelSubject.java"]
+    }
+  ],
+  "commands": {
+    "negotiate": "bun contracts/expansion-20261115/portability/run.ts --module ./my-adapter.ts --suites library.portability.value-fidelity-v1 --negotiate-only",
+    "run": "bun contracts/expansion-20261115/portability/run.ts --module ./my-adapter.ts --suites library.portability.value-fidelity-v1,wa.portability.session-lifetime.node-v1,wa.portability.session-lifetime.curve-v1,library.portability.signal-session-store-v1 --protocol-kit --receipts /absolute/private/receipts"
+  }
+}

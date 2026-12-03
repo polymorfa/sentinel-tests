@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.offline-protocol",
+  "version": 1,
+  "file": "tests/offline-protocol.test.ts",
+  "contractFile": "contracts/offline-protocol.contract.ts",
+  "contractSha256": "342f884c32447c3296512b040bf869903876d0175f9508c5825fe5c2fe29f336",
+  "operations": ["wa.node.encode@1", "wa.node.decode@1", "wa.history-sync-config.encode@1"],
+  "testIds": [
+    "wa.node.encode/raw-tag@1",
+    "wa.node.encode/raw-content@1",
+    "wa.node.decode/raw-tag@1",
+    "wa.node.decode/raw-content@1",
+    "wa.history-sync-config.encode/newsletter@1",
+    "wa.history-sync-config.encode/universal-reach@1",
+    "wa.history-sync-config.encode/omitted-conversation-metadata@1",
+    "wa.history-sync-config.encode/joint@1"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "libsignal.sender-key-affected-callers",
+  "version": 1,
+  "title": "Consumed libsignal CBC, provisioning and received-message alias controls",
+  "file": "tests/critical-sender-key-callers.test.ts",
+  "contractFile": "contracts/critical-sender-key-callers.contract.ts",
+  "contractSha256": "22d419ede55b85a62a46a2c4a327ebba3c4ec02fb43470c909b8e8f4bfed4f7d",
+  "testIds": [
+    "libsignal.cbc/all256-last-padding-bytes-valid16-lengths-and-framing@1",
+    "libsignal.provision/real-ecdh-hkdf-hmac-cbc-and-authenticated-malformed-ciphertext@1",
+    "libsignal.sender-key/raw-preimage-cache-is-bound-to-current-ciphertext-and-copied@1"
+  ],
+  "operations": ["libsignal.sender-key-affected-callers@1"],
+  "inputDomains": {
+    "allLastPaddingBytes": 256,
+    "validPaddingLengths": 16,
+    "ivLengths": [0, 1, 15, 16, 17],
+    "ciphertextLengths": [0, 1, 15, 16, 17, 31, 32, 33],
+    "aliasMutations": [
+      "none",
+      "ciphertext",
+      "source-buffer",
+      "source-signature",
+      "returned-preimage"
+    ]
+  },
+  "oracle": "Published primitive answers plus independently composed CBC/Provisioning fixtures using published RFC7748 shared secret; real target signing and public GroupCipher/SQLStore for alias controls.",
+  "gaps": [
+    "Provisioning envelope/header/key parsing malformed domains outside this CBC patch are not qualified.",
+    "Serialize/SignedSerialize emission remains canonical; no received unknown-field roundtrip guarantee.",
+    "JSON/custom serializers and concurrent caller mutation remain unqualified.",
+    "Original WA provisioning equivalence is not claimed; this is dependency-specific affected-caller verification."
+  ],
+  "scope": "Dependency-specific affected callers. No original WhatsApp equivalence, all native provisioning acceptance or universal cryptographic guarantee."
+}

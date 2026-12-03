@@ -1,0 +1,425 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.config.url-expansion-v1",
+  "version": 1,
+  "file": "tests/expansion-20261115-gates.test.ts",
+  "contractFile": "contracts/expansion-20261115/gates/gates.contract.ts",
+  "contractSha256": "9f64d74b60db06d90f85183bd8688a076f9266d4ec64c1985ac29e0e7855f69d",
+  "testIds": [
+    "config.url/web_image_max_edge-missing@1",
+    "config.url/web_image_max_edge-code@1",
+    "config.url/web_image_max_edge-name@1",
+    "config.url/web_image_max_edge-precedence@1",
+    "config.url/web_image_max_edge-empty-shadows@1",
+    "config.url/web_image_max_edge-name-first@1",
+    "config.url/web_image_max_edge-code-first@1",
+    "config.url/web_image_max_edge-escaped@1",
+    "config.url/web_image_max_edge-wrong-case@1",
+    "config.url/web_design_refresh-missing@1",
+    "config.url/web_design_refresh-code@1",
+    "config.url/web_design_refresh-name@1",
+    "config.url/web_design_refresh-precedence@1",
+    "config.url/web_design_refresh-empty-shadows@1",
+    "config.url/web_design_refresh-name-first@1",
+    "config.url/web_design_refresh-code-first@1",
+    "config.url/web_design_refresh-escaped@1",
+    "config.url/web_design_refresh-wrong-case@1"
+  ],
+  "operations": ["wa.config.worker-history@1"],
+  "family": "url",
+  "inputModel": {
+    "obligations": 9,
+    "generatedProduct": 18,
+    "literalCases": 0
+  },
+  "source": [
+    {
+      "revision": "1054073855",
+      "meaning": "captured archive identity; no live-latest or immediate-public-predecessor claim",
+      "modules": [
+        {
+          "name": "WAWebABPropsParseConfigValue",
+          "file": "modules/WAWebABPropsParseConfigValue.js",
+          "rawSha256": "5c23fee500b1d67acb485f4bd0fd6fffc24952d2e9634afa4eacbeff2850cfd5",
+          "storedSourceSha256": "2cd3003d1fecf389b94990179ac9e88c91ffa2c7c0d9eecfd76b05f58bdbbb25",
+          "storedBytes": 309,
+          "variant": "primary",
+          "alternativeVariants": [],
+          "deps": [],
+          "exports": "source-assignment-exports; archive index exports array is empty for these Metro bodies"
+        },
+        {
+          "name": "WAWebABPropsUrlOverrideParam",
+          "file": "modules/WAWebABPropsUrlOverrideParam.js",
+          "rawSha256": "3cf9525582d89a796a21bad2afb72a71d7711afc482340472fad1d12ec9549a6",
+          "storedSourceSha256": "5fca6ae98b44d9e6627639f18ff3c42546e916ba4904f09978926e834e36afd7",
+          "storedBytes": 286,
+          "variant": "primary",
+          "alternativeVariants": [
+            {
+              "sha256": "ad15687d5a487b621aae2192f0a282399f18c95a0a26d943621e0bb2b43430cc",
+              "file": "modules/WAWebABPropsUrlOverrideParam~alt-ad15687d5a487b62.js",
+              "rawLen": 236
+            }
+          ],
+          "deps": ["WAWebABPropsConfigs"],
+          "exports": "source-assignment-exports; archive index exports array is empty for these Metro bodies"
+        },
+        {
+          "name": "WAWebABProps",
+          "file": "modules/WAWebABProps.js",
+          "rawSha256": "c316af52a2978d95cc6c318ff78748fd93f2456af1929341c0b0450e73ae8f62",
+          "storedSourceSha256": "465e04615be908f70f8035fbe74aaf2829557b6110424cf4f58eab208d923e27",
+          "storedBytes": 1890,
+          "variant": "primary",
+          "alternativeVariants": [],
+          "deps": ["WALogger", "WAWebABPropsConfigs", "WAWebABPropsJestE2EReadLog", "gkx"],
+          "exports": "source-assignment-exports; archive index exports array is empty for these Metro bodies"
+        },
+        {
+          "name": "WAWebABPropsCache",
+          "file": "modules/WAWebABPropsCache.js",
+          "rawSha256": "1e9b317e887dcc5e91d88586221749c05695e8284d78d9cadba0b97b6dcb2adf",
+          "storedSourceSha256": "17c92985d0b035cf65730e9014d44e6ab2653ce6a1f0838d37dec72be692e40d",
+          "storedBytes": 7284,
+          "variant": "primary",
+          "alternativeVariants": [],
+          "deps": [
+            "WALogger",
+            "WAResolvable",
+            "WAWebABProps",
+            "WAWebABPropsConfigs",
+            "WAWebABPropsGlobals",
+            "WAWebABPropsParseConfigValue",
+            "WAWebABPropsUrlOverrideParam",
+            "WAWebApiAbPropConfig",
+            "WAWebBackendWorkerInitState",
+            "WAWebEnvironment",
+            "WAWebGroupABPropsCache",
+            "WAWebRuntimeEnvironmentUtils",
+            "err",
+            "getErrorSafe",
+            "gkx",
+            "justknobx"
+          ],
+          "exports": "source-assignment-exports; archive index exports array is empty for these Metro bodies"
+        },
+        {
+          "name": "WAWebABPropsConfigs",
+          "file": "modules/WAWebABPropsConfigs.js",
+          "rawSha256": "1b8334ed838736bd48bdb6bc6f3e50e1c960dc424af88a1cb8a799b3845fd2b3",
+          "storedSourceSha256": "85608c7ffee72188b3a13aa4bca91106dffd3e063f57ce6561446a681f4de3a0",
+          "storedBytes": 244473,
+          "variant": "primary",
+          "alternativeVariants": [],
+          "deps": [],
+          "exports": "source-assignment-exports; archive index exports array is empty for these Metro bodies"
+        },
+        {
+          "name": "WAWebBackendWorkerABPropsCache",
+          "file": "modules/WAWebBackendWorkerABPropsCache.js",
+          "rawSha256": "0a7c43e236a4c5f95fc3d5a77961ba683df6460af7cf94f373caecbd5eb00f0b",
+          "storedSourceSha256": "4d0bc24c077fd0a14ff6a9274a92c11e97dc62f3a1802d5979d1d4ebe6073754",
+          "storedBytes": 1758,
+          "variant": "primary",
+          "alternativeVariants": [
+            {
+              "sha256": "adfc5ba44a895ab11f9eca950e504aaa7ebd32880ae7b506dddf20fa805c5f4c",
+              "file": "modules/WAWebBackendWorkerABPropsCache~alt-adfc5ba44a895ab1.js",
+              "rawLen": 1450
+            }
+          ],
+          "deps": [
+            "WAResolvable",
+            "WAWebABProps",
+            "WAWebABPropsConfigs",
+            "WAWebABPropsJestE2EReadLog",
+            "WAWebABPropsParseConfigValue",
+            "WAWebABPropsUrlOverrideParam",
+            "gkx"
+          ],
+          "exports": "source-assignment-exports; archive index exports array is empty for these Metro bodies"
+        },
+        {
+          "name": "WAWebABPropsLocalStorage",
+          "file": "modules/WAWebABPropsLocalStorage.js",
+          "rawSha256": "c3a7003b057836d8de2626b61951779b60760ff037cf38e7b3009a8014bf8c8b",
+          "storedSourceSha256": "f5f2df0e528227276667d6acb7d4b5a6eb45a7f1417e9d205c6b9a2a1bdd11f1",
+          "storedBytes": 2773,
+          "variant": "primary",
+          "alternativeVariants": [],
+          "deps": ["WAWebLocalStorage", "WAWebUserPrefsKeys", "nullthrows"],
+          "exports": "source-assignment-exports; archive index exports array is empty for these Metro bodies"
+        },
+        {
+          "name": "gkx",
+          "file": "modules/gkx.js",
+          "rawSha256": "5b18fbeb6665dec63dd11c90e6ac6a0573b8a5adf690b34886a1477c4b7668a4",
+          "storedSourceSha256": "e84fc9d0a08a52702897502d1eb33202bd0d97b9633277aa18df81d9cb902cf6",
+          "storedBytes": 965,
+          "variant": "primary",
+          "alternativeVariants": [],
+          "deps": ["invariant", "BanzaiLazyQueue", "ExecutionEnvironment", "emptyFunction"],
+          "exports": "source-assignment-exports; archive index exports array is empty for these Metro bodies"
+        },
+        {
+          "name": "qex",
+          "file": "modules/qex.js",
+          "rawSha256": "84e9cd61edbf46aee58c5b8044a69dddbb112e137029fe561c06864c9ab56d5a",
+          "storedSourceSha256": "3d65ab27e4652cbba21f41dc1a8ee952fbb86a77c8f3904f2efa159cf004d018",
+          "storedBytes": 461,
+          "variant": "primary",
+          "alternativeVariants": [],
+          "deps": ["invariant", "BanzaiLazyQueue"],
+          "exports": "source-assignment-exports; archive index exports array is empty for these Metro bodies"
+        },
+        {
+          "name": "justknobx",
+          "file": "modules/justknobx.js",
+          "rawSha256": "35b69bfb6eb2529ac0ca18f9b9093192fa76803756e34f8cef416b6938b09406",
+          "storedSourceSha256": "f42afc172240cd5ff466368ab522c6b917cdf148a6527126ecf1052ed718ec9e",
+          "storedBytes": 483,
+          "variant": "primary",
+          "alternativeVariants": [],
+          "deps": ["invariant"],
+          "exports": "source-assignment-exports; archive index exports array is empty for these Metro bodies"
+        }
+      ]
+    },
+    {
+      "revision": "1054085650",
+      "meaning": "captured archive identity; no live-latest or immediate-public-predecessor claim",
+      "modules": [
+        {
+          "name": "WAWebABPropsParseConfigValue",
+          "file": "modules/WAWebABPropsParseConfigValue.js",
+          "rawSha256": "5c23fee500b1d67acb485f4bd0fd6fffc24952d2e9634afa4eacbeff2850cfd5",
+          "storedSourceSha256": "2cd3003d1fecf389b94990179ac9e88c91ffa2c7c0d9eecfd76b05f58bdbbb25",
+          "storedBytes": 309,
+          "variant": "primary",
+          "alternativeVariants": [],
+          "deps": [],
+          "exports": "source-assignment-exports; archive index exports array is empty for these Metro bodies"
+        },
+        {
+          "name": "WAWebABPropsUrlOverrideParam",
+          "file": "modules/WAWebABPropsUrlOverrideParam.js",
+          "rawSha256": "3cf9525582d89a796a21bad2afb72a71d7711afc482340472fad1d12ec9549a6",
+          "storedSourceSha256": "5fca6ae98b44d9e6627639f18ff3c42546e916ba4904f09978926e834e36afd7",
+          "storedBytes": 286,
+          "variant": "primary",
+          "alternativeVariants": [
+            {
+              "sha256": "ad15687d5a487b621aae2192f0a282399f18c95a0a26d943621e0bb2b43430cc",
+              "file": "modules/WAWebABPropsUrlOverrideParam~alt-ad15687d5a487b62.js",
+              "rawLen": 236
+            }
+          ],
+          "deps": ["WAWebABPropsConfigs"],
+          "exports": "source-assignment-exports; archive index exports array is empty for these Metro bodies"
+        },
+        {
+          "name": "WAWebABProps",
+          "file": "modules/WAWebABProps.js",
+          "rawSha256": "c316af52a2978d95cc6c318ff78748fd93f2456af1929341c0b0450e73ae8f62",
+          "storedSourceSha256": "465e04615be908f70f8035fbe74aaf2829557b6110424cf4f58eab208d923e27",
+          "storedBytes": 1890,
+          "variant": "primary",
+          "alternativeVariants": [],
+          "deps": ["WALogger", "WAWebABPropsConfigs", "WAWebABPropsJestE2EReadLog", "gkx"],
+          "exports": "source-assignment-exports; archive index exports array is empty for these Metro bodies"
+        },
+        {
+          "name": "WAWebABPropsCache",
+          "file": "modules/WAWebABPropsCache.js",
+          "rawSha256": "1e9b317e887dcc5e91d88586221749c05695e8284d78d9cadba0b97b6dcb2adf",
+          "storedSourceSha256": "17c92985d0b035cf65730e9014d44e6ab2653ce6a1f0838d37dec72be692e40d",
+          "storedBytes": 7284,
+          "variant": "primary",
+          "alternativeVariants": [],
+          "deps": [
+            "WALogger",
+            "WAResolvable",
+            "WAWebABProps",
+            "WAWebABPropsConfigs",
+            "WAWebABPropsGlobals",
+            "WAWebABPropsParseConfigValue",
+            "WAWebABPropsUrlOverrideParam",
+            "WAWebApiAbPropConfig",
+            "WAWebBackendWorkerInitState",
+            "WAWebEnvironment",
+            "WAWebGroupABPropsCache",
+            "WAWebRuntimeEnvironmentUtils",
+            "err",
+            "getErrorSafe",
+            "gkx",
+            "justknobx"
+          ],
+          "exports": "source-assignment-exports; archive index exports array is empty for these Metro bodies"
+        },
+        {
+          "name": "WAWebABPropsConfigs",
+          "file": "modules/WAWebABPropsConfigs.js",
+          "rawSha256": "1b8334ed838736bd48bdb6bc6f3e50e1c960dc424af88a1cb8a799b3845fd2b3",
+          "storedSourceSha256": "85608c7ffee72188b3a13aa4bca91106dffd3e063f57ce6561446a681f4de3a0",
+          "storedBytes": 244473,
+          "variant": "primary",
+          "alternativeVariants": [],
+          "deps": [],
+          "exports": "source-assignment-exports; archive index exports array is empty for these Metro bodies"
+        },
+        {
+          "name": "WAWebBackendWorkerABPropsCache",
+          "file": "modules/WAWebBackendWorkerABPropsCache.js",
+          "rawSha256": "0a7c43e236a4c5f95fc3d5a77961ba683df6460af7cf94f373caecbd5eb00f0b",
+          "storedSourceSha256": "4d0bc24c077fd0a14ff6a9274a92c11e97dc62f3a1802d5979d1d4ebe6073754",
+          "storedBytes": 1758,
+          "variant": "primary",
+          "alternativeVariants": [
+            {
+              "sha256": "adfc5ba44a895ab11f9eca950e504aaa7ebd32880ae7b506dddf20fa805c5f4c",
+              "file": "modules/WAWebBackendWorkerABPropsCache~alt-adfc5ba44a895ab1.js",
+              "rawLen": 1450
+            }
+          ],
+          "deps": [
+            "WAResolvable",
+            "WAWebABProps",
+            "WAWebABPropsConfigs",
+            "WAWebABPropsJestE2EReadLog",
+            "WAWebABPropsParseConfigValue",
+            "WAWebABPropsUrlOverrideParam",
+            "gkx"
+          ],
+          "exports": "source-assignment-exports; archive index exports array is empty for these Metro bodies"
+        },
+        {
+          "name": "WAWebABPropsLocalStorage",
+          "file": "modules/WAWebABPropsLocalStorage.js",
+          "rawSha256": "c3a7003b057836d8de2626b61951779b60760ff037cf38e7b3009a8014bf8c8b",
+          "storedSourceSha256": "f5f2df0e528227276667d6acb7d4b5a6eb45a7f1417e9d205c6b9a2a1bdd11f1",
+          "storedBytes": 2773,
+          "variant": "primary",
+          "alternativeVariants": [],
+          "deps": ["WAWebLocalStorage", "WAWebUserPrefsKeys", "nullthrows"],
+          "exports": "source-assignment-exports; archive index exports array is empty for these Metro bodies"
+        },
+        {
+          "name": "gkx",
+          "file": "modules/gkx.js",
+          "rawSha256": "5b18fbeb6665dec63dd11c90e6ac6a0573b8a5adf690b34886a1477c4b7668a4",
+          "storedSourceSha256": "e84fc9d0a08a52702897502d1eb33202bd0d97b9633277aa18df81d9cb902cf6",
+          "storedBytes": 965,
+          "variant": "primary",
+          "alternativeVariants": [],
+          "deps": ["invariant", "BanzaiLazyQueue", "ExecutionEnvironment", "emptyFunction"],
+          "exports": "source-assignment-exports; archive index exports array is empty for these Metro bodies"
+        },
+        {
+          "name": "qex",
+          "file": "modules/qex.js",
+          "rawSha256": "84e9cd61edbf46aee58c5b8044a69dddbb112e137029fe561c06864c9ab56d5a",
+          "storedSourceSha256": "3d65ab27e4652cbba21f41dc1a8ee952fbb86a77c8f3904f2efa159cf004d018",
+          "storedBytes": 461,
+          "variant": "primary",
+          "alternativeVariants": [],
+          "deps": ["invariant", "BanzaiLazyQueue"],
+          "exports": "source-assignment-exports; archive index exports array is empty for these Metro bodies"
+        },
+        {
+          "name": "justknobx",
+          "file": "modules/justknobx.js",
+          "rawSha256": "35b69bfb6eb2529ac0ca18f9b9093192fa76803756e34f8cef416b6938b09406",
+          "storedSourceSha256": "f42afc172240cd5ff466368ab522c6b917cdf148a6527126ecf1052ed718ec9e",
+          "storedBytes": 483,
+          "variant": "primary",
+          "alternativeVariants": [],
+          "deps": ["invariant"],
+          "exports": "source-assignment-exports; archive index exports array is empty for these Metro bodies"
+        }
+      ]
+    }
+  ],
+  "inventory": [
+    {
+      "revision": "1054073855",
+      "scenario": "url",
+      "inventoryFile": "source-1054073855-url/inventory.json",
+      "inventoryFileSha256": "6bf881b0c00f358330660554a3b07af0098638406bde20a5f98f6db2c0519a89",
+      "digest": "21dc1b119715abba71201a910941624d7525bd8a8c5d52fc651089eab26b0edf",
+      "analyzer": {
+        "version": 5,
+        "sourceSha256": "227dc637e157fb8708c4f58e3c7fd821d78fdff3fc3ad7ec48ff6b5818e54f82"
+      },
+      "stagedModules": 394,
+      "analyzedModules": 218,
+      "gates": 33,
+      "unresolved": 49,
+      "budget": {
+        "limit": 2000000,
+        "consumed": 2000000,
+        "exhausted": true
+      },
+      "complete": false,
+      "matrix": "blocked",
+      "totalAssignments": null,
+      "variantModules": 95
+    },
+    {
+      "revision": "1054085650",
+      "scenario": "url",
+      "inventoryFile": "source-1054085650-url/inventory.json",
+      "inventoryFileSha256": "450fdffd902b535f2ac97660295966b45729fd17af359a1adbe0b8700af535d5",
+      "digest": "21dc1b119715abba71201a910941624d7525bd8a8c5d52fc651089eab26b0edf",
+      "analyzer": {
+        "version": 5,
+        "sourceSha256": "227dc637e157fb8708c4f58e3c7fd821d78fdff3fc3ad7ec48ff6b5818e54f82"
+      },
+      "stagedModules": 394,
+      "analyzedModules": 218,
+      "gates": 33,
+      "unresolved": 49,
+      "budget": {
+        "limit": 2000000,
+        "consumed": 2000000,
+        "exhausted": true
+      },
+      "complete": false,
+      "matrix": "blocked",
+      "totalAssignments": null,
+      "variantModules": 95
+    }
+  ],
+  "coverage": {
+    "serverAssignmentsObserved": false,
+    "originalGateDomainsClosed": false,
+    "fullQualification": 0,
+    "temporalModel": "fixed before-read, duplicate, empty-update, replace and replay checkpoints; arbitrary schedules excluded",
+    "exclusions": [
+      "full browser bootstrap",
+      "main/worker propagation",
+      "account switch and persistence restart",
+      "server/cohort assignments",
+      "exposure delivery",
+      "arbitrary numeric/string/temporal domains",
+      "formal/security proof"
+    ],
+    "authoredTestIds": 18,
+    "obligations": 9,
+    "generatedProduct": 18,
+    "literalCases": 0,
+    "originalExecutions": 0,
+    "libraryExecutions": 0,
+    "contextRepetitions": 0,
+    "branchCoverage": null,
+    "statementCoverage": null,
+    "executionEvidenceIncluded": false
+  },
+  "backlog": [
+    "saved public Git commit/controller/CLI catalog admission",
+    "sandbox lease and physical receipts",
+    "unknown provider/bootstrap/variant/gate closure",
+    "lifetime transitions outside the fixed model"
+  ],
+  "oracle": "Literal rules or independent arithmetic/first-write/clamp/URL model; not related-library roundtrip or adapter-provided expectations"
+}

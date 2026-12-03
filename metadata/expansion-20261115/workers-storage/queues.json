@@ -1,0 +1,743 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.workers-storage.queues-v1",
+  "version": 1,
+  "title": "Workers, storage, queues and offline recovery: original queue/lock/batch/timer/persisted-queue state transitions",
+  "file": "tests/expansion-20261115-workers-storage.test.ts",
+  "contractFile": "contracts/expansion-20261115/workers-storage/queues.contract.ts",
+  "contractSha256": "55a6e3c95ab32341a9ad8c24e851e35405c0de83d0b5501e39a75c650ff6acf6",
+  "operations": [
+    "wa.queue.serial@1",
+    "wa.queue.keyed-serial@1",
+    "wa.queue.release-timeout@1",
+    "wa.queue.in-order-settlement@1",
+    "wa.queue.priority-heap@1",
+    "wa.queue.group-concurrency@1",
+    "wa.lock.multi-key@1",
+    "wa.batch.accumulate@1",
+    "wa.storage.persisted-queue@1",
+    "wa.timer.shift-timer@1",
+    "wa.batch.run-in-batches@1"
+  ],
+  "testIds": [
+    "wa.workers-storage.queues-v1/serial/fifo-settle-before-start@1",
+    "wa.workers-storage.queues-v1/keyed-serial/single-key-fifo-settle-before-start@1",
+    "wa.workers-storage.queues-v1/serial/rejection-does-not-block-successor@1",
+    "wa.workers-storage.queues-v1/keyed-serial/single-key-rejection-does-not-block-successor@1",
+    "wa.workers-storage.queues-v1/serial/sync-throw-isolated@1",
+    "wa.workers-storage.queues-v1/keyed-serial/single-key-sync-throw-isolated@1",
+    "wa.workers-storage.queues-v1/serial/returned-values-keep-null-zero-empty-absent-false@1",
+    "wa.workers-storage.queues-v1/keyed-serial/single-key-returned-values-keep-null-zero-empty-absent-false@1",
+    "wa.workers-storage.queues-v1/serial/structured-resolution-preserved@1",
+    "wa.workers-storage.queues-v1/keyed-serial/single-key-structured-resolution-preserved@1",
+    "wa.workers-storage.queues-v1/serial/idle-queue-restarts-immediately@1",
+    "wa.workers-storage.queues-v1/keyed-serial/single-key-idle-queue-restarts-immediately@1",
+    "wa.workers-storage.queues-v1/serial/rejected-before-start-observed-at-start@1",
+    "wa.workers-storage.queues-v1/keyed-serial/single-key-rejected-before-start-observed-at-start@1",
+    "wa.workers-storage.queues-v1/serial/mixed-bodies-run-in-order@1",
+    "wa.workers-storage.queues-v1/keyed-serial/single-key-mixed-bodies-run-in-order@1",
+    "wa.workers-storage.queues-v1/serial/ten-deferred-reverse-settlement@1",
+    "wa.workers-storage.queues-v1/keyed-serial/single-key-ten-deferred-reverse-settlement@1",
+    "wa.workers-storage.queues-v1/keyed-serial/independent-keys-concurrent@1",
+    "wa.workers-storage.queues-v1/keyed-serial/same-key-serializes-other-key-free@1",
+    "wa.workers-storage.queues-v1/keyed-serial/key-reuse-after-drain@1",
+    "wa.workers-storage.queues-v1/keyed-serial/distinct-string-keys@1",
+    "wa.workers-storage.queues-v1/keyed-serial/failure-isolated-per-key@1",
+    "wa.workers-storage.queues-v1/keyed-serial/sync-bodies-across-keys@1",
+    "wa.workers-storage.queues-v1/serial/generated-shard-0@1",
+    "wa.workers-storage.queues-v1/keyed-serial/generated-shard-0@1",
+    "wa.workers-storage.queues-v1/serial/generated-shard-1@1",
+    "wa.workers-storage.queues-v1/keyed-serial/generated-shard-1@1",
+    "wa.workers-storage.queues-v1/serial/generated-shard-2@1",
+    "wa.workers-storage.queues-v1/keyed-serial/generated-shard-2@1",
+    "wa.workers-storage.queues-v1/serial/generated-shard-3@1",
+    "wa.workers-storage.queues-v1/keyed-serial/generated-shard-3@1",
+    "wa.workers-storage.queues-v1/release-timeout/no-timeout-holds-successor@1",
+    "wa.workers-storage.queues-v1/release-timeout/enqueue-time-timeout-releases-chain@1",
+    "wa.workers-storage.queues-v1/release-timeout/expired-chain-starts-late-enqueue@1",
+    "wa.workers-storage.queues-v1/release-timeout/early-settle-then-successor-timer-from-enqueue@1",
+    "wa.workers-storage.queues-v1/release-timeout/zero-timeout-does-not-serialize@1",
+    "wa.workers-storage.queues-v1/release-timeout/sync-throw-releases-size@1",
+    "wa.workers-storage.queues-v1/release-timeout/handlers-run-after-predecessor@1",
+    "wa.workers-storage.queues-v1/release-timeout/keyed-expiry-clears-pending-entry@1",
+    "wa.workers-storage.queues-v1/release-timeout/keyed-entry-held-by-latest-wrapper@1",
+    "wa.workers-storage.queues-v1/release-timeout/keyed-handlers-recover-rejection@1",
+    "wa.workers-storage.queues-v1/in-order/settles-in-enqueue-order@1",
+    "wa.workers-storage.queues-v1/in-order/rejection-does-not-block@1",
+    "wa.workers-storage.queues-v1/in-order/cancel-string-reason@1",
+    "wa.workers-storage.queues-v1/in-order/cancel-absent-reason-abort-error@1",
+    "wa.workers-storage.queues-v1/in-order/cancel-null-reason-abort-error@1",
+    "wa.workers-storage.queues-v1/in-order/cancel-zero-reason-thrown@1",
+    "wa.workers-storage.queues-v1/in-order/cancel-empty-string-reason-thrown@1",
+    "wa.workers-storage.queues-v1/in-order/cancel-error-reason@1",
+    "wa.workers-storage.queues-v1/in-order/post-cancel-enqueue-waits-for-cancelled-task@1",
+    "wa.workers-storage.queues-v1/in-order/settled-handle-unaffected-by-cancel@1",
+    "wa.workers-storage.queues-v1/in-order/latest-cancel-reason-per-epoch@1",
+    "wa.workers-storage.queues-v1/in-order/cancel-empty-queue-noop@1",
+    "wa.workers-storage.queues-v1/in-order/generated-shard-0@1",
+    "wa.workers-storage.queues-v1/in-order/generated-shard-1@1",
+    "wa.workers-storage.queues-v1/in-order/generated-shard-2@1",
+    "wa.workers-storage.queues-v1/priority-heap/ascending-pushes@1",
+    "wa.workers-storage.queues-v1/priority-heap/descending-pushes@1",
+    "wa.workers-storage.queues-v1/priority-heap/interleaved-push-pull@1",
+    "wa.workers-storage.queues-v1/priority-heap/constructor-initial-items@1",
+    "wa.workers-storage.queues-v1/priority-heap/constructor-null-initial@1",
+    "wa.workers-storage.queues-v1/priority-heap/negative-fractional-extreme-priorities@1",
+    "wa.workers-storage.queues-v1/priority-heap/peek-does-not-remove@1",
+    "wa.workers-storage.queues-v1/priority-heap/ties-any-minimum@1",
+    "wa.workers-storage.queues-v1/priority-heap/pull-empty-then-push@1",
+    "wa.workers-storage.queues-v1/priority-heap/large-permutation-128@1",
+    "wa.workers-storage.queues-v1/priority-heap/generated-shard-0@1",
+    "wa.workers-storage.queues-v1/priority-heap/generated-shard-1@1",
+    "wa.workers-storage.queues-v1/priority-heap/generated-shard-2@1",
+    "wa.workers-storage.queues-v1/priority-heap/generated-shard-3@1",
+    "wa.workers-storage.queues-v1/priority-heap/generated-shard-4@1",
+    "wa.workers-storage.queues-v1/priority-heap/generated-shard-5@1",
+    "wa.workers-storage.queues-v1/group-concurrency/global-limit-two@1",
+    "wa.workers-storage.queues-v1/group-concurrency/priority-within-group@1",
+    "wa.workers-storage.queues-v1/group-concurrency/group-limit-blocks-only-its-group@1",
+    "wa.workers-storage.queues-v1/group-concurrency/group-insertion-order-beats-priority@1",
+    "wa.workers-storage.queues-v1/group-concurrency/aborted-before-dispatch-skipped-never-settles@1",
+    "wa.workers-storage.queues-v1/group-concurrency/abort-after-start-no-effect@1",
+    "wa.workers-storage.queues-v1/group-concurrency/rejection-propagates-and-continues@1",
+    "wa.workers-storage.queues-v1/group-concurrency/clear-drops-queued-and-resets-running-count@1",
+    "wa.workers-storage.queues-v1/group-concurrency/zero-concurrency-never-runs@1",
+    "wa.workers-storage.queues-v1/group-concurrency/zero-group-limit-admits-first-task-only@1",
+    "wa.workers-storage.queues-v1/group-concurrency/delay-defers-next-dispatch@1",
+    "wa.workers-storage.queues-v1/group-concurrency/pre-settled-task-completes-on-dispatch@1",
+    "wa.workers-storage.queues-v1/group-concurrency/generated-shard-0@1",
+    "wa.workers-storage.queues-v1/group-concurrency/generated-shard-1@1",
+    "wa.workers-storage.queues-v1/group-concurrency/generated-shard-2@1",
+    "wa.workers-storage.queues-v1/multi-key-lock/single-key-mutual-exclusion@1",
+    "wa.workers-storage.queues-v1/multi-key-lock/disjoint-keys-concurrent@1",
+    "wa.workers-storage.queues-v1/multi-key-lock/overlapping-set-waits-for-all-keys@1",
+    "wa.workers-storage.queues-v1/multi-key-lock/opposite-key-order-no-deadlock@1",
+    "wa.workers-storage.queues-v1/multi-key-lock/duplicate-key-self-deadlock@1",
+    "wa.workers-storage.queues-v1/multi-key-lock/empty-key-list-runs-immediately@1",
+    "wa.workers-storage.queues-v1/multi-key-lock/failure-releases-keys@1",
+    "wa.workers-storage.queues-v1/multi-key-lock/fifo-among-waiters@1",
+    "wa.workers-storage.queues-v1/multi-key-lock/two-phase-convoy@1",
+    "wa.workers-storage.queues-v1/multi-key-lock/timeout-breaks-mutual-exclusion@1",
+    "wa.workers-storage.queues-v1/multi-key-lock/timeout-rescues-duplicate-key-deadlock@1",
+    "wa.workers-storage.queues-v1/multi-key-lock/generated-shard-0@1",
+    "wa.workers-storage.queues-v1/multi-key-lock/generated-shard-1@1",
+    "wa.workers-storage.queues-v1/batcher/delay-flushes-accumulated-batch@1",
+    "wa.workers-storage.queues-v1/batcher/max-size-flushes-on-reaching-accept@1",
+    "wa.workers-storage.queues-v1/batcher/max-size-one-runs-each-accept@1",
+    "wa.workers-storage.queues-v1/batcher/run-without-active-batch@1",
+    "wa.workers-storage.queues-v1/batcher/short-result-yields-absent-for-missing-index@1",
+    "wa.workers-storage.queues-v1/batcher/positional-results-keep-native-zero@1",
+    "wa.workers-storage.queues-v1/batcher/sync-throw-rejects-whole-batch@1",
+    "wa.workers-storage.queues-v1/batcher/rejection-rejects-whole-batch@1",
+    "wa.workers-storage.queues-v1/batcher/timer-starts-at-batch-creation-not-extended@1",
+    "wa.workers-storage.queues-v1/batcher/new-batch-after-flush@1",
+    "wa.workers-storage.queues-v1/batcher/batch-wrapper-accept-only@1",
+    "wa.workers-storage.queues-v1/batcher/keyed-run-resolves-by-key@1",
+    "wa.workers-storage.queues-v1/batcher/keyed-run-empty-skips-invocation@1",
+    "wa.workers-storage.queues-v1/batcher/keyed-missing-key-rejects-only-that-caller@1",
+    "wa.workers-storage.queues-v1/batcher/keyed-sync-throw-escapes-run-and-strands-callers@1",
+    "wa.workers-storage.queues-v1/batcher/keyed-rejection-strands-callers@1",
+    "wa.workers-storage.queues-v1/batcher/keyed-duplicate-item-shares-result@1",
+    "wa.workers-storage.queues-v1/persisted-cache/commit-writes-accumulated-batch@1",
+    "wa.workers-storage.queues-v1/persisted-cache/cache-size-threshold-flushes@1",
+    "wa.workers-storage.queues-v1/persisted-cache/max-delay-is-reset-by-each-add@1",
+    "wa.workers-storage.queues-v1/persisted-cache/empty-commit-skips-write@1",
+    "wa.workers-storage.queues-v1/persisted-cache/write-failure-rejects-batch-and-drops-items@1",
+    "wa.workers-storage.queues-v1/persisted-cache/size-flush-failure-is-unhandled@1",
+    "wa.workers-storage.queues-v1/persisted-cache/timer-flush-failure-is-unhandled@1",
+    "wa.workers-storage.queues-v1/persisted-cache/deferred-write-separates-next-batch@1",
+    "wa.workers-storage.queues-v1/persisted-cache/config-replacement-applies-to-next-add@1",
+    "wa.workers-storage.queues-v1/persisted-cache/null-absent-and-omitted-thresholds-disable@1",
+    "wa.workers-storage.queues-v1/persisted-cache/cache-size-zero-flushes-each-add@1",
+    "wa.workers-storage.queues-v1/persisted-cache/max-delay-zero-flushes-after-turn@1",
+    "wa.workers-storage.queues-v1/persisted-cache/negative-max-delay-throws-after-buffering@1",
+    "wa.workers-storage.queues-v1/persisted-queue/add-and-commit-publishes-around-write@1",
+    "wa.workers-storage.queues-v1/persisted-queue/read-methods-forward-name-and-argument@1",
+    "wa.workers-storage.queues-v1/persisted-queue/mutating-methods-forward-name-and-argument@1",
+    "wa.workers-storage.queues-v1/persisted-queue/write-failure-publishes-no-flush@1",
+    "wa.workers-storage.queues-v1/persisted-queue/unsubscribe-stops-delivery-and-order-is-subscription-order@1",
+    "wa.workers-storage.queues-v1/persisted-queue/commit-is-noop-because-queue-never-fills-cache@1",
+    "wa.workers-storage.queues-v1/persisted-dangling/uninitialized-access-fails-buffering-does-not@1",
+    "wa.workers-storage.queues-v1/persisted-dangling/second-init-returns-first-instance@1",
+    "wa.workers-storage.queues-v1/persisted-dangling/commit-writes-whole-buffer-then-empty@1",
+    "wa.workers-storage.queues-v1/persisted-dangling/failed-commit-loses-buffer@1",
+    "wa.workers-storage.queues-v1/persisted-dangling/is-empty-reads-one-row@1",
+    "wa.workers-storage.queues-v1/persisted-dangling/restart-loses-uncommitted-buffer@1",
+    "wa.workers-storage.queues-v1/persisted-dangling/add-before-init-is-buffered@1",
+    "wa.workers-storage.queues-v1/persisted-dangling/read-and-clear-forward@1",
+    "wa.workers-storage.queues-v1/shift-timer/on-or-after-fires-once@1",
+    "wa.workers-storage.queues-v1/shift-timer/on-or-before-earlier-wins@1",
+    "wa.workers-storage.queues-v1/shift-timer/on-or-before-later-ignored@1",
+    "wa.workers-storage.queues-v1/shift-timer/on-or-after-later-wins@1",
+    "wa.workers-storage.queues-v1/shift-timer/on-or-after-earlier-ignored@1",
+    "wa.workers-storage.queues-v1/shift-timer/before-bound-ignores-later-after@1",
+    "wa.workers-storage.queues-v1/shift-timer/after-bound-ignores-earlier-before@1",
+    "wa.workers-storage.queues-v1/shift-timer/debounce-extends-to-latest-call@1",
+    "wa.workers-storage.queues-v1/shift-timer/debounce-and-cap-stops-at-cap-and-keeps-payload@1",
+    "wa.workers-storage.queues-v1/shift-timer/force-run-now-is-synchronous-and-cancels@1",
+    "wa.workers-storage.queues-v1/shift-timer/force-run-if-scheduled@1",
+    "wa.workers-storage.queues-v1/shift-timer/cancel-prevents-fire@1",
+    "wa.workers-storage.queues-v1/shift-timer/negative-and-nan-delays-throw@1",
+    "wa.workers-storage.queues-v1/shift-timer/coalesced-reschedule-keeps-timer-updates-payload@1",
+    "wa.workers-storage.queues-v1/shift-timer/is-scheduled-transitions@1",
+    "wa.workers-storage.queues-v1/shift-timer/absent-payload-preserved@1",
+    "wa.workers-storage.queues-v1/run-in-batches/default-size-count-zero@1",
+    "wa.workers-storage.queues-v1/run-in-batches/default-size-count-one@1",
+    "wa.workers-storage.queues-v1/run-in-batches/default-size-exact-thousand@1",
+    "wa.workers-storage.queues-v1/run-in-batches/default-size-thousand-and-one@1",
+    "wa.workers-storage.queues-v1/run-in-batches/default-size-twenty-five-hundred@1",
+    "wa.workers-storage.queues-v1/run-in-batches/custom-size-remainder@1",
+    "wa.workers-storage.queues-v1/run-in-batches/size-larger-than-count@1",
+    "wa.workers-storage.queues-v1/run-in-batches/abort-checked-before-next-batch@1",
+    "wa.workers-storage.queues-v1/run-in-batches/abort-during-last-batch@1",
+    "wa.workers-storage.queues-v1/run-in-batches/pre-aborted-runs-nothing@1",
+    "wa.workers-storage.queues-v1/run-in-batches/callback-rejection-stops-and-propagates@1",
+    "wa.workers-storage.queues-v1/run-in-batches/delay-between-batches-completes@1"
+  ],
+  "adapterTooling": {
+    "driver": {
+      "file": "contracts/expansion-20261115/workers-storage/driver.ts",
+      "sha256": "4fdcd2b9719da796cb63a04ed959891ea991ed10445c3a3207260152237c42a2",
+      "role": "observation-only step interpreter; receives inputs, never expectations"
+    },
+    "referencePorts": {
+      "file": "contracts/expansion-20261115/workers-storage/reference-ports.ts",
+      "sha256": "81d7adff49bd8cd097a89a7b2a7982d05dba8f1c355c8a4ea6d59fce00dfb076",
+      "qualification": "authored-fixture control; excluded from WhatsApp and library coverage"
+    }
+  },
+  "caseCounts": {
+    "tests": 173,
+    "uniqueAuthoredCases": 142,
+    "operationRepetitions": {
+      "count": 9,
+      "meaning": "serial hand sequences re-run against wa.queue.keyed-serial@1 with one key; not unique obligations"
+    },
+    "generatedShards": 22,
+    "generatedSequences": 216,
+    "families": {
+      "serial": 13,
+      "keyed-serial": 19,
+      "release-timeout": 10,
+      "in-order": 15,
+      "priority-heap": 16,
+      "group-concurrency": 15,
+      "multi-key-lock": 13,
+      "batcher": 17,
+      "persisted-cache": 13,
+      "persisted-queue": 6,
+      "persisted-dangling": 8,
+      "shift-timer": 16,
+      "run-in-batches": 12
+    },
+    "contextRepetitions": "none inside the suite; each admitted target/context is a separate run of the same cells"
+  },
+  "properties": [
+    "Serial and keyed-serial queues start tasks one at a time per key in enqueue order, propagate exact results/errors and isolate failures (independent FIFO-per-key oracle).",
+    "PromiseQueue/PromiseQueueMap release timeouts are armed at enqueue time, so a successor can start while its predecessor is pending; size() and waitIfPending() follow the release wrappers (source characterization).",
+    "WAInOrderPromiseQueue settles handles in enqueue order; cancelAll rejects pending handles with the latest reason or AbortError for null/undefined, and later enqueues still wait for cancelled underlying tasks (source characterization).",
+    "WAPriorityQueue pull/peek return a minimum-priority item, size tracks membership and empty pulls return undefined (independent minimum-priority oracle, generated sequences incl. ties).",
+    "WAConcurrentPriorityPromiseQueue honors global/group limits, groups in first-enqueue order, per-group priority, pre-dispatch abort skipping without settlement, clearQueue resetting running counts and post-completion dispatch delay (source characterization model).",
+    "WALockMap acquires all listed keys in call order (no deadlock for opposite orders), self-deadlocks on duplicate keys, releases on failure and loses exclusion after a release timeout (two-phase lock oracle plus timed characterization).",
+    "WABatcher simple/batch/keyed batchers flush on delay from batch creation, on maxSize or explicit run, index results by position or key, and strand keyed callers on batch-function failure (source characterization).",
+    "WAPersistedQueueCache flushes on cacheSize, commit or debounced maxDelay, rejects and drops a failed batch, and leaks unhandled rejections from size/timer-triggered flushes; WAPersistedQueue forwards to its backend and publishes new_entity/flush around writes; WADanglingQueue is a per-process singleton whose uncommitted buffer is lost on restart (scripted synthetic backend).",
+    "WAShiftTimer bound/debounce/cap/force/cancel semantics, 16ms coalescing and delay validation under real native timers (source characterization).",
+    "WAWebRunInBatches batch boundaries, abort checks before each batch and rejection propagation (independent boundary oracle)."
+  ],
+  "sources": {
+    "citationRevision": "whatsapp-1054085650",
+    "citationForm": "cellar pretty-printed readable lines; exact identity is rawSha256",
+    "citations": [
+      {
+        "module": "PromiseQueue",
+        "path": "modules/PromiseQueue.js",
+        "lines": "4-37",
+        "exports": ["PromiseQueue", "wrapPromiseInTimeout"]
+      },
+      {
+        "module": "WAPromiseQueue",
+        "path": "modules/WAPromiseQueue.js",
+        "lines": "4-27",
+        "exports": ["PromiseQueue", "PromiseQueueMap"]
+      },
+      {
+        "module": "WAInOrderPromiseQueue",
+        "path": "modules/WAInOrderPromiseQueue.js",
+        "lines": "8-30",
+        "exports": ["default"]
+      },
+      {
+        "module": "WAPromiseRaceAbort",
+        "path": "modules/WAPromiseRaceAbort.js",
+        "lines": "4-18",
+        "exports": ["default"]
+      },
+      {
+        "module": "WAAbortError",
+        "path": "modules/WAAbortError.js",
+        "lines": "3-16",
+        "exports": ["AbortError", "ABORT_ERROR", "catchAbort"]
+      },
+      {
+        "module": "WAPriorityQueue",
+        "path": "modules/WAPriorityQueue.js",
+        "lines": "4-66",
+        "exports": ["default"]
+      },
+      {
+        "module": "WAConcurrentPriorityPromiseQueue",
+        "path": "modules/WAConcurrentPriorityPromiseQueue.js",
+        "lines": "11-106",
+        "exports": ["default"]
+      },
+      {
+        "module": "WALock",
+        "path": "modules/WALock.js",
+        "lines": "8-35",
+        "exports": ["makeLock"]
+      },
+      {
+        "module": "WALockMap",
+        "path": "modules/WALockMap.js",
+        "lines": "3-8",
+        "exports": ["makeLockMap"]
+      },
+      {
+        "module": "WABatcher",
+        "path": "modules/WABatcher.js",
+        "lines": "8-68",
+        "exports": ["createSimpleBatcher", "batch", "createBatcher"]
+      },
+      {
+        "module": "WAPersistedQueueCache",
+        "path": "modules/WAPersistedQueueCache.js",
+        "lines": "9-59",
+        "exports": ["makePersistedQueueCache"]
+      },
+      {
+        "module": "WAPersistedQueue",
+        "path": "modules/WAPersistedQueue.js",
+        "lines": "3-43",
+        "exports": ["PersistedQueue", "initPersistedQueue"]
+      },
+      {
+        "module": "WADanglingQueue",
+        "path": "modules/WADanglingQueue.js",
+        "lines": "8-41",
+        "exports": [
+          "initDanglingQueue",
+          "isDanglingQueueEmpty",
+          "danglingQueueRead",
+          "danglingQueueAdd",
+          "danglingQueueCommit",
+          "danglingQueueClear"
+        ]
+      },
+      {
+        "module": "WAPubSub",
+        "path": "modules/WAPubSub.js",
+        "lines": "3-43",
+        "exports": ["WAPubSub", "WAKeyedPubSub", "simplePubSub"]
+      },
+      {
+        "module": "WAShiftTimer",
+        "path": "modules/WAShiftTimer.js",
+        "lines": "3-66",
+        "exports": ["ShiftTimer"]
+      },
+      {
+        "module": "WAWebRunInBatches",
+        "path": "modules/WAWebRunInBatches.js",
+        "lines": "3-18",
+        "exports": ["runInBatches"]
+      },
+      {
+        "module": "WAResolvable",
+        "path": "modules/WAResolvable.js",
+        "lines": "3-19",
+        "exports": ["Resolvable"]
+      }
+    ],
+    "runtimeReference": {
+      "revision": "whatsapp-1052834804",
+      "closure": [
+        {
+          "name": "$InternalEnum",
+          "variant": "primary",
+          "rawSha256": "82b7b18d50af52e7f59e70338c869994bbfe707f85df522835b9c4d4b95cddb0",
+          "bytes": 1196
+        },
+        {
+          "name": "asyncToGeneratorRuntime",
+          "variant": "primary",
+          "rawSha256": "1eb042a0c4b98020d1c25e2929ef5b4c3968ca801aaa113b1edffa0e0914aac8",
+          "bytes": 446
+        },
+        {
+          "name": "emptyFunction",
+          "variant": "primary",
+          "rawSha256": "ce532baf9facce999a67083d9ffb5ee025893238cea5f74eebc1a5aa4a1036f8",
+          "bytes": 322
+        },
+        {
+          "name": "err",
+          "variant": "primary",
+          "rawSha256": "dc56a5a7e56ebe34cddb9c95d63544c3a25143c93ceb1c40f5c5ba61b6a56153",
+          "bytes": 94
+        },
+        {
+          "name": "fb-error",
+          "variant": "primary",
+          "rawSha256": "05d167b7cd3aba9a5d59756a574d4eaff6eafd8b858b332413159f8a6abd00ea",
+          "bytes": 21700
+        },
+        {
+          "name": "FBLogger",
+          "variant": "primary",
+          "rawSha256": "5fedc569fa305315cd22d7642c3cfae01bf198f919c8cd1929f5dba60c44bb0f",
+          "bytes": 104
+        },
+        {
+          "name": "getErrorSafe",
+          "variant": "primary",
+          "rawSha256": "37e287605537aac21ad70865624cac60300ff309399eff235be996a1b3d67099",
+          "bytes": 112
+        },
+        {
+          "name": "nullthrows",
+          "variant": "primary",
+          "rawSha256": "dc6eb8c1da357368b7ab18fbb02faf3a0d1c098671c2f6df9f0c438d84a65569",
+          "bytes": 198
+        },
+        {
+          "name": "performance",
+          "variant": "primary",
+          "rawSha256": "ed577c7e117be405f928e104b42958095350e36a37ad99abb5c4665bd3307278",
+          "bytes": 140
+        },
+        {
+          "name": "performanceNow",
+          "variant": "primary",
+          "rawSha256": "52b394d8670c08b9dcbcc4d3f0e232b86300c7529dd9534bdfc3c0659aa4c302",
+          "bytes": 318
+        },
+        {
+          "name": "Promise",
+          "variant": "primary",
+          "rawSha256": "584f88a0d00434befe620f8ebbb9f198a2b09f2918ddc425ef72288956f662a9",
+          "bytes": 885
+        },
+        {
+          "name": "PromiseQueue",
+          "variant": "primary",
+          "rawSha256": "da5e3b9f14fe4ec58a4f252b5e056c6e8907e1acd250b881c1711d9201f814ca",
+          "bytes": 841
+        },
+        {
+          "name": "removeFromArray",
+          "variant": "primary",
+          "rawSha256": "7706b13108c193d904cfc7ea9b810e7086a8ae8f11098346f0a27cac0492be8f",
+          "bytes": 135
+        },
+        {
+          "name": "WAAbortError",
+          "variant": "primary",
+          "rawSha256": "57c6295d8ef6d7be4e3ab97ee284fd1e46b35412acef74d73cfb4820f8114bb6",
+          "bytes": 386
+        },
+        {
+          "name": "WABatcher",
+          "variant": "primary",
+          "rawSha256": "4b1efe4504f166724e489d76cc5e867d2f0f4b779e5e325bc9bc66ac05399586",
+          "bytes": 1351
+        },
+        {
+          "name": "WAConcurrentPriorityPromiseQueue",
+          "variant": "primary",
+          "rawSha256": "181f27f4d41e0b8fecbd259d1b0d08ceb8e5864deed3dda609e77cc0a0542f69",
+          "bytes": 2127
+        },
+        {
+          "name": "WACustomError",
+          "variant": "primary",
+          "rawSha256": "14681a84ec4a6aa216e815d6ae20a51b3758a17eface443b2bb3a2b0a98b8007",
+          "bytes": 1067
+        },
+        {
+          "name": "WADanglingQueue",
+          "variant": "primary",
+          "rawSha256": "5785c1737181a94e09a61f51f317a2a4298f10e808eac0cb650d2d2507ce9334",
+          "bytes": 781
+        },
+        {
+          "name": "WAHex",
+          "variant": "primary",
+          "rawSha256": "de6998dd66231e1c5f8b9a92804f2eec83cb16b1ec50ce09345b45ad0b00efc9",
+          "bytes": 2148
+        },
+        {
+          "name": "WAInOrderPromiseQueue",
+          "variant": "primary",
+          "rawSha256": "8e5665d56bfcd9d34b5ebb5c7e40b262b92a93e095e5720702706726bb83884f",
+          "bytes": 706
+        },
+        {
+          "name": "WALock",
+          "variant": "primary",
+          "rawSha256": "d1b213e374e652be8ae3bc5249116933d803932a8a75f8d93b46a7cad6a4d62a",
+          "bytes": 693
+        },
+        {
+          "name": "WALockMap",
+          "variant": "primary",
+          "rawSha256": "12ec0c098b78b8d8f4a167fd561c8ac81996a3f59ccd3028abaa2a6447f674b0",
+          "bytes": 217
+        },
+        {
+          "name": "WALogger",
+          "variant": "primary",
+          "rawSha256": "618329aa38be2e70081c28fa8fa1d5909ca84c7e9ce0347998780e50a33e84e2",
+          "bytes": 910
+        },
+        {
+          "name": "WALoggerUtils",
+          "variant": "primary",
+          "rawSha256": "ee08bc6b954c7fcee8a7e2356984b73502c54d35ffaff1a348869eabda967fc8",
+          "bytes": 911
+        },
+        {
+          "name": "WAPersistedQueue",
+          "variant": "primary",
+          "rawSha256": "ce22e9708531a517a381fe65d129219a9ad34e08678edbe84d28fc1a1357578a",
+          "bytes": 1131
+        },
+        {
+          "name": "WAPersistedQueueCache",
+          "variant": "primary",
+          "rawSha256": "e355e0fd443e95ec04a62bd099c06eab221418cf2499b7abd015db4d61b3045c",
+          "bytes": 1004
+        },
+        {
+          "name": "WAPriorityQueue",
+          "variant": "primary",
+          "rawSha256": "8e92cf9caa2ca3f70264198cfa56df3ffbe9fe8e2af0df2ac76f1f8783ed46c4",
+          "bytes": 1144
+        },
+        {
+          "name": "WAPromiseQueue",
+          "variant": "primary",
+          "rawSha256": "24bf85d9e4335a9924ad622d5a1c2174495ba827fad007c2a8812fffc4453fbb",
+          "bytes": 756
+        },
+        {
+          "name": "WAPromiseRaceAbort",
+          "variant": "primary",
+          "rawSha256": "1ba0b3911c241100707cb766bd3f42d2c5c77d639ff39221e94c89c06ab463e7",
+          "bytes": 485
+        },
+        {
+          "name": "WAPubSub",
+          "variant": "primary",
+          "rawSha256": "975c8ffc6201dd0bf226a35983cd17b878f24784706fe10779adb494332b9617",
+          "bytes": 774
+        },
+        {
+          "name": "WAResolvable",
+          "variant": "primary",
+          "rawSha256": "59fdf64666c93e2c0a8043c2a3de9eb4c292b286545c34f75f5abe83b4777579",
+          "bytes": 466
+        },
+        {
+          "name": "WAShiftTimer",
+          "variant": "primary",
+          "rawSha256": "43aac9f3539374e0e4d90a15c02dbdcdf1ee9899da7c8a34d7fb55491dde897d",
+          "bytes": 2013
+        },
+        {
+          "name": "WATagsLogger",
+          "variant": "primary",
+          "rawSha256": "bf922bed57f3274bd89a9c987a8e5c723ad4af6c82df6da8a82b27a15a39c292",
+          "bytes": 4347
+        },
+        {
+          "name": "WAWebRunInBatches",
+          "variant": "primary",
+          "rawSha256": "a67104988f5e694a1ff504634ddd1ef2a237b4c5fb3effba8dc4fd6d83b98c4c",
+          "bytes": 377
+        }
+      ],
+      "missingModule": "cr:6640",
+      "dataAdmission": "first-party ServerJS cr:6640 null tuple admitted for revision 1052834804 by the existing Sentinel first-party data admission; never a provider stub",
+      "bootstrap": {
+        "kind": "source-exact Babel helper IIFE",
+        "parentSha256": "83ef176e68464d45f60a63fddaa2e753035ceae3b8a17f6bbe380fceac076356",
+        "programSha256": "d87819406e3accc642307f2a1da84ff09c7541b6ee5724b1e66d86e1e77ee606",
+        "start": 18932,
+        "end": 22761
+      },
+      "babelHelperUsers": [
+        "WAAbortError",
+        "WAConcurrentPriorityPromiseQueue",
+        "WACustomError",
+        "WADanglingQueue",
+        "WALock",
+        "WAPersistedQueueCache",
+        "WATagsLogger",
+        "fb-error"
+      ]
+    },
+    "currentDrift": {
+      "revision": "whatsapp-1054085650",
+      "primaryRawUnchanged": 31,
+      "primaryRawChanged": ["Promise", "WADanglingQueue", "WAWebRunInBatches"],
+      "historicalBytesShippedAsAlternative": {
+        "WADanglingQueue": "WADanglingQueue~alt-5785c1737181a94e",
+        "WAWebRunInBatches": "WAWebRunInBatches~alt-a67104988f5e694a"
+      },
+      "reading": "Changed current primaries differ only by async transpilation form (asyncToGenerator versus native async) by source reading; runtime variant selection is unknown. Current Promise depends on unadmitted cr:6640 data, so current execution remains blocked except Promise-free closures (WAPriorityQueue, WAShiftTimer).",
+      "otherVariantsNotSelected": [
+        "WAConcurrentPriorityPromiseQueue~alt-bb3e117b3370b0f2",
+        "WAPersistedQueueCache~alt-54964b500cb07ea6"
+      ]
+    }
+  },
+  "gates": {
+    "analyzer": {
+      "version": 5,
+      "sourceSha256": "227dc637e157fb8708c4f58e3c7fd821d78fdff3fc3ad7ec48ff6b5818e54f82"
+    },
+    "roots": [
+      "PromiseQueue",
+      "WAPromiseQueue",
+      "WAInOrderPromiseQueue",
+      "WAPriorityQueue",
+      "WAConcurrentPriorityPromiseQueue",
+      "WALockMap",
+      "WABatcher",
+      "WAPersistedQueueCache",
+      "WAPersistedQueue",
+      "WADanglingQueue",
+      "WAShiftTimer",
+      "WAWebRunInBatches",
+      "@bootstrap/original-babelHelpers"
+    ],
+    "modules": 35,
+    "recognizedGateReads": 0,
+    "unresolved": [
+      {
+        "code": "dynamic-code-or-import",
+        "module": "@bootstrap/original-babelHelpers",
+        "line": 1,
+        "column": 2285
+      },
+      {
+        "code": "dynamic-code-or-import",
+        "module": "@bootstrap/original-babelHelpers",
+        "line": 1,
+        "column": 2553
+      },
+      {
+        "code": "missing-module",
+        "module": "cr:6640"
+      }
+    ],
+    "scope": "module-closure-superset over every selected dependency; caller reachability and semantic proof not established",
+    "finiteAssignments": {
+      "cardinality": 1,
+      "assignment": "empty product: no ABProp/gkx/knob/experiment read discovered in the selected closure",
+      "exhaustive": "within analyzer v5 supported syntax only"
+    },
+    "environmentBranches": [
+      {
+        "module": "WAShiftTimer",
+        "branch": "onOrBeforeRepaint requestAnimationFrame",
+        "status": "excluded: browser-only global absent in the native Bun sandbox"
+      },
+      {
+        "module": "WATagsLogger",
+        "branch": "uninitialized logger fallback",
+        "status": "exercised implicitly on WARN/ERROR paths; log side effects are not asserted"
+      },
+      {
+        "module": "PromiseQueue/WABatcher/WAShiftTimer/WAConcurrentPriorityPromiseQueue",
+        "branch": "real native setTimeout",
+        "status": "real timers; no fake clock"
+      }
+    ],
+    "callerContextNotCovered": [
+      "WAWebDownloadManager (group queue)",
+      "WACryptoLibrary (lock map)",
+      "WAWebMessageReceiptBatcher (batcher)",
+      "WAWebPersistedQueues registry and IndexedDB PersistedQueueApi",
+      "WAWebSyncdWamAppState (shift timer)"
+    ],
+    "lifetimeTransitions": "Per-process module singleton (WADanglingQueue) and restart are separate invocations; worker/service-worker propagation is outside this suite."
+  },
+  "inputDomains": {
+    "seeds": [1364542805, 1262836037, 1229868882, 1212498256, 1196576597, 1280262987],
+    "generator": "uint32 state, multiplier 1664525, increment 1013904223; draws use the high 32-bit fraction.",
+    "flush": "After every step the adapter awaits 8 zero-delay macrotask turns before snapshotting.",
+    "timing": "wait steps use real native timers; every timing case keeps at least 90ms between a timer expiry and the snapshot that distinguishes it.",
+    "serial": {
+      "tasksPerSequence": [3, 8],
+      "bodies": ["deferred", "return", "throw"],
+      "values": ["string", "integer", "null", "absent", "boolean", "empty-string", "zero"],
+      "keys": ["x", "y", "z"],
+      "generatedSequences": {
+        "serial": 40,
+        "keyed": 40
+      }
+    },
+    "releaseTimeoutMs": {
+      "selected": [-1, 0, 150, 400],
+      "unbounded": "other non-negative timeouts and sub-90ms margins are unqualified"
+    },
+    "inOrderReasons": ["absent", "null", "number", "string", "error"],
+    "heap": {
+      "priorities": "finite numbers incl. negative, fractional, 0, +/-1e9; generated ranges 4096 and 5 (tie-heavy)",
+      "excluded": ["NaN", "Infinity", "-0"],
+      "largest": 128
+    },
+    "group": {
+      "maxConcurrency": [0, 3],
+      "groupLimits": [0, 2, 5, "absent"],
+      "delayMs": [0, 200],
+      "priorities": "distinct integers (heap tie order is unspecified)"
+    },
+    "lock": {
+      "keys": "subsets of {a,b,c}, empty list, duplicates",
+      "timeoutMs": [-1, 150]
+    },
+    "batcher": {
+      "delayMs": [100, 150, 300, 5000],
+      "maxSize": [null, 1, 2],
+      "behaviors": ["map", "short", "indexed", "throw", "reject", "missing"]
+    },
+    "persisted": {
+      "cacheSize": [null, "absent", 0, 1, 2],
+      "maxDelay": ["absent", -1, 0, 100, 300],
+      "backendReplies": ["value", "reject", "deferred", "default-undefined"],
+      "storage": "scripted synthetic backend only"
+    },
+    "shiftTimer": {
+      "delays": [-5, -1, "NaN", 100, 150, 300, 305, 400, 500, 600, 1000],
+      "excluded": ["Infinity (runtime timer overflow differs by host)", "onOrBeforeRepaint"]
+    },
+    "runInBatches": {
+      "counts": [0, 1, 3, 5, 6, 8, 10, 12, 1000, 1001, 2500],
+      "batchSize": ["default", 2, 3, 4, 10],
+      "excluded": ["batchSize <= 0 or NaN (non-terminating loop)"]
+    }
+  },
+  "mapping": "Language-neutral operations. Original WhatsApp binds the cited modules through admitted native Bun Metro execution; Baileys binds only wa.queue.serial@1 (makeMutex) and wa.queue.keyed-serial@1 (makeKeyedMutex). Other libraries report binding-unavailable until they map real APIs.",
+  "controls": "Authored reference ports must pass all cells; fifteen authored mutations must each fail at least one assertion; a missing port must be binding-unavailable.",
+  "gaps": [
+    "No genuine browser IndexedDB, CacheStorage, service-worker, Worker or SharedWorker execution; storage backends are scripted synthetic replies.",
+    "Current revision whatsapp-1054085650 execution is blocked by unadmitted cr:6640 data for Promise-dependent closures; WAPriorityQueue and WAShiftTimer are Promise-free candidates pending a current raw-source context.",
+    "WAWebRecoverableQueue (offline retry/drain), WAWebPersistedQueues registry, WormPersistedQueue, TaskScheduler, WAConcurrentPreemptiveJobQueue, WAOneQueue and IndexedDB schema/migration modules remain unauthored backlog.",
+    "Caller contexts (download manager, crypto library locks, receipt batcher, syncd WAM timer) are not exercised.",
+    "Real-time timing cases rely on native timer expiry ordering with at least 90ms margins; arbitrary schedules and clock skew are not covered.",
+    "Variant alternatives are not executed; historical primaries correspond to some current alternatives by raw-hash prefix only.",
+    "No formal proof, statement/branch coverage or whole-library compliance claim."
+  ]
+}

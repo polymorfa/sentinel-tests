@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.app-state-authenticated-store-fault-v4",
+  "version": 1,
+  "title": "Authenticated unit store-fault conservation and cold-state recovery",
+  "contractFile": "contracts/appstate-store-fault-v4.contract.ts",
+  "contractFactory": "authenticatedStoreFaultV4Suite",
+  "contractSha256": "8df55406dbc720b171c6bd20caa7e694388b7ac3aa4ee93c973ad64f3b8870da",
+  "operations": ["wa.app-state.authenticated-store-fault@4"],
+  "cases": 12,
+  "inputDomains": {
+    "unitKinds": ["snapshot", "patch"],
+    "recordOrders": [
+      [0, 1],
+      [1, 0]
+    ],
+    "selectedPersistentRows": 2,
+    "selectedMACKeys": 2,
+    "versions": ["0", "1", "2"],
+    "faultSelectors": [
+      "none",
+      "second-chat-setting-write-once@1",
+      "second-mutation-mac-store-write-once@1"
+    ],
+    "faultOrdinal": 2,
+    "retainedSeed": "0x53454e34"
+  },
+  "propertyScope": "Explicit strongerfailed-unit-discardobligation: no partial selected persistentstate or successhandoff after one underlyingstorefailure, then explicitvalidretry; actualcallstatus retained. Not a publishedprotocol/securitypromise.",
+  "executionEvidenceIncluded": false,
+  "serverAcceptance": false,
+  "formalProof": false,
+  "statementCoverage": null,
+  "branchCoverage": null,
+  "privacy": "Generic synthetic inputs and independentexpectations only. No vendor/privatepins/results in publiccandidate.",
+  "gaps": [
+    "No native execution or storeprovider qualification included.",
+    "Unknown/provider/bootstrap/storagefaults beforefaultreached areinfrastructure,neverrejectionproof.",
+    "Otherstores/actions/collections/concurrency/wholebatch/commitoutcomes and retry-policychanges remainopen."
+  ],
+  "file": "tests/appstate-store-fault-v4.test.ts",
+  "testIds": [
+    "wa.app-state.store-fault/snapshot/order-01/none@4",
+    "wa.app-state.store-fault/snapshot/order-01/second-chat-setting-write-once@1@4",
+    "wa.app-state.store-fault/snapshot/order-01/second-mutation-mac-store-write-once@1@4",
+    "wa.app-state.store-fault/snapshot/order-10/none@4",
+    "wa.app-state.store-fault/snapshot/order-10/second-chat-setting-write-once@1@4",
+    "wa.app-state.store-fault/snapshot/order-10/second-mutation-mac-store-write-once@1@4",
+    "wa.app-state.store-fault/patch/order-01/none@4",
+    "wa.app-state.store-fault/patch/order-01/second-chat-setting-write-once@1@4",
+    "wa.app-state.store-fault/patch/order-01/second-mutation-mac-store-write-once@1@4",
+    "wa.app-state.store-fault/patch/order-10/none@4",
+    "wa.app-state.store-fault/patch/order-10/second-chat-setting-write-once@1@4",
+    "wa.app-state.store-fault/patch/order-10/second-mutation-mac-store-write-once@1@4"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.signal.client-identity-failure-state",
+  "version": 2,
+  "title": "Client identity failure state and coherent recovery",
+  "file": "tests/critical-signal-client.test.ts",
+  "contractFile": "contracts/critical-signal-client-contract.ts",
+  "contractSha256": "3afaee7a0d595de76a3823c75d0447d119f1a5ac9ee283abd63358ae3c0669c9",
+  "operations": ["wa.signal.client-identity-failure-state@1"],
+  "testIds": [
+    "wa.signal.client-identity-failure-state/autotrust-false/published-old-continuation@1",
+    "wa.signal.client-identity-failure-state/autotrust-false/same-identity-mac-warm-recovery@1",
+    "wa.signal.client-identity-failure-state/autotrust-false/same-identity-mac-cold-recovery@1",
+    "wa.signal.client-identity-failure-state/autotrust-false/changed-identity-auth-warm-recovery@1",
+    "wa.signal.client-identity-failure-state/autotrust-false/changed-identity-auth-cold-recovery@1",
+    "wa.signal.client-identity-failure-state/autotrust-false/malformed-identity-type-cold-recovery@1",
+    "wa.signal.client-identity-failure-state/autotrust-false/empty-prekey-cold-recovery@1",
+    "wa.signal.client-identity-failure-state/autotrust-false/prefix32-prekey-cold-recovery@1",
+    "wa.signal.client-identity-failure-state/autotrust-true/published-old-continuation@1",
+    "wa.signal.client-identity-failure-state/autotrust-true/same-identity-mac-warm-recovery@1",
+    "wa.signal.client-identity-failure-state/autotrust-true/same-identity-mac-cold-recovery@1",
+    "wa.signal.client-identity-failure-state/autotrust-true/changed-identity-auth-warm-recovery@1",
+    "wa.signal.client-identity-failure-state/autotrust-true/changed-identity-auth-cold-recovery@1",
+    "wa.signal.client-identity-failure-state/autotrust-true/malformed-identity-type-cold-recovery@1",
+    "wa.signal.client-identity-failure-state/autotrust-true/empty-prekey-cold-recovery@1",
+    "wa.signal.client-identity-failure-state/autotrust-true/prefix32-prekey-cold-recovery@1"
+  ],
+  "properties": [
+    "Genuinely establish the selected published session before failure and compare exact known continuation plaintext.",
+    "Compare selected durable identity/session/prekey rows before and after rejected inputs, including warm continuation and cold reopen/recovery.",
+    "Retain the complete expected/observed trace before raising the first conservation assertion. A failed trace does not verify its other properties."
+  ],
+  "inputDomains": {
+    "scenarioSequences": 8,
+    "autoTrustIdentity": [false, true],
+    "enableDecryptedEventBuffer": false,
+    "paddingVersion": 3,
+    "targetAddressContexts": 1,
+    "selectedProviderModels": "qualified separately per adapter/context; no default model implies raw-domain coverage",
+    "generation": "Deterministic selected published messages and independently composed malformed, identity, MAC and availability variations; finite16 cases, not universal proof."
+  },
+  "observationBoundary": "Actual Client identity retry/decryption method and real persistent identity/session/prekey store. A core SessionCipher alone is a different boundary. Expected status/plaintext/state remains in the TypeScript assertions.",
+  "oracleProvenance": {
+    "publishedMessages": "https://github.com/signalapp/libsignal-protocol-javascript/blob/4fbea5a8f8fa98d71cda2e0a25e222bd14cc07a5/test/testvectors.js",
+    "stateRequirements": "Conservative versioned preservation/recovery requirements for these selected cases; actual caller policies may disagree. This is not a universal identity-trust policy or security proof.",
+    "knownPlaintexts": "Selected published padded plaintexts; synthetic variations and primitive-model qualification require separate evidence."
+  },
+  "vectorLicense": {
+    "licenseFile": "contracts/third-party/signal-test-vectors.LICENSE",
+    "licenseSha256": "c61f12da7cdad526bdcbed47a4c0a603e60dbbfdaf8b66933cd088e9132c303f",
+    "scope": "Published vector data provenance; no upstream implementation code is bundled."
+  },
+  "gaps": [
+    "Unavailable implementation/provider/store/caller bindings remain visible gaps. A registered operation is not an executed or qualified capability.",
+    "Full scenario/dependency AST gate inventory, raw configuration and provider domains, buffer=true, complete asynchronous event ordering, outer inbound handling, current server acceptance and universal security remain unqualified.",
+    "Only selected legacy version3 messages, one target address context and two typed identity-trust Boolean inputs are specified."
+  ]
+}

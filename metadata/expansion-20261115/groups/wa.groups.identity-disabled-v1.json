@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.groups.identity-disabled-v1",
+  "version": 1,
+  "file": "tests/expansion-20261115-groups.test.ts",
+  "contractFile": "contracts/expansion-20261115/groups/groups.contract.ts",
+  "contractSha256": "d853d539da55e8399105cb4cedb59c0ba1a3b1a6b03740020ca08c35809e8cdc",
+  "operations": ["wa.groups.mutation-identity@1"],
+  "testIds": [
+    "wa.groups.identity/0-0-missing-pn-null@1",
+    "wa.groups.identity/0-0-missing-pn-empty@1",
+    "wa.groups.identity/0-0-missing-pn-name@1",
+    "wa.groups.identity/0-0-pn-null@1",
+    "wa.groups.identity/0-0-pn-empty@1",
+    "wa.groups.identity/0-0-pn-name@1",
+    "wa.groups.identity/0-1-missing-pn-null@1",
+    "wa.groups.identity/0-1-missing-pn-empty@1",
+    "wa.groups.identity/0-1-missing-pn-name@1",
+    "wa.groups.identity/0-1-pn-null@1",
+    "wa.groups.identity/0-1-pn-empty@1",
+    "wa.groups.identity/0-1-pn-name@1"
+  ],
+  "qualification": "authored-contract-pending-original-and-library-execution",
+  "sourceRevision": "whatsapp-1054085650",
+  "gateInventory": {
+    "analyzerVersion": 5,
+    "status": "work-budget-and-provider-blocked",
+    "complete": false,
+    "originalDomains": "unknown",
+    "runtimeTrace": "not-executed"
+  },
+  "uniqueAuthoredCases": 12,
+  "invocations": 12,
+  "contextRepetitions": 0
+}

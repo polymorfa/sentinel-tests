@@ -1,0 +1,1224 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.wam.core-buffer-v1",
+  "version": 1,
+  "title": "WAM core buffer: headers, guards, int64/float/string paths, last-field flags, commit time and lifecycle",
+  "file": "tests/expansion-20261115-wam.test.ts",
+  "contractFile": "contracts/expansion-20261115/wam/wam-wire.contract.ts",
+  "contractSha256": "95bfaa36a355ea12cf0f04bcd4da43f2cc63fc4d9eee88c2e79d6dea64e152f5",
+  "factory": "wamCoreBufferSuite({contractTest,bytes})",
+  "operations": ["wa.wam.core-buffer.write@1"],
+  "testIds": [
+    "wa.wam.core-buffer-v1/wire-grammar/header-regular-stream-0@1",
+    "wa.wam.core-buffer-v1/wire-grammar/header-regular-stream-1@1",
+    "wa.wam.core-buffer-v1/wire-grammar/header-regular-stream-255@1",
+    "wa.wam.core-buffer-v1/wire-grammar/header-realtime-stream-0@1",
+    "wa.wam.core-buffer-v1/wire-grammar/header-realtime-stream-1@1",
+    "wa.wam.core-buffer-v1/wire-grammar/header-realtime-stream-255@1",
+    "wa.wam.core-buffer-v1/source-characterization/header-private-stream-0@1",
+    "wa.wam.core-buffer-v1/source-characterization/header-private-stream-1@1",
+    "wa.wam.core-buffer-v1/source-characterization/header-private-stream-255@1",
+    "wa.wam.core-buffer-v1/source-characterization/header-uppercase-stream-0@1",
+    "wa.wam.core-buffer-v1/source-characterization/header-uppercase-stream-1@1",
+    "wa.wam.core-buffer-v1/source-characterization/header-uppercase-stream-255@1",
+    "wa.wam.core-buffer-v1/source-characterization/header-undefined-stream-0@1",
+    "wa.wam.core-buffer-v1/source-characterization/header-undefined-stream-1@1",
+    "wa.wam.core-buffer-v1/source-characterization/header-undefined-stream-255@1",
+    "wa.wam.core-buffer-v1/source-characterization/header-guard-stream-256@1",
+    "wa.wam.core-buffer-v1/source-characterization/header-guard-stream-minus-1@1",
+    "wa.wam.core-buffer-v1/source-characterization/header-guard-stream-fraction@1",
+    "wa.wam.core-buffer-v1/source-characterization/header-guard-stream-string@1",
+    "wa.wam.core-buffer-v1/source-characterization/header-guard-stream-nan@1",
+    "wa.wam.core-buffer-v1/source-characterization/header-guard-sequence-65536@1",
+    "wa.wam.core-buffer-v1/source-characterization/header-guard-sequence-minus-1@1",
+    "wa.wam.core-buffer-v1/source-characterization/header-guard-sequence-fraction@1",
+    "wa.wam.core-buffer-v1/source-characterization/header-guard-sequence-string@1",
+    "wa.wam.core-buffer-v1/source-characterization/header-guard-sequence-undefined@1",
+    "wa.wam.core-buffer-v1/source-characterization/global-int64-0@1",
+    "wa.wam.core-buffer-v1/source-characterization/global-int64-1@1",
+    "wa.wam.core-buffer-v1/source-characterization/global-int64-2@1",
+    "wa.wam.core-buffer-v1/source-characterization/global-int64-3@1",
+    "wa.wam.core-buffer-v1/source-characterization/global-int64-4@1",
+    "wa.wam.core-buffer-v1/source-characterization/global-int64-decimal-0@1",
+    "wa.wam.core-buffer-v1/source-characterization/global-int64-decimal-1@1",
+    "wa.wam.core-buffer-v1/source-characterization/global-int64-decimal-2@1",
+    "wa.wam.core-buffer-v1/source-characterization/global-int64-decimal-3@1",
+    "wa.wam.core-buffer-v1/source-characterization/global-int64-decimal-4@1",
+    "wa.wam.core-buffer-v1/source-characterization/global-int64-decimal-5@1",
+    "wa.wam.core-buffer-v1/source-characterization/global-fraction-width-0@1",
+    "wa.wam.core-buffer-v1/source-characterization/global-fraction-width-1@1",
+    "wa.wam.core-buffer-v1/source-characterization/global-fraction-width-2@1",
+    "wa.wam.core-buffer-v1/source-characterization/global-fraction-width-3@1",
+    "wa.wam.core-buffer-v1/source-characterization/global-fraction-width-4@1",
+    "wa.wam.core-buffer-v1/source-characterization/global-special--0@1",
+    "wa.wam.core-buffer-v1/source-characterization/global-special-nan@1",
+    "wa.wam.core-buffer-v1/source-characterization/global-special-infinity@1",
+    "wa.wam.core-buffer-v1/source-characterization/global-special--infinity@1",
+    "wa.wam.core-buffer-v1/source-characterization/global-true@1",
+    "wa.wam.core-buffer-v1/source-characterization/global-false@1",
+    "wa.wam.core-buffer-v1/wire-grammar/global-null@1",
+    "wa.wam.core-buffer-v1/source-characterization/global-undefined@1",
+    "wa.wam.core-buffer-v1/source-characterization/global-object@1",
+    "wa.wam.core-buffer-v1/wire-grammar/global-string-two-byte-256@1",
+    "wa.wam.core-buffer-v1/source-characterization/global-string-lone-high@1",
+    "wa.wam.core-buffer-v1/wire-grammar/field-int-0@1",
+    "wa.wam.core-buffer-v1/wire-grammar/field-int-1@1",
+    "wa.wam.core-buffer-v1/wire-grammar/field-int-minus-129@1",
+    "wa.wam.core-buffer-v1/wire-grammar/field-int-70000@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-int-3e9@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-int-half@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-int-nan@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-int-true@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-int-false@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-int-empty@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-int-digit-string@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-int-word@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-int-e-acute@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-bool-0@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-bool-1@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-bool-minus-129@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-bool-70000@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-bool-3e9@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-bool-half@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-bool-nan@1",
+    "wa.wam.core-buffer-v1/wire-grammar/field-bool-true@1",
+    "wa.wam.core-buffer-v1/wire-grammar/field-bool-false@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-bool-empty@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-bool-digit-string@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-bool-word@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-bool-e-acute@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-string-0@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-string-1@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-string-minus-129@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-string-70000@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-string-3e9@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-string-half@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-string-nan@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-string-true@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-string-false@1",
+    "wa.wam.core-buffer-v1/wire-grammar/field-string-empty@1",
+    "wa.wam.core-buffer-v1/wire-grammar/field-string-digit-string@1",
+    "wa.wam.core-buffer-v1/wire-grammar/field-string-word@1",
+    "wa.wam.core-buffer-v1/wire-grammar/field-string-e-acute@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-float-0@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-float-1@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-float-minus-129@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-float-70000@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-float-3e9@1",
+    "wa.wam.core-buffer-v1/wire-grammar/field-float-half@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-float-nan@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-float-true@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-float-false@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-float-empty@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-float-digit-string@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-float-word@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-float-e-acute@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-type-7-0@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-type-7-1@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-type-7-minus-129@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-type-7-70000@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-type-7-3e9@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-type-7-half@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-type-7-nan@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-type-7-true@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-type-7-false@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-type-7-empty@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-type-7-digit-string@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-type-7-word@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-type-7-e-acute@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-type-string-0@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-type-string-1@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-type-string-minus-129@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-type-string-70000@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-type-string-3e9@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-type-string-half@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-type-string-nan@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-type-string-true@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-type-string-false@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-type-string-empty@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-type-string-digit-string@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-type-string-word@1",
+    "wa.wam.core-buffer-v1/source-characterization/field-type-string-e-acute@1",
+    "wa.wam.core-buffer-v1/wire-grammar/null-mask-0000@1",
+    "wa.wam.core-buffer-v1/wire-grammar/null-mask-0001@1",
+    "wa.wam.core-buffer-v1/wire-grammar/null-mask-0010@1",
+    "wa.wam.core-buffer-v1/wire-grammar/null-mask-0011@1",
+    "wa.wam.core-buffer-v1/wire-grammar/null-mask-0100@1",
+    "wa.wam.core-buffer-v1/wire-grammar/null-mask-0101@1",
+    "wa.wam.core-buffer-v1/wire-grammar/null-mask-0110@1",
+    "wa.wam.core-buffer-v1/wire-grammar/null-mask-0111@1",
+    "wa.wam.core-buffer-v1/wire-grammar/null-mask-1000@1",
+    "wa.wam.core-buffer-v1/wire-grammar/null-mask-1001@1",
+    "wa.wam.core-buffer-v1/wire-grammar/null-mask-1010@1",
+    "wa.wam.core-buffer-v1/wire-grammar/null-mask-1011@1",
+    "wa.wam.core-buffer-v1/wire-grammar/null-mask-1100@1",
+    "wa.wam.core-buffer-v1/wire-grammar/null-mask-1101@1",
+    "wa.wam.core-buffer-v1/wire-grammar/null-mask-1110@1",
+    "wa.wam.core-buffer-v1/wire-grammar/null-mask-1111@1",
+    "wa.wam.core-buffer-v1/wire-grammar/commit-time-0@1",
+    "wa.wam.core-buffer-v1/wire-grammar/commit-time-999@1",
+    "wa.wam.core-buffer-v1/wire-grammar/commit-time-1000@1",
+    "wa.wam.core-buffer-v1/wire-grammar/commit-time-1999@1",
+    "wa.wam.core-buffer-v1/source-characterization/commit-time-minus-1@1",
+    "wa.wam.core-buffer-v1/source-characterization/commit-time-minus-1000@1",
+    "wa.wam.core-buffer-v1/source-characterization/commit-time-minus-1001@1",
+    "wa.wam.core-buffer-v1/wire-grammar/commit-time-epoch-ms@1",
+    "wa.wam.core-buffer-v1/source-characterization/commit-time-fraction@1",
+    "wa.wam.core-buffer-v1/source-characterization/commit-time-nan@1",
+    "wa.wam.core-buffer-v1/source-characterization/commit-time-string-5000@1",
+    "wa.wam.core-buffer-v1/source-characterization/commit-time-infinity@1",
+    "wa.wam.core-buffer-v1/source-characterization/lifecycle-fresh@1",
+    "wa.wam.core-buffer-v1/source-characterization/lifecycle-global-only-has-no-events@1",
+    "wa.wam.core-buffer-v1/source-characterization/lifecycle-event-sets-has-events@1",
+    "wa.wam.core-buffer-v1/source-characterization/lifecycle-finalize-then-write@1",
+    "wa.wam.core-buffer-v1/source-characterization/lifecycle-failed-field-keeps-prefix-then-retry@1",
+    "wa.wam.core-buffer-v1/source-characterization/lifecycle-failed-field-after-success-keeps-has-events@1",
+    "wa.wam.core-buffer-v1/source-characterization/lifecycle-initial-globals-insertion-order@1",
+    "wa.wam.core-buffer-v1/source-characterization/lifecycle-initial-global-object-fails-construction@1",
+    "wa.wam.core-buffer-v1/source-characterization/lifecycle-empty-event-and-weightless@1",
+    "wa.wam.core-buffer-v1/source-characterization/lifecycle-two-events-interleaved-globals@1"
+  ],
+  "caseScopes": [
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/header-regular-stream-0@1",
+      "scope": "wire-grammar",
+      "family": "core-header-product",
+      "probes": 5
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/header-regular-stream-1@1",
+      "scope": "wire-grammar",
+      "family": "core-header-product",
+      "probes": 5
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/header-regular-stream-255@1",
+      "scope": "wire-grammar",
+      "family": "core-header-product",
+      "probes": 5
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/header-realtime-stream-0@1",
+      "scope": "wire-grammar",
+      "family": "core-header-product",
+      "probes": 5
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/header-realtime-stream-1@1",
+      "scope": "wire-grammar",
+      "family": "core-header-product",
+      "probes": 5
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/header-realtime-stream-255@1",
+      "scope": "wire-grammar",
+      "family": "core-header-product",
+      "probes": 5
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/header-private-stream-0@1",
+      "scope": "source-characterization",
+      "family": "core-header-product",
+      "probes": 5
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/header-private-stream-1@1",
+      "scope": "source-characterization",
+      "family": "core-header-product",
+      "probes": 5
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/header-private-stream-255@1",
+      "scope": "source-characterization",
+      "family": "core-header-product",
+      "probes": 5
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/header-uppercase-stream-0@1",
+      "scope": "source-characterization",
+      "family": "core-header-product",
+      "probes": 5
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/header-uppercase-stream-1@1",
+      "scope": "source-characterization",
+      "family": "core-header-product",
+      "probes": 5
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/header-uppercase-stream-255@1",
+      "scope": "source-characterization",
+      "family": "core-header-product",
+      "probes": 5
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/header-undefined-stream-0@1",
+      "scope": "source-characterization",
+      "family": "core-header-product",
+      "probes": 5
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/header-undefined-stream-1@1",
+      "scope": "source-characterization",
+      "family": "core-header-product",
+      "probes": 5
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/header-undefined-stream-255@1",
+      "scope": "source-characterization",
+      "family": "core-header-product",
+      "probes": 5
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/header-guard-stream-256@1",
+      "scope": "source-characterization",
+      "family": "core-header-guard",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/header-guard-stream-minus-1@1",
+      "scope": "source-characterization",
+      "family": "core-header-guard",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/header-guard-stream-fraction@1",
+      "scope": "source-characterization",
+      "family": "core-header-guard",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/header-guard-stream-string@1",
+      "scope": "source-characterization",
+      "family": "core-header-guard",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/header-guard-stream-nan@1",
+      "scope": "source-characterization",
+      "family": "core-header-guard",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/header-guard-sequence-65536@1",
+      "scope": "source-characterization",
+      "family": "core-header-guard",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/header-guard-sequence-minus-1@1",
+      "scope": "source-characterization",
+      "family": "core-header-guard",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/header-guard-sequence-fraction@1",
+      "scope": "source-characterization",
+      "family": "core-header-guard",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/header-guard-sequence-string@1",
+      "scope": "source-characterization",
+      "family": "core-header-guard",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/header-guard-sequence-undefined@1",
+      "scope": "source-characterization",
+      "family": "core-header-guard",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/global-int64-0@1",
+      "scope": "source-characterization",
+      "family": "core-global-value-class",
+      "probes": 4
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/global-int64-1@1",
+      "scope": "source-characterization",
+      "family": "core-global-value-class",
+      "probes": 4
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/global-int64-2@1",
+      "scope": "source-characterization",
+      "family": "core-global-value-class",
+      "probes": 4
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/global-int64-3@1",
+      "scope": "source-characterization",
+      "family": "core-global-value-class",
+      "probes": 4
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/global-int64-4@1",
+      "scope": "source-characterization",
+      "family": "core-global-value-class",
+      "probes": 4
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/global-int64-decimal-0@1",
+      "scope": "source-characterization",
+      "family": "core-global-value-class",
+      "probes": 4
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/global-int64-decimal-1@1",
+      "scope": "source-characterization",
+      "family": "core-global-value-class",
+      "probes": 4
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/global-int64-decimal-2@1",
+      "scope": "source-characterization",
+      "family": "core-global-value-class",
+      "probes": 4
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/global-int64-decimal-3@1",
+      "scope": "source-characterization",
+      "family": "core-global-value-class",
+      "probes": 4
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/global-int64-decimal-4@1",
+      "scope": "source-characterization",
+      "family": "core-global-value-class",
+      "probes": 4
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/global-int64-decimal-5@1",
+      "scope": "source-characterization",
+      "family": "core-global-value-class",
+      "probes": 4
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/global-fraction-width-0@1",
+      "scope": "source-characterization",
+      "family": "core-global-value-class",
+      "probes": 4
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/global-fraction-width-1@1",
+      "scope": "source-characterization",
+      "family": "core-global-value-class",
+      "probes": 4
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/global-fraction-width-2@1",
+      "scope": "source-characterization",
+      "family": "core-global-value-class",
+      "probes": 4
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/global-fraction-width-3@1",
+      "scope": "source-characterization",
+      "family": "core-global-value-class",
+      "probes": 4
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/global-fraction-width-4@1",
+      "scope": "source-characterization",
+      "family": "core-global-value-class",
+      "probes": 4
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/global-special--0@1",
+      "scope": "source-characterization",
+      "family": "core-global-value-class",
+      "probes": 4
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/global-special-nan@1",
+      "scope": "source-characterization",
+      "family": "core-global-value-class",
+      "probes": 4
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/global-special-infinity@1",
+      "scope": "source-characterization",
+      "family": "core-global-value-class",
+      "probes": 4
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/global-special--infinity@1",
+      "scope": "source-characterization",
+      "family": "core-global-value-class",
+      "probes": 4
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/global-true@1",
+      "scope": "source-characterization",
+      "family": "core-global-value-class",
+      "probes": 4
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/global-false@1",
+      "scope": "source-characterization",
+      "family": "core-global-value-class",
+      "probes": 4
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/global-null@1",
+      "scope": "wire-grammar",
+      "family": "core-global-value-class",
+      "probes": 4
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/global-undefined@1",
+      "scope": "source-characterization",
+      "family": "core-global-value-class",
+      "probes": 4
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/global-object@1",
+      "scope": "source-characterization",
+      "family": "core-global-value-class",
+      "probes": 4
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/global-string-two-byte-256@1",
+      "scope": "wire-grammar",
+      "family": "core-global-value-class",
+      "probes": 4
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/global-string-lone-high@1",
+      "scope": "source-characterization",
+      "family": "core-global-value-class",
+      "probes": 4
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/field-int-0@1",
+      "scope": "wire-grammar",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/field-int-1@1",
+      "scope": "wire-grammar",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/field-int-minus-129@1",
+      "scope": "wire-grammar",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/field-int-70000@1",
+      "scope": "wire-grammar",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-int-3e9@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-int-half@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-int-nan@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-int-true@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-int-false@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-int-empty@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-int-digit-string@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-int-word@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-int-e-acute@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-bool-0@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-bool-1@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-bool-minus-129@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-bool-70000@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-bool-3e9@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-bool-half@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-bool-nan@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/field-bool-true@1",
+      "scope": "wire-grammar",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/field-bool-false@1",
+      "scope": "wire-grammar",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-bool-empty@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-bool-digit-string@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-bool-word@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-bool-e-acute@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-string-0@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-string-1@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-string-minus-129@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-string-70000@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-string-3e9@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-string-half@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-string-nan@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-string-true@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-string-false@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/field-string-empty@1",
+      "scope": "wire-grammar",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/field-string-digit-string@1",
+      "scope": "wire-grammar",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/field-string-word@1",
+      "scope": "wire-grammar",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/field-string-e-acute@1",
+      "scope": "wire-grammar",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-float-0@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-float-1@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-float-minus-129@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-float-70000@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-float-3e9@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/field-float-half@1",
+      "scope": "wire-grammar",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-float-nan@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-float-true@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-float-false@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-float-empty@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-float-digit-string@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-float-word@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-float-e-acute@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-type-7-0@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-type-7-1@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-type-7-minus-129@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-type-7-70000@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-type-7-3e9@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-type-7-half@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-type-7-nan@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-type-7-true@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-type-7-false@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-type-7-empty@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-type-7-digit-string@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-type-7-word@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-type-7-e-acute@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-type-string-0@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-type-string-1@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-type-string-minus-129@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-type-string-70000@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-type-string-3e9@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-type-string-half@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-type-string-nan@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-type-string-true@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-type-string-false@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-type-string-empty@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-type-string-digit-string@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-type-string-word@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/field-type-string-e-acute@1",
+      "scope": "source-characterization",
+      "family": "core-field-type-product",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/null-mask-0000@1",
+      "scope": "wire-grammar",
+      "family": "core-last-field-null-mask",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/null-mask-0001@1",
+      "scope": "wire-grammar",
+      "family": "core-last-field-null-mask",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/null-mask-0010@1",
+      "scope": "wire-grammar",
+      "family": "core-last-field-null-mask",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/null-mask-0011@1",
+      "scope": "wire-grammar",
+      "family": "core-last-field-null-mask",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/null-mask-0100@1",
+      "scope": "wire-grammar",
+      "family": "core-last-field-null-mask",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/null-mask-0101@1",
+      "scope": "wire-grammar",
+      "family": "core-last-field-null-mask",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/null-mask-0110@1",
+      "scope": "wire-grammar",
+      "family": "core-last-field-null-mask",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/null-mask-0111@1",
+      "scope": "wire-grammar",
+      "family": "core-last-field-null-mask",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/null-mask-1000@1",
+      "scope": "wire-grammar",
+      "family": "core-last-field-null-mask",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/null-mask-1001@1",
+      "scope": "wire-grammar",
+      "family": "core-last-field-null-mask",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/null-mask-1010@1",
+      "scope": "wire-grammar",
+      "family": "core-last-field-null-mask",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/null-mask-1011@1",
+      "scope": "wire-grammar",
+      "family": "core-last-field-null-mask",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/null-mask-1100@1",
+      "scope": "wire-grammar",
+      "family": "core-last-field-null-mask",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/null-mask-1101@1",
+      "scope": "wire-grammar",
+      "family": "core-last-field-null-mask",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/null-mask-1110@1",
+      "scope": "wire-grammar",
+      "family": "core-last-field-null-mask",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/null-mask-1111@1",
+      "scope": "wire-grammar",
+      "family": "core-last-field-null-mask",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/commit-time-0@1",
+      "scope": "wire-grammar",
+      "family": "core-commit-time",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/commit-time-999@1",
+      "scope": "wire-grammar",
+      "family": "core-commit-time",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/commit-time-1000@1",
+      "scope": "wire-grammar",
+      "family": "core-commit-time",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/commit-time-1999@1",
+      "scope": "wire-grammar",
+      "family": "core-commit-time",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/commit-time-minus-1@1",
+      "scope": "source-characterization",
+      "family": "core-commit-time",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/commit-time-minus-1000@1",
+      "scope": "source-characterization",
+      "family": "core-commit-time",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/commit-time-minus-1001@1",
+      "scope": "source-characterization",
+      "family": "core-commit-time",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/wire-grammar/commit-time-epoch-ms@1",
+      "scope": "wire-grammar",
+      "family": "core-commit-time",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/commit-time-fraction@1",
+      "scope": "source-characterization",
+      "family": "core-commit-time",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/commit-time-nan@1",
+      "scope": "source-characterization",
+      "family": "core-commit-time",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/commit-time-string-5000@1",
+      "scope": "source-characterization",
+      "family": "core-commit-time",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/commit-time-infinity@1",
+      "scope": "source-characterization",
+      "family": "core-commit-time",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/lifecycle-fresh@1",
+      "scope": "source-characterization",
+      "family": "core-lifecycle",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/lifecycle-global-only-has-no-events@1",
+      "scope": "source-characterization",
+      "family": "core-lifecycle",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/lifecycle-event-sets-has-events@1",
+      "scope": "source-characterization",
+      "family": "core-lifecycle",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/lifecycle-finalize-then-write@1",
+      "scope": "source-characterization",
+      "family": "core-lifecycle",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/lifecycle-failed-field-keeps-prefix-then-retry@1",
+      "scope": "source-characterization",
+      "family": "core-lifecycle",
+      "probes": 2
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/lifecycle-failed-field-after-success-keeps-has-events@1",
+      "scope": "source-characterization",
+      "family": "core-lifecycle",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/lifecycle-initial-globals-insertion-order@1",
+      "scope": "source-characterization",
+      "family": "core-lifecycle",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/lifecycle-initial-global-object-fails-construction@1",
+      "scope": "source-characterization",
+      "family": "core-lifecycle",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/lifecycle-empty-event-and-weightless@1",
+      "scope": "source-characterization",
+      "family": "core-lifecycle",
+      "probes": 1
+    },
+    {
+      "testId": "wa.wam.core-buffer-v1/source-characterization/lifecycle-two-events-interleaved-globals@1",
+      "scope": "source-characterization",
+      "family": "core-lifecycle",
+      "probes": 1
+    }
+  ],
+  "inputDomains": {
+    "recordIds": [0, 255, 256, 65535],
+    "largeTextIds": [0, 65535],
+    "largeTextEventFieldIds": [65535],
+    "invalidIds": ["65536", "-1", "1.5", "NaN", "\"5\"", "256.5"],
+    "headerChannels": ["regular", "realtime", "private", "REGULAR", "undefined"],
+    "headerStreamIds": [0, 1, 255],
+    "headerSequences": [0, 1, 255, 256, 65535],
+    "fieldTypes": ["INT=0", "BOOL=1", "STRING=2", "FLOAT=3", "7", "\"INT\""],
+    "nullMaskWidth": 4,
+    "fuzzSeeds": 16,
+    "gkxWeightAssignments": [
+      "26258=false,26259=false",
+      "26258=false,26259=true",
+      "26258=true,26259=false",
+      "26258=true,26259=true"
+    ]
+  },
+  "oracle": {
+    "grammar": "WAM record = flag byte (bits0-1 kind global/event/field, bit2 last/extended, bit3 two-byte id, bits4-7 value type) + id (uint8 or uint16 LE) + payload. Types 0 null,1 zero,2 one,3 int8,4 int16LE,5 int32LE,6 int64LE,7 float64LE,8/9/10 UTF-8 with uint8/uint16LE/uint32LE byte length. Header = \"WAM\", protocol 5, stream id uint8, sequence uint16LE, channel byte.",
+    "numbers": "IEEE-754 binary64 little-endian bytes from DataView and two-complement integers from BigInt arithmetic; no target arithmetic.",
+    "text": "WHATWG UTF-8 encoding of the JavaScript UTF-16 code units, lone surrogates replaced by EF BF BD.",
+    "characterization": "Rows labelled source-characterization encode reviewed WA source decisions (boolean/object writes ignored by the web writer, -0 as the zero record, non-int32 numbers as float64 on the web path and int64 on the core path, WABinary integer guards, partial prefixes before a thrown write, numUtf8Bytes of non-strings). A disagreement is a source change or a library divergence, not a security or server-acceptance claim.",
+    "decoder": "An independent record decoder projects observed and expected bytes for diagnostics; byte equality remains the authoritative assertion."
+  },
+  "gaps": [
+    "No WAM decoder ships in the selected WA web closure; the decoder here is an authored diagnostic, not a target operation.",
+    "WAWebWamLibContext global deltas, sampling weights, private-stats ids, timer omission and WAWebWam rotation (50,000-byte budget) are outside these operations.",
+    "WAWam core manager batching/drop/sink transitions depend on Promise -> cr:6640 at 1054085650 and remain unexecuted here.",
+    "Event weight inputs derived from the E2eMessageSend descriptor under four GKX assignments are synthetic injections; defineEvents gate execution is not part of these operations.",
+    "Arbitrary numbers, strings, ids and write histories are unbounded; listed classes are boundary probes, not exhaustive value coverage.",
+    "Server ingestion, telemetry delivery, browser bootstrap, current primary provider closure and security claims are unqualified."
+  ]
+}

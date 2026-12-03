@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.mex-x.payload-validate",
+  "version": 1,
+  "title": "MEX response payload validation",
+  "file": "tests/expansion-20261115-mex.test.ts",
+  "contractFile": "contracts/expansion-20261115/mex/payload-validate.contract.ts",
+  "contractSha256": "65c42b2a48aedb954edbc834f6fe93f4c2e9abf03dadc538c168d4d1d5cb1ce9",
+  "operations": ["wa.graphql.caller-response@1"],
+  "testIds": [
+    "wa.mex-x.payload-validate/accept-string@1",
+    "wa.mex-x.payload-validate/accept-string-null-word@1",
+    "wa.mex-x.payload-validate/accept-negative@1",
+    "wa.mex-x.payload-validate/accept-fraction@1",
+    "wa.mex-x.payload-validate/accept-true@1",
+    "wa.mex-x.payload-validate/accept-array-of-null@1",
+    "wa.mex-x.payload-validate/accept-array-of-false@1",
+    "wa.mex-x.payload-validate/accept-nested-empty-array@1",
+    "wa.mex-x.payload-validate/accept-null-fields-kept@1",
+    "wa.mex-x.payload-validate/accept-nested-data-null@1",
+    "wa.mex-x.payload-validate/accept-typename-union@1",
+    "wa.mex-x.payload-validate/accept-unicode-keys@1",
+    "wa.mex-x.payload-validate/accept-deep-object@1",
+    "wa.mex-x.payload-validate/accept-wide-array@1",
+    "wa.mex-x.payload-validate/accept-page-info-without-cursor@1",
+    "wa.mex-x.payload-validate/sibling-errors-ignored@1",
+    "wa.mex-x.payload-validate/sibling-extensions-ignored@1",
+    "wa.mex-x.payload-validate/sibling-unknown-member-ignored@1",
+    "wa.mex-x.payload-validate/sibling-empty-errors@1",
+    "wa.mex-x.payload-validate/reject-array-with-data-object@1",
+    "wa.mex-x.payload-validate/reject-array-of-null@1",
+    "wa.mex-x.payload-validate/reject-array-nested@1",
+    "wa.mex-x.payload-validate/reject-array-numbers@1",
+    "wa.mex-x.payload-validate/reject-string@1",
+    "wa.mex-x.payload-validate/reject-empty-string@1",
+    "wa.mex-x.payload-validate/reject-number@1",
+    "wa.mex-x.payload-validate/reject-zero@1",
+    "wa.mex-x.payload-validate/reject-false@1",
+    "wa.mex-x.payload-validate/reject-case-sensitive-key@1",
+    "wa.mex-x.payload-validate/reject-padded-key@1",
+    "wa.mex-x.payload-validate/reject-errors-only@1",
+    "wa.mex-x.payload-validate/reject-null-data-with-errors@1"
+  ],
+  "properties": [
+    "Any non-nullish data member is accepted unchanged, including strings, negatives, fractions, nested nulls, typename unions and deep or wide values.",
+    "Only data is returned; sibling errors, extensions and unknown members neither reject nor leak into the accepted value.",
+    "Arrays reject as array responses regardless of their elements; other responses without a non-nullish data member reject as missing data.",
+    "Member lookup is exact: differently cased or padded keys and primitive responses are missing data."
+  ],
+  "gaps": [
+    "A null response is excluded: the original validator dereferences it before its own rejection, which the admitted observation classifies as infrastructure.",
+    "This operation validates parsed JSON only; transport, JSON text parsing, fatal-error selection and cache publication are separate operations.",
+    "Partial-data semantics of the full caller (errors present with data) are characterized by the response-outcome operation, not here."
+  ],
+  "inputDomains": {
+    "acceptedValues": 15,
+    "siblingMembers": 4,
+    "arrayRejections": 4,
+    "missingRejections": 9
+  },
+  "oracle": "Stated literal outcomes from the response validator rule (data != null accepts; arrays reject before the missing-data rejection). Source characterization of WAWebMexNativeClient at 1052834804 and 1054085650 (both variants); no GraphQL-specification or server oracle.",
+  "waBoundary": "admitted-caller-operations",
+  "caseAccounting": {
+    "tests": 32,
+    "groups": [
+      {
+        "prefix": "accept-",
+        "class": "authored",
+        "tests": 15
+      },
+      {
+        "prefix": "sibling-",
+        "class": "authored",
+        "tests": 4
+      },
+      {
+        "prefix": "reject-",
+        "class": "authored",
+        "tests": 13
+      }
+    ],
+    "authored": 32,
+    "generated": 0,
+    "fieldRepetitions": 0,
+    "contextRepetitions": "separate per executed target; see coverage backlog"
+  },
+  "sourceIdentities": {
+    "characterizedRevisions": ["1052834804", "1054085650"],
+    "staticInventory": {
+      "revision": "1054085650",
+      "sourceForm": "cellar-pretty; raw SHA-256 recorded separately",
+      "roots": ["WAWebMexNativeClient", "WAWap"],
+      "rootRawSha256": {
+        "WAWebMexNativeClient": "0cfe8580e8adbd82c33762c51bae5a93b7a78f9abbc9a64d4bb412bf1c03c16d",
+        "WAWap": "921e49649534d11764f3af5545268b9116f685152a1362d42cb72dc636c49da6"
+      },
+      "closureModules": 101,
+      "missingModules": ["cr:6640", "cr:8712"],
+      "gateKeys": [
+        "gkx:26258:boolean",
+        "gkx:26259:boolean",
+        "gkx:27245:boolean",
+        "gkx:28506:boolean",
+        "gkx:6446:boolean",
+        "gkx:9841:boolean",
+        "knobs:1600:unknown",
+        "knobs:2451:unknown",
+        "knobs:7544:unknown"
+      ],
+      "unresolvedCodes": {
+        "missing-module": 2,
+        "unresolved-bootstrap-provider": 1
+      },
+      "complete": false,
+      "totalAssignments": null,
+      "analyzer": {
+        "version": 5,
+        "sourceSha256": "227dc637e157fb8708c4f58e3c7fd821d78fdff3fc3ad7ec48ff6b5818e54f82"
+      }
+    }
+  },
+  "referenceExecutionClass": "admitted-historical-caller-context-reference-v32-pending-lease",
+  "libraries": {
+    "baileys": {
+      "commit": "81345beb67ca3fb0eb79a2c20cd4ac24da517929",
+      "status": "adapter-authored-execution-pending-lease"
+    },
+    "zapo": {
+      "commit": "bceb268c846763a2cd0b494da830a54aacdc3818",
+      "status": "blocked-missing-generated-mex-module"
+    },
+    "hypermeow": {
+      "commit": "7852ff1c171870a1fe43ce366799a00385572fd9",
+      "status": "adapter-not-authored"
+    },
+    "whatsmeow": {
+      "commit": "2fc844fe169316190810ddc7983ce1ce53b99ab5",
+      "status": "adapter-not-authored"
+    }
+  },
+  "qualification": {
+    "serverAcceptance": false,
+    "wholeClientOrLibraryCompliance": false,
+    "gateDomainClosed": false,
+    "formalProof": false,
+    "controlSubject": "authored-fixture reference model and 20 named mutations"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "file": "tests/expansion-20261115-portability.test.ts",
+  "lane": "expansion-20261115/portability",
+  "profile": "offline-stateless@1",
+  "protocol": "sentinel-subject-v2",
+  "id": "library.portability.value-fidelity-v1",
+  "version": 1,
+  "title": "Portable value fidelity across native adapter codecs",
+  "contractFile": "contracts/expansion-20261115/portability/value-fidelity-v1.contract.ts",
+  "contractSha256": "f6aa7c6a1adc46c579a3ff6711fbb73a26c57bfa6849e03aec7c8f01f7a260bb",
+  "operations": ["portability.value-shape@1"],
+  "testIds": [
+    "library.portability.value-fidelity/scalars-null-boolean@1",
+    "library.portability.value-fidelity/strings-ascii-and-lookalikes@1",
+    "library.portability.value-fidelity/strings-json-escapes@1",
+    "library.portability.value-fidelity/strings-utf8-boundaries@1",
+    "library.portability.value-fidelity/strings-no-normalization@1",
+    "library.portability.value-fidelity/numbers-safe-integers@1",
+    "library.portability.value-fidelity/numbers-binary-fractions@1",
+    "library.portability.value-fidelity/numbers-extremes@1",
+    "library.portability.value-fidelity/float64-tags@1",
+    "library.portability.value-fidelity/int64-boundaries@1",
+    "library.portability.value-fidelity/uint64-boundaries@1",
+    "library.portability.value-fidelity/native-zero-kinds-distinct@1",
+    "library.portability.value-fidelity/bytes-lengths-0-to-32@1",
+    "library.portability.value-fidelity/bytes-every-single-byte@1",
+    "library.portability.value-fidelity/bytes-base64-alphabet-and-padding@1",
+    "library.portability.value-fidelity/bytes-large-payloads@1",
+    "library.portability.value-fidelity/presence-object-fields@1",
+    "library.portability.value-fidelity/presence-nested-absent@1",
+    "library.portability.value-fidelity/objects-utf8-key-order@1",
+    "library.portability.value-fidelity/objects-insertion-order-irrelevant@1",
+    "library.portability.value-fidelity/objects-prototype-like-keys@1",
+    "library.portability.value-fidelity/arrays-mixed-and-empty@1",
+    "library.portability.value-fidelity/arrays-nesting-13@1",
+    "library.portability.value-fidelity/budget-two-70000-byte-values@1",
+    "library.portability.value-fidelity/budget-2500-small-values@1",
+    "library.portability.value-fidelity/generated-seed-9e3779b9-batch-0@1",
+    "library.portability.value-fidelity/generated-seed-9e3779b9-batch-1@1",
+    "library.portability.value-fidelity/generated-seed-9e3779b9-batch-2@1",
+    "library.portability.value-fidelity/generated-seed-9e3779b9-batch-3@1",
+    "library.portability.value-fidelity/generated-seed-9e3779b9-batch-4@1",
+    "library.portability.value-fidelity/generated-seed-9e3779b9-batch-5@1",
+    "library.portability.value-fidelity/generated-seed-9e3779b9-batch-6@1",
+    "library.portability.value-fidelity/generated-seed-9e3779b9-batch-7@1",
+    "library.portability.value-fidelity/generated-seed-9e3779b9-batch-8@1",
+    "library.portability.value-fidelity/generated-seed-9e3779b9-batch-9@1",
+    "library.portability.value-fidelity/generated-seed-9e3779b9-batch-10@1",
+    "library.portability.value-fidelity/generated-seed-9e3779b9-batch-11@1",
+    "library.portability.value-fidelity/generated-seed-9e3779b9-batch-12@1",
+    "library.portability.value-fidelity/generated-seed-9e3779b9-batch-13@1",
+    "library.portability.value-fidelity/generated-seed-9e3779b9-batch-14@1",
+    "library.portability.value-fidelity/generated-seed-9e3779b9-batch-15@1",
+    "library.portability.value-fidelity/session-repeat-stability@1"
+  ],
+  "properties": [
+    "Null, false, zero, empty string, empty bytes, empty array, empty object, absent and missing fields remain distinct after native decoding.",
+    "Tagged bytes decode to the exact native byte sequence, including every single-byte value, base64 alphabet edges and padding classes.",
+    "int64 and uint64 tags reach native 64-bit integers without precision loss at signed, unsigned, 32-bit and 53-bit boundaries.",
+    "Ordinary numbers keep their exact binary64 bits, including subnormal, extreme and non-terminating binary fractions.",
+    "float64 tags keep negative zero and infinities as native IEEE values; NaN keeps its class.",
+    "Strings keep their exact UTF-8 bytes without Unicode normalization, escape loss or line-separator rewriting.",
+    "Object keys are compared by UTF-8 bytes, not UTF-16 code units or insertion order; prototype-like keys stay ordinary data.",
+    "Nesting, protocol budget-edge payloads and a retained deterministic generator round-trip through the native representation.",
+    "Repeated identical invocations within one session return identical shapes."
+  ],
+  "inputDomains": {
+    "fixedCases": 25,
+    "generatedBatches": 16,
+    "generatedValuesPerBatch": 24,
+    "generatorSeed": "0x9e3779b9",
+    "singleByteValues": 256,
+    "bytesLengths": "0..32, 4096, 60000, 2x70000",
+    "int64Boundaries": 16,
+    "uint64Boundaries": 13,
+    "float64Tags": 4,
+    "nestingDepth": 13,
+    "sessionRepeats": 3
+  },
+  "oracleProvenance": {
+    "method": "Runner-side shape oracle over its own input copy: TextEncoder UTF-8, DataView binary64 bits, BigInt two-complement, node:crypto SHA-256, unsigned UTF-8 key order.",
+    "independence": "Adapters compute shapes natively; no target output reaches the oracle."
+  },
+  "sourceContext": {
+    "whatsapp": null,
+    "protocol": "support/conformance/values.ts portable value rules (Subject v2)"
+  },
+  "gateInventory": {
+    "whatsapp": {
+      "status": "not-applicable",
+      "reason": "Adapter value decoding only; no WhatsApp module participates."
+    },
+    "libraries": {
+      "status": "static-review-of-bound-call-path",
+      "note": "Bound library entry points read no feature flags or ABProps; library configuration (for example ZAPO_NATIVE_BACKEND) is recorded per target context. This is not a whole-library inventory."
+    },
+    "totalAssignments": null
+  },
+  "gaps": [
+    "Lone surrogates, duplicate JSON keys and invalid UTF-8 frames are outside this suite; the protocol kit covers rejected frames.",
+    "Shapes describe adapter value decoding only. They do not exercise WhatsApp or library protocol behavior.",
+    "NaN payload bits and signalling NaNs are not portable and are not asserted.",
+    "Finite binary64 values of magnitude 2^53 or more have no Subject v2 representation: plain numbers must be safe when integral and float64 tags admit only nan, infinity, -infinity and -0. This is a protocol gap, not an adapter result.",
+    "Budget-edge inputs follow the reference driver bounds; native adapters may admit more but are not tested beyond them."
+  ],
+  "qualification": "authored-contract-obligations-not-execution-evidence"
+}

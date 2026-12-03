@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "version": 1,
+  "synthetic": true,
+  "roles": ["absent", "member", "admin", "superadmin"],
+  "kinds": [
+    "DEFAULT",
+    "COMMUNITY",
+    "LINKED_SUBGROUP",
+    "LINKED_ANNOUNCEMENT_GROUP",
+    "LINKED_GENERAL_GROUP"
+  ],
+  "authorityFlags": {
+    "restrict": [false, true],
+    "support": [false, true],
+    "suspended": [false, true],
+    "terminated": [false, true]
+  },
+  "typeFields": {
+    "parentGroup": [null, "", "111-222@g.us"],
+    "isParentGroup": [null, false, true],
+    "defaultSubgroup": [null, false, true],
+    "generalSubgroup": [null, false, true]
+  },
+  "usernameGateModel": [false, true],
+  "originalServerDomains": "unknown",
+  "roleWords": {
+    "alphabet": ["member", "admin", "superadmin"],
+    "maxLength": 4,
+    "words": 121
+  },
+  "generated": {
+    "algorithm": "lcg32",
+    "a": 1664525,
+    "c": 1013904223,
+    "seeds": [1, 16],
+    "lengths": [0, 1, 2, 7, 31, 127]
+  },
+  "scope": "finite synthetic input model; excludes unbounded histories, general strings and server authorization"
+}

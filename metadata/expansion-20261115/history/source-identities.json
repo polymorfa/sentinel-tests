@@ -1,0 +1,192 @@
+{
+  "revision": "1054085650",
+  "kind": "captured-source-identities-not-current-rollout",
+  "modules": [
+    {
+      "module": "WAWebHistorySyncUtils",
+      "readableFile": "modules/WAWebHistorySyncUtils.js",
+      "readableSha256": "74d7f52e2112fe7c6391310cfd819eed2aa61c511a0d1ef1ca07327fec78a83e",
+      "rawSha256": "29ce8334a3f8e3e5733b124d81c8910631a55774958ec330232a5fcc15ca91ef",
+      "sourceForm": "pretty",
+      "variants": [],
+      "executionStatus": "not-executed"
+    },
+    {
+      "module": "WAWebParseProtocolHistorySyncNotificationMessageProto",
+      "readableFile": "modules/WAWebParseProtocolHistorySyncNotificationMessageProto.js",
+      "readableSha256": "d7e90cf415c3ffc8a7d1ae5e611fe3397ff658f31f4c442f2873008a173f87b8",
+      "rawSha256": "97beeb61923efd48d8fb54d691e66b3d83b1821b46ddae7c6afbb5e94944242c",
+      "sourceForm": "pretty",
+      "variants": [
+        {
+          "file": "modules/WAWebParseProtocolHistorySyncNotificationMessageProto~alt-3e7de245c44c0164.js",
+          "rawLen": 1116,
+          "sha256": "3e7de245c44c01641da30371c726eaae2927ffb3dc0d53ea6029fcfde5fa1b0f"
+        }
+      ],
+      "executionStatus": "not-executed"
+    },
+    {
+      "module": "WAWebGenerateProtocolHistorySyncNotificationMessageProto",
+      "readableFile": "modules/WAWebGenerateProtocolHistorySyncNotificationMessageProto.js",
+      "readableSha256": "4bb8a0d8d9025ceabe43f29406a9fc43b29d38fbc232f155e4ffb2b73e3821dc",
+      "rawSha256": "b2c979b4b52e99cb796c8fe8b6861eeb4dca1a4a34c5fbcd27d3ab4cd0f26f9d",
+      "sourceForm": "pretty",
+      "variants": [
+        {
+          "file": "modules/WAWebGenerateProtocolHistorySyncNotificationMessageProto~alt-8b506abedd13b8ed.js",
+          "rawLen": 210,
+          "sha256": "8b506abedd13b8ed693da86a6dd776b59564b0f5404fba72848009916d36f86b"
+        }
+      ],
+      "executionStatus": "not-executed"
+    },
+    {
+      "module": "WAWebApiHistorySyncNotification",
+      "readableFile": "modules/WAWebApiHistorySyncNotification.js",
+      "readableSha256": "f716ac09d6e61873222c52e99e5434d1c8443bec08e7928efa142c4031d235d2",
+      "rawSha256": "adead44779e5bda2468c06e02aba4eadaa14f047653e18f773afcbe30f12b5c1",
+      "sourceForm": "pretty",
+      "variants": [
+        {
+          "file": "modules/WAWebApiHistorySyncNotification~alt-7abcbd0bc5e16205.js",
+          "rawLen": 7176,
+          "sha256": "7abcbd0bc5e162052551d294769d69cc98042427dca48eaaab581c416d128678"
+        },
+        {
+          "depsRemoved": ["asyncToGeneratorRuntime"],
+          "file": "modules/WAWebApiHistorySyncNotification~alt-ab7d009a9ff016a9.js",
+          "rawLen": 6498,
+          "sha256": "ab7d009a9ff016a93434bb34a1924f6ef72f2ba5594de9827eaa6919d81965e7"
+        },
+        {
+          "depsRemoved": ["asyncToGeneratorRuntime"],
+          "file": "modules/WAWebApiHistorySyncNotification~alt-ec899b46d82f92ae.js",
+          "rawLen": 6496,
+          "sha256": "ec899b46d82f92aea87b340e736b0465ee0b607c5f878b6532c20c14e3a2c781"
+        }
+      ],
+      "executionStatus": "not-executed"
+    },
+    {
+      "module": "WAWebHandleHistorySyncNotification",
+      "readableFile": "modules/WAWebHandleHistorySyncNotification.js",
+      "readableSha256": "5d1c0997700f708dbde19874ae741adc6028341825969dde1964d686940ce36a",
+      "rawSha256": "2f3c46c8fbf2fb69af5fa6d3017267a6a2f11fcac77689675cf1821917a7a3da",
+      "sourceForm": "pretty",
+      "variants": [
+        {
+          "file": "modules/WAWebHandleHistorySyncNotification~alt-e0094d26f9d75c1c.js",
+          "rawLen": 11965,
+          "sha256": "e0094d26f9d75c1cfe8159a4916aff94a01644da7b1d37ab9fc9696d20e19914"
+        },
+        {
+          "depsRemoved": ["asyncToGeneratorRuntime"],
+          "file": "modules/WAWebHandleHistorySyncNotification~alt-a4f6972ac0bc1962.js",
+          "rawLen": 11805,
+          "sha256": "a4f6972ac0bc19622f1e8d213cb9bc425f2677e9f6d959a1c23b131d8aadca9f"
+        },
+        {
+          "depsRemoved": ["asyncToGeneratorRuntime"],
+          "file": "modules/WAWebHandleHistorySyncNotification~alt-657b8dc17cca9a21.js",
+          "rawLen": 11803,
+          "sha256": "657b8dc17cca9a219b269586b330e633f6d919da9ade4abe739d51b69a0c7515"
+        }
+      ],
+      "executionStatus": "not-executed"
+    },
+    {
+      "module": "WAWebHandleHistorySyncChunk",
+      "readableFile": "modules/WAWebHandleHistorySyncChunk.js",
+      "readableSha256": "9f127e6c7d32a6b71117d17e538fede7195f18c72e64257a31d913b4219fed35",
+      "rawSha256": "03b689b682cf48aaf857c37e74fbccdb7500c931970d1e2fe73d67ce20879360",
+      "sourceForm": "pretty",
+      "variants": [
+        {
+          "file": "modules/WAWebHandleHistorySyncChunk~alt-ef50798771ecdd46.js",
+          "rawLen": 28765,
+          "sha256": "ef50798771ecdd46b1afe2904075fc363b2d626117b71a064ff8bb54c634adee"
+        },
+        {
+          "depsRemoved": ["Promise", "asyncToGeneratorRuntime"],
+          "file": "modules/WAWebHandleHistorySyncChunk~alt-42394985d13cafe3.js",
+          "rawLen": 28429,
+          "sha256": "42394985d13cafe3ef51a063a22bfed82ba32749a91d27768da51c3bf304b1c3"
+        },
+        {
+          "depsRemoved": ["Promise", "asyncToGeneratorRuntime"],
+          "file": "modules/WAWebHandleHistorySyncChunk~alt-1600f9b4d1afce28.js",
+          "rawLen": 28427,
+          "sha256": "1600f9b4d1afce283c7ac2282dec5033a1e639449d9447be00e56ba456a27af2"
+        }
+      ],
+      "executionStatus": "not-executed"
+    },
+    {
+      "module": "WAWebHistorySyncBackendWorkerV2",
+      "readableFile": "modules/WAWebHistorySyncBackendWorkerV2.js",
+      "readableSha256": "dba593f64d49fbbf003bc76291b8d39e1bcc0f5503f6fd02a7832bea064a20d2",
+      "rawSha256": "56687a7d6089d463599c6d849109a01287823cc90d09e248bfde6c18454830ec",
+      "sourceForm": "pretty",
+      "variants": [
+        {
+          "file": "modules/WAWebHistorySyncBackendWorkerV2~alt-0d11c07520d9ebc4.js",
+          "rawLen": 5170,
+          "sha256": "0d11c07520d9ebc452c8f31bcfd722f3de5c95b921fe51a01a6492696ebca403"
+        },
+        {
+          "depsRemoved": ["asyncToGeneratorRuntime"],
+          "file": "modules/WAWebHistorySyncBackendWorkerV2~alt-2ea09d5d2564e4ab.js",
+          "rawLen": 5010,
+          "sha256": "2ea09d5d2564e4ab52f761bcee160896eb107b3c2747829b749cc822e3b43d0a"
+        },
+        {
+          "depsRemoved": ["asyncToGeneratorRuntime"],
+          "file": "modules/WAWebHistorySyncBackendWorkerV2~alt-36c38e0e3ab488ff.js",
+          "rawLen": 5008,
+          "sha256": "36c38e0e3ab488fffbc9daa57d9126d843ee941e9936731939fb69528f14d740"
+        }
+      ],
+      "executionStatus": "not-executed"
+    },
+    {
+      "module": "WAWebOmittedConversationMetadataCapabilities",
+      "readableFile": "modules/WAWebOmittedConversationMetadataCapabilities.js",
+      "readableSha256": "0fd804967cd6bedb729c9ef290958692cc26161153721f3791091a5691ed6658",
+      "rawSha256": "e417fa5a689b1b609be7ddba645e1d3a49a07597e8449e3a7c0e2ef44074bbc9",
+      "sourceForm": "pretty",
+      "variants": [
+        {
+          "file": "modules/WAWebOmittedConversationMetadataCapabilities~alt-6907e4387308718a.js",
+          "rawLen": 1191,
+          "sha256": "6907e4387308718ad04a0be8458c546cabc48378e5aa3c2975d7e85cfb9413f7"
+        }
+      ],
+      "executionStatus": "not-executed"
+    },
+    {
+      "module": "WAWebProtobufsCompanionReg.pb",
+      "readableFile": "modules/WAWebProtobufsCompanionReg.pb.js",
+      "readableSha256": "e4a96af614c19f840b7dffbbf979245f35c201b4f2ca79bdeaba6bdb12bd6386",
+      "rawSha256": "bda466b7ea82e54c8ab926f3601a869bae40171ffd9805fa747c1656fe073961",
+      "sourceForm": "pretty",
+      "variants": [],
+      "executionStatus": "not-executed"
+    },
+    {
+      "module": "WAWebSyncGatingUtils",
+      "readableFile": "modules/WAWebSyncGatingUtils.js",
+      "readableSha256": "a955ed45ae0b72867caafda5ba480b1ed51550f8dbbb43305dab84c996139473",
+      "rawSha256": "9294eb32981745bff32789d931d7e1093fc8a0f0c61e6b08544b6bde5eda1ac0",
+      "sourceForm": "pretty",
+      "variants": [
+        {
+          "file": "modules/WAWebSyncGatingUtils~alt-35538adf5d4a5295.js",
+          "rawLen": 2024,
+          "sha256": "35538adf5d4a529562f67a5ef30b1385d4f70faee362014e95e4d8ea19c63a08"
+        }
+      ],
+      "executionStatus": "not-executed"
+    }
+  ]
+}

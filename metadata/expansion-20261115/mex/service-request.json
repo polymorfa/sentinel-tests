@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.mex-x.service-request",
+  "version": 1,
+  "title": "Source-grounded MEX service requests",
+  "file": "tests/expansion-20261115-mex.test.ts",
+  "contractFile": "contracts/expansion-20261115/mex/service-request.contract.ts",
+  "contractSha256": "683d435e1875525532d4018846883d6af0a2c0065380fe97c1418dfc45302094",
+  "operations": ["wa.mex.service-request@1"],
+  "testIds": [
+    "wa.mex-x.service-request/join@1",
+    "wa.mex-x.service-request/join-undefined-id@1",
+    "wa.mex-x.service-request/leave@1",
+    "wa.mex-x.service-request/delete-first-attempt@1",
+    "wa.mex-x.service-request/admin-info@1",
+    "wa.mex-x.service-request/group-invite-code@1",
+    "wa.mex-x.service-request/group-is-internal@1",
+    "wa.mex-x.service-request/group-is-internal-null@1",
+    "wa.mex-x.service-request/growth-invite-all@1",
+    "wa.mex-x.service-request/growth-invite-omitted-trailing@1",
+    "wa.mex-x.service-request/growth-invite-undefined-middle@1",
+    "wa.mex-x.service-request/privacy-list-complete@1",
+    "wa.mex-x.service-request/privacy-list-partial@1",
+    "wa.mex-x.service-request/privacy-list-extra-fields-dropped@1",
+    "wa.mex-x.service-request/username-get@1",
+    "wa.mex-x.service-request/link-preview-https-path-query-fragment@1",
+    "wa.mex-x.service-request/link-preview-http-ipv4@1",
+    "wa.mex-x.service-request/link-preview-mailto@1",
+    "wa.mex-x.service-request/link-preview-javascript-scheme@1",
+    "wa.mex-x.service-request/link-preview-idn-host@1",
+    "wa.mex-x.service-request/link-preview-ipv6-host@1",
+    "wa.mex-x.service-request/link-preview-missing-scheme@1",
+    "wa.mex-x.service-request/link-preview-empty@1",
+    "wa.mex-x.service-request/link-preview-empty-host@1",
+    "wa.mex-x.service-request/link-preview-space-in-host@1",
+    "wa.mex-x.service-request/link-preview-scheme-relative@1",
+    "wa.mex-x.service-request/link-preview-unterminated-ipv6@1"
+  ],
+  "properties": [
+    "Each named service attaches its revision-1054085650 persisted query ID and builds the stated variables object from its native arguments.",
+    "Undefined native arguments are omitted from variables objects, null is kept, and unread argument fields are not copied.",
+    "The group invite-code service sends the stringified id with query_context INVITE_CODE; the retrying delete service issues the same first request.",
+    "The link-preview service issues a request only for URLs accepted by the WHATWG URL parser and otherwise settles to null without a request."
+  ],
+  "gaps": [
+    "Persisted IDs do not establish server acceptance, document registration or account eligibility.",
+    "Response interpretation of these services (state checks, 404 mapping, retries after the first attempt) is not observed.",
+    "Only ten services of the MEX surface are mapped here; the remaining Job inventory is backlog.",
+    "Arguments are synthetic identifiers; no real newsletter, group, user or invite is involved."
+  ],
+  "inputDomains": {
+    "services": 10,
+    "serviceCases": 15,
+    "urlCases": 12
+  },
+  "oracle": "Persisted IDs and argument mappings read from revision 1054085650 Job and .graphql modules (source characterization, cited in the private inventory); JSON texts follow ECMA-262 JSON.stringify; URL validity follows the WHATWG URL Standard parser. A changed persisted ID at a later revision fails by design and needs a new versioned expectation.",
+  "waBoundary": "new-operation",
+  "caseAccounting": {
+    "tests": 27,
+    "groups": [
+      {
+        "prefix": "link-preview-",
+        "class": "authored",
+        "tests": 12,
+        "note": "WHATWG URL validity"
+      },
+      {
+        "prefix": "",
+        "class": "authored",
+        "tests": 15,
+        "note": "service argument mappings"
+      }
+    ],
+    "authored": 27,
+    "generated": 0,
+    "fieldRepetitions": 0,
+    "contextRepetitions": "separate per executed target; see coverage backlog"
+  },
+  "sourceIdentities": {
+    "characterizedRevisions": ["1054085650"],
+    "staticInventory": {
+      "revision": "1054085650",
+      "sourceForm": "cellar-pretty; raw SHA-256 recorded separately",
+      "roots": [
+        "WAWebMexJoinNewsletterJob",
+        "WAWebMexLeaveNewsletterJob",
+        "WAWebMexDeleteNewsletterJob",
+        "WAWebMexFetchNewsletterAdminInfoJob",
+        "WAWebMexFetchGroupInviteCodeJob",
+        "WAWebMexFetchGroupIsInternalJob",
+        "WAWebMexCreateInviteCodeJob",
+        "WAWebMexFetchPlaintextLinkPreviewJob",
+        "WAWebMexGetPrivacyList",
+        "WAWebMexGetUsernameJob"
+      ],
+      "rootRawSha256": {
+        "WAWebMexJoinNewsletterJob": "8cc44a35be2fd1bc8f3702ea486adf276d8aeca48f6a2571f2a21be921ba78a9",
+        "WAWebMexLeaveNewsletterJob": "77304791cc9babbb82ef4cf9457baa79a7e8af629c5ec054a1aaf0aa8b345150",
+        "WAWebMexDeleteNewsletterJob": "27049b69e90fafcfe005ef9979a531564b6202b0058f41c6db7bb354e20e778b",
+        "WAWebMexFetchNewsletterAdminInfoJob": "a14222ee33d104c2d9eb1e952b0b5b8040c424a7164f959f993c56461e9e0451",
+        "WAWebMexFetchGroupInviteCodeJob": "22053ff2290cf7ab85fd158df4991aa89467d651236fba8aac29a48a5c773699",
+        "WAWebMexFetchGroupIsInternalJob": "ef8ffd62d36f0526b053b340ee1bccf9a949d1e79535c15853e76ce0234402b8",
+        "WAWebMexCreateInviteCodeJob": "6f46e10fe1dfbc7b5e1319fc39f2ce08cfcd5fbf50f31f8db7b9aaaee021248c",
+        "WAWebMexFetchPlaintextLinkPreviewJob": "3897fa5ae729653d2b63e9cbb0987b2d1d980ae36dd841a08e5989c490fdae49",
+        "WAWebMexGetPrivacyList": "929d55d534507a6730b979b5daef452b8676ea79ad04604e4bb2d0056b9cf685",
+        "WAWebMexGetUsernameJob": "a0a03113cf348c5126970c4f0adfacf3a92ed5421978a39f7cba7453bd14a819"
+      },
+      "closureModules": 398,
+      "missingModules": [
+        "AnalyticsCoreData",
+        "BootloaderConfig",
+        "CometPersistQueryParams",
+        "CookieCoreConfig",
+        "CookieCoreLoggingConfig",
+        "CookieDomain",
+        "CurrentUserInitialData",
+        "GetAsyncParamsExtraData",
+        "InitialCookieConsent",
+        "JSErrorLoggingConfig",
+        "LSD",
+        "ServerNonce",
+        "ServerTimeData",
+        "SiteData",
+        "SprinkleConfig",
+        "UriNeedRawQuerySVConfig",
+        "WebConnectionClassServerGuess",
+        "ZeroCategoryHeader",
+        "cr:1078",
+        "cr:1080",
+        "cr:1126",
+        "cr:16728",
+        "cr:310",
+        "cr:34987",
+        "cr:3725",
+        "cr:38444",
+        "cr:4344",
+        "cr:6640",
+        "cr:8712",
+        "cr:8958",
+        "cr:8959",
+        "cr:8960"
+      ],
+      "gateKeys": [
+        "abprops:blue_education_enabled:unknown",
+        "abprops:blue_enabled:unknown",
+        "abprops:blue_profile_locked_ui_enabled:unknown",
+        "abprops:community_announcement_group_size_limit:unknown",
+        "abprops:drop_last_name:unknown",
+        "abprops:graphql_locale_remapping:unknown",
+        "abprops:group_size_limit:unknown",
+        "abprops:group_suspend_v2_enabled:unknown",
+        "abprops:is_meta_employee_or_internal_tester:unknown",
+        "abprops:pnh_cag_disable_reactions_group_size:unknown",
+        "abprops:remove_pn_dependencies:unknown",
+        "abprops:smb_rambutan_enabled:unknown",
+        "abprops:web_memlab_fixes_4:unknown",
+        "abprops:web_multi_skin_toned_emoji_picker:unknown",
+        "gkx:10314:boolean",
+        "gkx:16539:boolean",
+        "gkx:26256:boolean",
+        "gkx:26258:boolean",
+        "gkx:26259:boolean",
+        "gkx:4112:boolean",
+        "gkx:8292:boolean",
+        "gkx:9841:boolean",
+        "knobs:1500:unknown",
+        "knobs:1600:unknown",
+        "knobs:1636:unknown",
+        "knobs:7189:unknown",
+        "knobs:7296:unknown"
+      ],
+      "unresolvedCodes": {
+        "work-budget": 1,
+        "missing-module": 3,
+        "unrecognized-gate-provider": 5,
+        "unresolved-bootstrap-provider": 1
+      },
+      "complete": false,
+      "totalAssignments": null,
+      "analyzer": {
+        "version": 5,
+        "sourceSha256": "227dc637e157fb8708c4f58e3c7fd821d78fdff3fc3ad7ec48ff6b5818e54f82"
+      }
+    }
+  },
+  "referenceExecutionClass": "new-operation-context-not-yet-prepared",
+  "libraries": {
+    "baileys": {
+      "commit": "81345beb67ca3fb0eb79a2c20cd4ac24da517929",
+      "status": "binding-unavailable"
+    },
+    "zapo": {
+      "commit": "bceb268c846763a2cd0b494da830a54aacdc3818",
+      "status": "blocked-missing-generated-mex-module"
+    },
+    "hypermeow": {
+      "commit": "7852ff1c171870a1fe43ce366799a00385572fd9",
+      "status": "adapter-not-authored"
+    },
+    "whatsmeow": {
+      "commit": "2fc844fe169316190810ddc7983ce1ce53b99ab5",
+      "status": "adapter-not-authored"
+    }
+  },
+  "qualification": {
+    "serverAcceptance": false,
+    "wholeClientOrLibraryCompliance": false,
+    "gateDomainClosed": false,
+    "formalProof": false,
+    "controlSubject": "authored-fixture reference model and 20 named mutations"
+  }
+}

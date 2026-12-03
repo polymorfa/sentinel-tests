@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "file": "tests/expansion-20261115-portability.test.ts",
+  "lane": "expansion-20261115/portability",
+  "profile": "offline-stateless@1",
+  "protocol": "sentinel-subject-v2",
+  "id": "library.portability.signal-session-store-v1",
+  "version": 1,
+  "title": "Durable Signal session store sequences with reopen",
+  "contractFile": "contracts/expansion-20261115/portability/signal-session-store-v1.contract.ts",
+  "contractSha256": "bc2537732a44aff16f7c0d204e18e4c3d2c5b06a4ed04811cdebf6d598df2fcb",
+  "operations": ["library.signal-session-store.sequence@1"],
+  "testIds": [
+    "library.portability.signal-session-store/model-batch-00@1",
+    "library.portability.signal-session-store/model-batch-01@1",
+    "library.portability.signal-session-store/model-batch-02@1",
+    "library.portability.signal-session-store/model-batch-03@1",
+    "library.portability.signal-session-store/model-batch-04@1",
+    "library.portability.signal-session-store/model-batch-05@1",
+    "library.portability.signal-session-store/model-batch-06@1",
+    "library.portability.signal-session-store/model-batch-07@1",
+    "library.portability.signal-session-store/model-batch-08@1",
+    "library.portability.signal-session-store/model-batch-09@1",
+    "library.portability.signal-session-store/model-batch-10@1",
+    "library.portability.signal-session-store/model-batch-11@1",
+    "library.portability.signal-session-store/model-batch-12@1",
+    "library.portability.signal-session-store/model-batch-13@1",
+    "library.portability.signal-session-store/model-batch-14@1",
+    "library.portability.signal-session-store/model-batch-15@1",
+    "library.portability.signal-session-store/model-batch-16@1",
+    "library.portability.signal-session-store/model-batch-17@1",
+    "library.portability.signal-session-store/overwrite-delete-reopen@1",
+    "library.portability.signal-session-store/address-separator-distinct@1",
+    "library.portability.signal-session-store/address-case-and-normalization-distinct@1",
+    "library.portability.signal-session-store/address-unicode-and-empty@1",
+    "library.portability.signal-session-store/large-and-all-byte-records@1",
+    "library.portability.signal-session-store/many-addresses-128-reopen@1",
+    "library.portability.signal-session-store/get-many-order-duplicates-empty@1",
+    "library.portability.signal-session-store/fresh-store-per-scenario@1"
+  ],
+  "properties": [
+    "All 819 mutation sequences of length one to three over the finite model match the map oracle after every step.",
+    "An empty record is present and distinct from a missing record through get, has and get-many.",
+    "A record containing a zero byte is not truncated or treated as empty.",
+    "Overwrite, delete and missing-delete effects survive durable reopen exactly.",
+    "Addresses differing only by colon/dash/slash, case or Unicode normalization remain distinct keys.",
+    "Large, all-byte-value and empty-string-address records round trip; 128 keys survive reopen.",
+    "get-many preserves request order, duplicates and empty requests without inventing records."
+  ],
+  "inputDomains": {
+    "model": {
+      "addresses": ["synthetic-a.0:1", "synthetic-b.0:1"],
+      "records": ["empty", "one zero byte", "three bytes 01 02 03"],
+      "mutations": "put(address,record) x6, delete(address) x2, reopen x1",
+      "observations": "get, has for both addresses and get-many of both after every mutation and initially",
+      "sequenceLengths": [1, 2, 3],
+      "sequences": 819,
+      "scenariosPerInvocation": 48
+    },
+    "targetedScenarios": 10,
+    "largeRecordBytes": 60000,
+    "manyAddresses": 128
+  },
+  "oracleProvenance": {
+    "method": "Independent durable map model held by the runner; reopen is the identity transition.",
+    "characterization": "Empty-record presence and address-distinctness rows are explicit portability requirements of a byte-record store, not WhatsApp behavior."
+  },
+  "sourceContext": {
+    "whatsapp": null,
+    "libraries": {
+      "hypermeow": "store/store.go SessionStore; store/sqlstore/store.go GetSession/HasSession/GetManySessions/PutSession/DeleteSession at 7852ff1c",
+      "whatsmeow": "same interface at 2fc844fe (store/store.go:30-39)",
+      "zapo": "store/contracts/session.store.ts WaSessionStore stores structured SignalSessionRecord; no byte API"
+    }
+  },
+  "gateInventory": {
+    "whatsapp": {
+      "status": "not-applicable",
+      "reason": "Library persistence only; WhatsApp Web IndexedDB storage belongs to the workers-storage lane."
+    },
+    "libraries": {
+      "status": "static-review-of-bound-call-path",
+      "note": "Bound library entry points read no feature flags or ABProps; library configuration (for example ZAPO_NATIVE_BACKEND) is recorded per target context. This is not a whole-library inventory."
+    },
+    "totalAssignments": null
+  },
+  "gaps": [
+    "DeleteAllSessions prefix semantics, PN-to-LID migration and Signal record contents are not exercised.",
+    "Concurrent writers, crash during write, disk-full and storage corruption remain outside this profile.",
+    "A store without durable reopen must report BindingUnavailable; an in-memory reinstantiation is not durability.",
+    "WhatsApp Web IndexedDB storage is a different boundary owned by the workers-storage lane."
+  ],
+  "qualification": "authored-contract-obligations-not-execution-evidence"
+}

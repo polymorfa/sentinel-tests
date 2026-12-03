@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.app-state.expansion-patch-0-v1",
+  "version": 1,
+  "file": "tests/expansion-20261115-appstate.test.ts",
+  "contractFile": "contracts/expansion-20261115/appstate/appstate.contract.ts",
+  "contractSha256": "23e009480651d17713a8dc717d5b7dd954d94248dbb239a41af63a8e84d78193",
+  "testIds": [
+    "wa.app-state.expansion/patch/tamper-0@1",
+    "wa.app-state.expansion/patch/tamper-2@1",
+    "wa.app-state.expansion/patch/tamper-4@1",
+    "wa.app-state.expansion/patch/tamper-6@1",
+    "wa.app-state.expansion/patch/tamper-8@1",
+    "wa.app-state.expansion/patch/tamper-10@1",
+    "wa.app-state.expansion/patch/tamper-12@1",
+    "wa.app-state.expansion/patch/tamper-14@1",
+    "wa.app-state.expansion/patch/tamper-16@1",
+    "wa.app-state.expansion/patch/tamper-18@1",
+    "wa.app-state.expansion/patch/tamper-20@1",
+    "wa.app-state.expansion/patch/tamper-22@1",
+    "wa.app-state.expansion/patch/tamper-24@1",
+    "wa.app-state.expansion/patch/tamper-26@1",
+    "wa.app-state.expansion/patch/tamper-28@1",
+    "wa.app-state.expansion/patch/tamper-30@1",
+    "wa.app-state.expansion/patch/tamper-32@1",
+    "wa.app-state.expansion/patch/tamper-34@1",
+    "wa.app-state.expansion/patch/tamper-36@1",
+    "wa.app-state.expansion/patch/tamper-38@1",
+    "wa.app-state.expansion/patch/tamper-40@1",
+    "wa.app-state.expansion/patch/tamper-42@1",
+    "wa.app-state.expansion/patch/tamper-44@1",
+    "wa.app-state.expansion/patch/tamper-46@1",
+    "wa.app-state.expansion/patch/tamper-48@1",
+    "wa.app-state.expansion/patch/tamper-50@1",
+    "wa.app-state.expansion/patch/tamper-52@1",
+    "wa.app-state.expansion/patch/tamper-54@1",
+    "wa.app-state.expansion/patch/tamper-56@1",
+    "wa.app-state.expansion/patch/tamper-58@1",
+    "wa.app-state.expansion/patch/tamper-60@1",
+    "wa.app-state.expansion/patch/tamper-62@1",
+    "wa.app-state.expansion/patch/tamper-64@1",
+    "wa.app-state.expansion/patch/tamper-66@1",
+    "wa.app-state.expansion/patch/tamper-68@1",
+    "wa.app-state.expansion/patch/tamper-70@1",
+    "wa.app-state.expansion/patch/tamper-72@1",
+    "wa.app-state.expansion/patch/tamper-74@1",
+    "wa.app-state.expansion/patch/tamper-76@1",
+    "wa.app-state.expansion/patch/tamper-78@1",
+    "wa.app-state.expansion/patch/tamper-80@1",
+    "wa.app-state.expansion/patch/tamper-82@1",
+    "wa.app-state.expansion/patch/tamper-84@1",
+    "wa.app-state.expansion/patch/tamper-86@1",
+    "wa.app-state.expansion/patch/tamper-88@1",
+    "wa.app-state.expansion/patch/tamper-90@1",
+    "wa.app-state.expansion/patch/tamper-92@1",
+    "wa.app-state.expansion/patch/tamper-94@1",
+    "wa.app-state.expansion/patch/tamper-96@1",
+    "wa.app-state.expansion/patch/tamper-98@1",
+    "wa.app-state.expansion/patch/tamper-100@1",
+    "wa.app-state.expansion/patch/tamper-102@1",
+    "wa.app-state.expansion/patch/tamper-104@1",
+    "wa.app-state.expansion/patch/tamper-106@1",
+    "wa.app-state.expansion/patch/tamper-108@1",
+    "wa.app-state.expansion/patch/tamper-110@1",
+    "wa.app-state.expansion/patch/tamper-112@1",
+    "wa.app-state.expansion/patch/tamper-114@1",
+    "wa.app-state.expansion/patch/tamper-116@1",
+    "wa.app-state.expansion/patch/tamper-118@1",
+    "wa.app-state.expansion/patch/tamper-120@1",
+    "wa.app-state.expansion/patch/tamper-122@1",
+    "wa.app-state.expansion/patch/tamper-124@1",
+    "wa.app-state.expansion/patch/tamper-126@1",
+    "wa.app-state.expansion/patch/tamper-128@1",
+    "wa.app-state.expansion/patch/tamper-130@1",
+    "wa.app-state.expansion/patch/tamper-132@1",
+    "wa.app-state.expansion/patch/tamper-134@1",
+    "wa.app-state.expansion/patch/tamper-136@1",
+    "wa.app-state.expansion/patch/tamper-138@1",
+    "wa.app-state.expansion/patch/tamper-140@1",
+    "wa.app-state.expansion/patch/tamper-142@1",
+    "wa.app-state.expansion/patch/tamper-144@1",
+    "wa.app-state.expansion/patch/tamper-146@1",
+    "wa.app-state.expansion/patch/tamper-148@1",
+    "wa.app-state.expansion/patch/tamper-150@1",
+    "wa.app-state.expansion/patch/tamper-152@1",
+    "wa.app-state.expansion/patch/tamper-154@1",
+    "wa.app-state.expansion/patch/tamper-156@1",
+    "wa.app-state.expansion/patch/tamper-158@1",
+    "wa.app-state.expansion/patch/tamper-160@1",
+    "wa.app-state.expansion/patch/tamper-162@1",
+    "wa.app-state.expansion/patch/tamper-164@1",
+    "wa.app-state.expansion/patch/tamper-166@1",
+    "wa.app-state.expansion/patch/tamper-168@1",
+    "wa.app-state.expansion/patch/tamper-170@1",
+    "wa.app-state.expansion/patch/tamper-172@1",
+    "wa.app-state.expansion/patch/tamper-174@1",
+    "wa.app-state.expansion/patch/tamper-176@1",
+    "wa.app-state.expansion/patch/tamper-178@1",
+    "wa.app-state.expansion/patch/tamper-180@1",
+    "wa.app-state.expansion/patch/tamper-182@1",
+    "wa.app-state.expansion/patch/tamper-184@1",
+    "wa.app-state.expansion/patch/tamper-186@1",
+    "wa.app-state.expansion/patch/tamper-188@1",
+    "wa.app-state.expansion/patch/tamper-190@1",
+    "wa.app-state.expansion/patch/tamper-192@1",
+    "wa.app-state.expansion/patch/tamper-194@1",
+    "wa.app-state.expansion/patch/tamper-196@1",
+    "wa.app-state.expansion/patch/tamper-198@1",
+    "wa.app-state.expansion/patch/tamper-200@1",
+    "wa.app-state.expansion/patch/tamper-202@1",
+    "wa.app-state.expansion/patch/tamper-204@1",
+    "wa.app-state.expansion/patch/tamper-206@1",
+    "wa.app-state.expansion/patch/tamper-208@1",
+    "wa.app-state.expansion/patch/tamper-210@1",
+    "wa.app-state.expansion/patch/tamper-212@1",
+    "wa.app-state.expansion/patch/tamper-214@1",
+    "wa.app-state.expansion/patch/tamper-216@1",
+    "wa.app-state.expansion/patch/tamper-218@1",
+    "wa.app-state.expansion/patch/tamper-220@1",
+    "wa.app-state.expansion/patch/tamper-222@1",
+    "wa.app-state.expansion/patch/tamper-224@1",
+    "wa.app-state.expansion/patch/tamper-226@1",
+    "wa.app-state.expansion/patch/tamper-228@1",
+    "wa.app-state.expansion/patch/tamper-230@1",
+    "wa.app-state.expansion/patch/tamper-232@1",
+    "wa.app-state.expansion/patch/tamper-234@1",
+    "wa.app-state.expansion/patch/tamper-236@1",
+    "wa.app-state.expansion/patch/tamper-238@1",
+    "wa.app-state.expansion/patch/tamper-240@1",
+    "wa.app-state.expansion/patch/tamper-242@1",
+    "wa.app-state.expansion/patch/tamper-244@1",
+    "wa.app-state.expansion/patch/tamper-246@1",
+    "wa.app-state.expansion/patch/tamper-248@1",
+    "wa.app-state.expansion/patch/tamper-250@1",
+    "wa.app-state.expansion/patch/tamper-252@1",
+    "wa.app-state.expansion/patch/tamper-254@1",
+    "wa.app-state.expansion/patch/auth-critical_block-0-present@1",
+    "wa.app-state.expansion/patch/auth-critical_block-0-wrong@1",
+    "wa.app-state.expansion/patch/auth-critical_block-1-missing@1",
+    "wa.app-state.expansion/patch/auth-critical_block-256-present@1",
+    "wa.app-state.expansion/patch/auth-critical_block-256-wrong@1",
+    "wa.app-state.expansion/patch/auth-critical_block-4294967295-missing@1",
+    "wa.app-state.expansion/patch/auth-critical_unblock_low-0-present@1",
+    "wa.app-state.expansion/patch/auth-critical_unblock_low-0-wrong@1",
+    "wa.app-state.expansion/patch/auth-critical_unblock_low-1-missing@1",
+    "wa.app-state.expansion/patch/auth-critical_unblock_low-256-present@1",
+    "wa.app-state.expansion/patch/auth-critical_unblock_low-256-wrong@1",
+    "wa.app-state.expansion/patch/auth-critical_unblock_low-4294967295-missing@1",
+    "wa.app-state.expansion/patch/auth-regular-0-present@1",
+    "wa.app-state.expansion/patch/auth-regular-0-wrong@1",
+    "wa.app-state.expansion/patch/auth-regular-1-missing@1",
+    "wa.app-state.expansion/patch/auth-regular-256-present@1",
+    "wa.app-state.expansion/patch/auth-regular-256-wrong@1",
+    "wa.app-state.expansion/patch/auth-regular-4294967295-missing@1",
+    "wa.app-state.expansion/patch/auth-regular_low-0-present@1",
+    "wa.app-state.expansion/patch/auth-regular_low-0-wrong@1",
+    "wa.app-state.expansion/patch/auth-regular_low-1-missing@1",
+    "wa.app-state.expansion/patch/auth-regular_low-256-present@1",
+    "wa.app-state.expansion/patch/auth-regular_low-256-wrong@1",
+    "wa.app-state.expansion/patch/auth-regular_low-4294967295-missing@1",
+    "wa.app-state.expansion/patch/auth-regular_high-0-present@1",
+    "wa.app-state.expansion/patch/auth-regular_high-0-wrong@1",
+    "wa.app-state.expansion/patch/auth-regular_high-1-missing@1",
+    "wa.app-state.expansion/patch/auth-regular_high-256-present@1",
+    "wa.app-state.expansion/patch/auth-regular_high-256-wrong@1",
+    "wa.app-state.expansion/patch/auth-regular_high-4294967295-missing@1"
+  ],
+  "status": "authored-controls-only",
+  "source": {
+    "revision": "whatsapp-1054085650",
+    "variant": "primary",
+    "form": "pretty",
+    "modules": [
+      {
+        "name": "WAWebSyncdCryptoHelper",
+        "readableSha256": "f369ab667c112deb9774a69ff2c8ac33f904ce6a0ebb84335b7acb603aada4d1",
+        "rawSha256": "274587471e3f4495b26ddb57cc81a0128fcb896875bd4bf12aac08ad063f55f1",
+        "citedReadableLines": [15, 19, 24]
+      },
+      {
+        "name": "WAWebSyncdCrypto",
+        "readableSha256": "f67b6e3261cf3afe01332c2d2e96a5f9d8d8561a275fd621a83d248a1ef83011",
+        "rawSha256": "a3f746f1966be5319cccee18aceebab568b8c712491dcd74a5bf04c71fd3b5aa",
+        "citedReadableLines": [20]
+      },
+      {
+        "name": "WAWebSyncdCryptoConst",
+        "readableSha256": "ea485b1690be3cee118da2378479fcba7998c943d29110821c969518ec5bf708",
+        "rawSha256": "66a36e7d5bf7822cbb777db1f2123582cd327859faa0e89f34f467a8bb410954",
+        "citedReadableLines": [3]
+      },
+      {
+        "name": "WAWebSyncdMutationsCryptoUtils",
+        "readableSha256": "97c378bfbd3521609e08f61336ed570334311732f5e9d4b4f042e3cd95eb48af",
+        "rawSha256": "d44766fc6511110c2f5c327fd74f40c44462ec29c6284f07f1bada888cf2d221",
+        "citedReadableLines": [26, 32]
+      },
+      {
+        "name": "WAWebSyncdEncryptionManager",
+        "readableSha256": "9ced42afdf4349a99d3bebfbca98ce89f896344b42b9f315dc40b73cf1b6f62d",
+        "rawSha256": "c25840b2b47e2480d0e02de6a33f37f7483ce02a686cee3c28a6b53fc76e62ac",
+        "citedReadableLines": [29, 36]
+      },
+      {
+        "name": "WAWebSyncdKeyManagementUtils",
+        "readableSha256": "1b8af301188cb2dc44bac55c4890ad0511b90540c9ac9dd73999e628d87811d8",
+        "rawSha256": "084c44b6ac00daf4cda84aba0656ff7d6a6c8339fcfcae1f91356aa71886ab78",
+        "citedReadableLines": [4, 7, 10]
+      },
+      {
+        "name": "WACryptoLtHash",
+        "readableSha256": "7d9f2ec9a7f5b249246bc0e7aa62fba5041aa449216712bed92e2a4edf70783e",
+        "rawSha256": "729981ec6532b7d779a23936fd9871ce6762bbdc85439ae1a0ebe4f4af090f48",
+        "citedReadableLines": [32, 67]
+      },
+      {
+        "name": "WAWebSyncdAntiTampering",
+        "readableSha256": "7fb576d8eeac23fc8d8818d386176fbc497505e9065ba1ef071836c27298f70b",
+        "rawSha256": "defca1290fd45f781d218afb31dccde8ec1da33ddfeeed6cfe190c8720900845",
+        "citedReadableLines": [71, 116, 194, 378]
+      },
+      {
+        "name": "WAWebSyncdAntiTamperingLtHash",
+        "readableSha256": "1ed1455bf2368bac4e5d5a5bd43cbb1ac9edf7f684a29bd249df902e33dc7b7f",
+        "rawSha256": "60f2541c9701e7c8fe5eb460f3b0d14edecec2ab399b67a001b06bdf6244ccdd",
+        "citedReadableLines": [22, 60, 79, 91]
+      },
+      {
+        "name": "WAWebSyncdCollectionHandler",
+        "readableSha256": "7e7d3528450f7a69f0560576e8543d8c3c469c2782be21d6a3e1b702b890c02b",
+        "rawSha256": "ab9261cc5a04c49c41fee73a9b20ea828e45ad27c043e14e2f0182ade331a1ff",
+        "citedReadableLines": [
+          149, 174, 213, 226, 314, 332, 335, 338, 352, 356, 365, 449, 541, 549, 602, 615, 617, 618,
+          646, 650, 659, 698, 699, 705, 715, 717, 734, 753, 786, 794, 807, 809, 822, 831, 834, 838,
+          841, 848, 859, 863, 872, 874, 879, 1091, 1103, 1142, 1154, 1189
+        ]
+      },
+      {
+        "name": "WAWebSyncdSnapshotRecoveryGatingUtils",
+        "readableSha256": "d98483070c45a4290f70a8e6f590dce8b720692835b5d330c77141dd798771e8",
+        "rawSha256": "82aa767a28170f5f9ee406c59b8ae8a3100550484f80e6dfcc7c52497d47ace3",
+        "citedReadableLines": [37]
+      }
+    ]
+  },
+  "gateCoverage": {
+    "status": "blocked",
+    "contexts": {
+      "keys": {
+        "inventoryDigest": "5ad964e3d4b450037830d0cc97759cfafcd23e55481ced126e208ff1e3784a8d",
+        "complete": false,
+        "modules": 70,
+        "gates": [
+          {
+            "kind": "gkx",
+            "key": "27245"
+          },
+          {
+            "kind": "gkx",
+            "key": "28506"
+          },
+          {
+            "kind": "gkx",
+            "key": "6446"
+          },
+          {
+            "kind": "knobs",
+            "key": "2451"
+          },
+          {
+            "kind": "knobs",
+            "key": "7544"
+          }
+        ],
+        "unresolved": 3,
+        "matrixStatus": "blocked",
+        "totalAssignments": null
+      },
+      "keyId": {
+        "inventoryDigest": "eac71883d602bd0ce7f6137628003736cd535c5f5bf5a323e2c46cf6c809aba0",
+        "complete": false,
+        "modules": 113,
+        "gates": [
+          {
+            "kind": "abprops",
+            "key": "remove_pn_dependencies"
+          },
+          {
+            "kind": "abprops",
+            "key": "syncd_key_max_use_days"
+          },
+          {
+            "kind": "abprops",
+            "key": "wa_web_enable_syncd_key_persistence_only_after_server_ack"
+          },
+          {
+            "kind": "abprops",
+            "key": "web_non_blocking_offline_resume_max_message_count"
+          },
+          {
+            "kind": "gkx",
+            "key": "16539"
+          },
+          {
+            "kind": "gkx",
+            "key": "16550"
+          },
+          {
+            "kind": "gkx",
+            "key": "26256"
+          },
+          {
+            "kind": "gkx",
+            "key": "26258"
+          },
+          {
+            "kind": "gkx",
+            "key": "26259"
+          },
+          {
+            "kind": "gkx",
+            "key": "27245"
+          },
+          {
+            "kind": "gkx",
+            "key": "28506"
+          },
+          {
+            "kind": "gkx",
+            "key": "6446"
+          },
+          {
+            "kind": "gkx",
+            "key": "9092"
+          },
+          {
+            "kind": "knobs",
+            "key": "1500"
+          },
+          {
+            "kind": "knobs",
+            "key": "1600"
+          },
+          {
+            "kind": "knobs",
+            "key": "3998"
+          },
+          {
+            "kind": "knobs",
+            "key": "7009"
+          }
+        ],
+        "unresolved": 28,
+        "matrixStatus": "blocked",
+        "totalAssignments": null
+      },
+      "mac": {
+        "inventoryDigest": "f2e1706fa87a4404415441b1058c827b7329ff3d3fe7c3fcf01b3e19a179ee54",
+        "complete": false,
+        "modules": 109,
+        "gates": [
+          {
+            "kind": "abprops",
+            "key": "enable_syncd_debug_data_in_patch"
+          },
+          {
+            "kind": "abprops",
+            "key": "is_meta_employee_or_internal_tester"
+          },
+          {
+            "kind": "abprops",
+            "key": "snapshot_recovery_max_mutations_count_allowed"
+          },
+          {
+            "kind": "abprops",
+            "key": "syncd_use_index_for_lthash_lookup"
+          },
+          {
+            "kind": "abprops",
+            "key": "web_voip_deferred_boot_init_max_delay_ms"
+          },
+          {
+            "kind": "gkx",
+            "key": "16539"
+          },
+          {
+            "kind": "gkx",
+            "key": "16550"
+          },
+          {
+            "kind": "gkx",
+            "key": "26256"
+          },
+          {
+            "kind": "gkx",
+            "key": "26258"
+          },
+          {
+            "kind": "gkx",
+            "key": "26259"
+          },
+          {
+            "kind": "gkx",
+            "key": "27245"
+          },
+          {
+            "kind": "gkx",
+            "key": "28506"
+          },
+          {
+            "kind": "gkx",
+            "key": "29076"
+          },
+          {
+            "kind": "gkx",
+            "key": "6446"
+          },
+          {
+            "kind": "knobs",
+            "key": "2451"
+          },
+          {
+            "kind": "knobs",
+            "key": "3998"
+          },
+          {
+            "kind": "knobs",
+            "key": "6120"
+          },
+          {
+            "kind": "knobs",
+            "key": "6581"
+          },
+          {
+            "kind": "knobs",
+            "key": "7544"
+          }
+        ],
+        "unresolved": 30,
+        "matrixStatus": "blocked",
+        "totalAssignments": null
+      },
+      "lthash": {
+        "inventoryDigest": "57b7cb044a8fa0b4ced34a59e9d0959a6008929e550227763edf940039b0b233",
+        "complete": false,
+        "modules": 120,
+        "gates": [
+          {
+            "kind": "abprops",
+            "key": "enable_syncd_debug_data_in_patch"
+          },
+          {
+            "kind": "abprops",
+            "key": "is_meta_employee_or_internal_tester"
+          },
+          {
+            "kind": "abprops",
+            "key": "snapshot_recovery_max_mutations_count_allowed"
+          },
+          {
+            "kind": "abprops",
+            "key": "syncd_use_index_for_lthash_lookup"
+          },
+          {
+            "kind": "abprops",
+            "key": "wam_disable_expokey_attribute"
+          },
+          {
+            "kind": "abprops",
+            "key": "web_voip_deferred_boot_init_max_delay_ms"
+          },
+          {
+            "kind": "gkx",
+            "key": "16539"
+          },
+          {
+            "kind": "gkx",
+            "key": "16550"
+          },
+          {
+            "kind": "gkx",
+            "key": "26256"
+          },
+          {
+            "kind": "gkx",
+            "key": "26258"
+          },
+          {
+            "kind": "gkx",
+            "key": "26259"
+          },
+          {
+            "kind": "gkx",
+            "key": "27245"
+          },
+          {
+            "kind": "gkx",
+            "key": "28506"
+          },
+          {
+            "kind": "gkx",
+            "key": "29076"
+          },
+          {
+            "kind": "gkx",
+            "key": "6446"
+          },
+          {
+            "kind": "knobs",
+            "key": "1964"
+          },
+          {
+            "kind": "knobs",
+            "key": "3998"
+          },
+          {
+            "kind": "knobs",
+            "key": "6120"
+          },
+          {
+            "kind": "knobs",
+            "key": "6581"
+          }
+        ],
+        "unresolved": 38,
+        "matrixStatus": "blocked",
+        "totalAssignments": null
+      },
+      "authentication": {
+        "inventoryDigest": "ae83aa4283c958c294c1a8e607e103c77e3ee257220bc2d6a081f7c788a4ce86",
+        "complete": false,
+        "modules": 103,
+        "gates": [
+          {
+            "kind": "abprops",
+            "key": "enable_syncd_debug_data_in_patch"
+          },
+          {
+            "kind": "abprops",
+            "key": "is_meta_employee_or_internal_tester"
+          },
+          {
+            "kind": "abprops",
+            "key": "snapshot_recovery_max_mutations_count_allowed"
+          },
+          {
+            "kind": "abprops",
+            "key": "syncd_use_index_for_lthash_lookup"
+          },
+          {
+            "kind": "abprops",
+            "key": "web_syncd_individual_mutation_index_lookup"
+          },
+          {
+            "kind": "abprops",
+            "key": "web_syncd_max_mutations_to_process_during_resume"
+          },
+          {
+            "kind": "abprops",
+            "key": "web_voip_deferred_boot_init_max_delay_ms"
+          },
+          {
+            "kind": "gkx",
+            "key": "16539"
+          },
+          {
+            "kind": "gkx",
+            "key": "16550"
+          },
+          {
+            "kind": "gkx",
+            "key": "26256"
+          },
+          {
+            "kind": "gkx",
+            "key": "26258"
+          },
+          {
+            "kind": "gkx",
+            "key": "26259"
+          },
+          {
+            "kind": "gkx",
+            "key": "27245"
+          },
+          {
+            "kind": "gkx",
+            "key": "28506"
+          },
+          {
+            "kind": "gkx",
+            "key": "29076"
+          },
+          {
+            "kind": "gkx",
+            "key": "6446"
+          },
+          {
+            "kind": "knobs",
+            "key": "2451"
+          },
+          {
+            "kind": "knobs",
+            "key": "6120"
+          },
+          {
+            "kind": "knobs",
+            "key": "6581"
+          },
+          {
+            "kind": "knobs",
+            "key": "7544"
+          }
+        ],
+        "unresolved": 32,
+        "matrixStatus": "blocked",
+        "totalAssignments": null
+      }
+    },
+    "finiteOriginalAssignments": null,
+    "originalProvider": false,
+    "bootstrap": false
+  },
+  "uniqueAuthoredObligations": 13,
+  "generatedCases": 158,
+  "executedOriginal": 0,
+  "executedLibrary": 0,
+  "exclusions": [
+    "No account/server evidence",
+    "No original provider/bootstrap closure",
+    "Other variants unexecuted",
+    "No store publication/rollback/reconnect/restart/concurrent-writer coverage",
+    "Input bytes and histories are bounded probes; gate domains remain unresolved",
+    "Native decoder callbacks are synthetic key input, not storage coverage",
+    "Patch decode retains initial version zero; no caller version publication"
+  ]
+}

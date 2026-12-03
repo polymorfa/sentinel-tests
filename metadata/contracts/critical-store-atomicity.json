@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "id": "library.app-state.store-atomicity",
+  "version": 2,
+  "title": "Library-specific app-state store atomic publication and real database rollback",
+  "file": "tests/critical-store-atomicity.test.ts",
+  "contractFile": "contracts/critical-store-atomicity.contract.ts",
+  "contractSha256": "157012593f1fc1ddc93abd5bb3030421b5d12abc184d2d9a7476eb8d4d841d88",
+  "operations": ["library.app-state.store-atomicity@1"],
+  "testIds": [
+    "library.app-state.store-atomicity/commit-remove-retain-add@1",
+    "library.app-state.store-atomicity/commit-empty-mac-delta@1",
+    "library.app-state.store-atomicity/rollback-version-fault@1",
+    "library.app-state.store-atomicity/rollback-delete-fault@1",
+    "library.app-state.store-atomicity/rollback-insert-fault@1",
+    "library.app-state.store-atomicity/rollback-after-first-400-row-batch@1",
+    "library.app-state.store-atomicity/commit-399-macs-and-reopen@1",
+    "library.app-state.store-atomicity/commit-400-macs-and-reopen@1",
+    "library.app-state.store-atomicity/commit-401-macs-and-reopen@1",
+    "library.app-state.store-atomicity/outer-context-rollback@1",
+    "library.app-state.store-atomicity/outer-context-rollback-version-fault@1",
+    "library.app-state.store-atomicity/outer-context-rollback-delete-fault@1",
+    "library.app-state.store-atomicity/outer-context-rollback-insert-fault@1",
+    "library.app-state.store-atomicity/outer-context-rollback-insert-at-index-fault@1"
+  ],
+  "properties": [
+    "Version, hash, removed MACs, retained MACs and added MACs publish together through a real optional atomic store API",
+    "Exact authored storage-trigger diagnostic must be observed before rollback can satisfy a fault case",
+    "Complete ordered database rows remain unchanged after failures and after closing/reopening the actual SQLite file",
+    "Successful writes across the 400-row insertion boundary retain every expected MAC",
+    "An enclosing real transaction sees the candidate state before an intentional rollback restores prior persistent state"
+  ],
+  "inputDomains": {
+    "collection": "critical_block",
+    "versionBound": [1, 4],
+    "selectedVersions": [1, 2],
+    "hashBytes": 128,
+    "indexMacBytes": 32,
+    "valueMacBytes": 32,
+    "initialMacBound": 4,
+    "addedMacBound": 401,
+    "selectedAddedMacCounts": [0, 1, 399, 400, 401],
+    "unexhaustedAddedMacCounts": "2 through398 remain unqualified",
+    "modes": ["atomic", "outer-rollback"],
+    "faults": ["none", "version", "delete", "insert", "insert-at-index"],
+    "retainedGeneratorSeeds": [1398034258, 1096044365],
+    "generator": "uint32 LCG multiplier1664525 increment1013904223; synthetic non-cryptographic store bytes",
+    "resourceBounds": {
+      "observedRows": 405,
+      "responseBytes": 524288,
+      "sandboxMemoryMiB": 256,
+      "sandboxTmpfsMiB": 64,
+      "sandboxPids": 64,
+      "perNativeOperationMs": 15000,
+      "nativeRequestBytes": 262144,
+      "subjectFrameBytes": 256000
+    },
+    "finiteModeFaultAssignments": {
+      "denominator": 10,
+      "selected": "all two-mode by five-fault assignments",
+      "qualification": "Only the explicitly selected byte/count/version inputs; no universal store proof"
+    }
+  },
+  "mapping": "Language-neutral operation/observation contract; current real adapter maps only the optional HyperMeow SQLStore atomic method and dbutil transaction context. It does not establish cross-library or WhatsApp API equivalence.",
+  "controls": "A separately labeled authored-fixture profile invokes real legacy independent native writes. Same assertions intentionally reject partial publication; those results are excluded from primary implementation coverage.",
+  "gaps": [
+    "Canonical implementation without optional operation is a visible binding gap, never a passing skip",
+    "Original archived WhatsApp real IndexedDB/Dexie/application store bootstrap remains P0 blocked",
+    "PostgreSQL, uncertain commit outcomes, custom stores and promoted-method wrappers remain unqualified",
+    "Recovery, multi-patch transactions, action/contact stores, key stores and application event publication are outside this operation",
+    "All arbitrary byte/version/count domains, branch/statement coverage and a universal formal proof remain unachieved"
+  ]
+}

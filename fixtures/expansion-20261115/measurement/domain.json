@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "measurement-byte-content-domain@1",
+  "octets": {
+    "minimum": 0,
+    "maximum": 255,
+    "allValues": true,
+    "shards": 16,
+    "perShard": 16
+  },
+  "lengths": [
+    0,
+    1,
+    2,
+    3,
+    15,
+    16,
+    127,
+    128,
+    255,
+    256,
+    4095,
+    4096
+  ],
+  "generator": {
+    "byteAtIndex": "(index * 73 + 19) % 256",
+    "seed": null
+  },
+  "nullAndEmptyDistinct": true,
+  "scope": "synthetic test inputs; no account or vendor bytes"
+}

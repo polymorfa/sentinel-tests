@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "kind": "family-coverage-and-untested-backlog",
+  "family": "messages-delivery-interactive",
+  "date": "2026-11-16",
+  "sourceRevision": "whatsapp-1054085650",
+  "suites": [
+    "wa.message.addon-crypto-v1",
+    "wa.message.poll-votes-v1",
+    "wa.message.envelope-policy-v1"
+  ],
+  "counts": {
+    "tests": 186,
+    "uniqueAuthoredTests": 132,
+    "generatedShardTests": 54,
+    "inputCases": 7007,
+    "contextRepetitions": 0,
+    "originalExecutedCells": 0,
+    "libraryExecutedCells": 0,
+    "authoredReferenceControlCells": 186,
+    "mutationControls": 16
+  },
+  "countingRules": [
+    "A generated shard is one deterministic slice of a seeded or exhaustive input model, not a separate obligation.",
+    "Input cases count runner-supplied batch items; they are not a coverage percentage.",
+    "Authored reference and mutation controls qualify the harness only; they are not WhatsApp or library results."
+  ],
+  "planRows": [
+    {
+      "row": "MSG-011 Reactions, comments and message add-ons",
+      "status": "partial",
+      "covered": "Use-case secret derivation, add-on AES-GCM seal/open, AAD rule, label separation, replay and tamper rejection, semantic poll-vote and event-response opens.",
+      "open": "Original add-on caller and LID/PN fallback order, add-on persistence/aggregation, missing-parent recovery, reaction text semantics."
+    },
+    {
+      "row": "MSG-012 Quotes, mentions, forwards and context binding",
+      "status": "untested",
+      "open": "Quoted context sanitizers, mention/forward provenance and message-secret propagation."
+    },
+    {
+      "row": "MSG-009 Message edits and history/live convergence",
+      "status": "partial",
+      "covered": "Message Edit use-case secret and AES-GCM binding without AAD.",
+      "open": "Edit authorization, ordering, history/live convergence and edit windows."
+    },
+    {
+      "row": "MSG-010 Revoke, delete and unavailable-message state",
+      "status": "partial",
+      "covered": "Edit-attribute wire constants for sender and admin revoke.",
+      "open": "Revoke handlers, tombstones, retention and non-resurrection."
+    },
+    {
+      "row": "MSG-006 Outgoing ACK state machine",
+      "status": "partial",
+      "covered": "ACK level table and receipt-type to ACK mapping (source reading).",
+      "open": "ACK progression, reordering, duplicate and post-timeout ACKs; original parser execution."
+    },
+    {
+      "row": "MSG-007 Receipts, privacy and alternate identities",
+      "status": "partial",
+      "covered": "Receipt type vocabulary, unknown/inherited keys and the lid feature-incapable downgrade.",
+      "open": "Participant-list receipts, batching, privacy gating and alternate-identity lookup."
+    },
+    {
+      "row": "MSG-005 Inbound dispatch, dedup and unsupported messages",
+      "status": "partial",
+      "covered": "Plaintext unpadding before decode, including every final-byte value.",
+      "open": "Dispatch, dedup, unsupported-message representation and crash recovery."
+    },
+    {
+      "row": "MSG-001 Message construction and E2E serialization",
+      "status": "partial",
+      "covered": "Random padding range/form and round trip.",
+      "open": "Message generation, protobuf serialization of message types (protobuf lane), encryption and stanza preparation."
+    },
+    {
+      "row": "Polls (feature payloads)",
+      "status": "partial",
+      "covered": "Option hashing, selection encoding/resolution, unresolved hashes, duplicate names and a 4,368-sequence replacement tally model.",
+      "open": "Poll creation, add-option hashing, result snapshots, selectable-count limits and poll edits."
+    },
+    {
+      "row": "Ephemeral/disappearing/view-once",
+      "status": "partial",
+      "covered": "Allowed ephemeral duration domain, including tagged floats.",
+      "open": "Ephemeral setting generation (gated afterReadDuration), expiry, keep-in-chat and view-once unwrapping."
+    },
+    {
+      "row": "MSG-002/003/004/008 Fanout, retry receipts and send queues",
+      "status": "untested",
+      "open": "Device fanout, group fanout, retry receipt routing and send queue state require stateful callers outside these closures."
+    },
+    {
+      "row": "Buttons, lists and interactive messages",
+      "status": "untested",
+      "open": "Interactive/native-flow message parsing and response generation."
+    },
+    {
+      "row": "Message keys and per-device addressing",
+      "status": "untested",
+      "open": "Message key string form and new-ID derivation; their closures need unadmitted data modules."
+    }
+  ],
+  "backlog": [
+    {
+      "priority": "P0",
+      "item": "Execute the bound original operations in the admitted sandbox and record cells",
+      "blocker": "runtime lease; provider data admission for the selected revision"
+    },
+    {
+      "priority": "P0",
+      "item": "Execute the bound library operations against the canonical Baileys pin",
+      "blocker": "full-package dependency admission; runtime lease"
+    },
+    {
+      "priority": "P0",
+      "item": "Original add-on caller with LID/PN fallback order",
+      "blocker": "caller closure needs eight unadmitted data modules"
+    },
+    {
+      "priority": "P0",
+      "item": "Retry receipt construction and routing",
+      "blocker": "stateful key store and dynamic chunks"
+    },
+    {
+      "priority": "P1",
+      "item": "Receipt parser execution, including participant-list receipts",
+      "blocker": "parser closure needs one unadmitted data module"
+    },
+    {
+      "priority": "P1",
+      "item": "Semantic poll/event decode through the original decoder",
+      "blocker": "decoder reads two knobs with unknown domains"
+    },
+    {
+      "priority": "P1",
+      "item": "Message key string form and new-ID derivation",
+      "blocker": "closure needs unadmitted data modules"
+    },
+    {
+      "priority": "P1",
+      "item": "Ephemeral setting message generation across the after-read gate",
+      "blocker": "reviewed gate domain and caller closure"
+    },
+    {
+      "priority": "P2",
+      "item": "Interactive, buttons and list message parsing",
+      "blocker": "source discovery not started in this lane"
+    },
+    {
+      "priority": "P2",
+      "item": "Additional library adapters (whatsmeow, whatsapp-rust, zapo) for the bound operations",
+      "blocker": "compiler/runtime lease; several helpers are unexported"
+    }
+  ]
+}

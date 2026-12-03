@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.critical-wire-unicode.encode-high",
+  "version": 2,
+  "title": "Unicode raw string encode ordinal partition encode-high",
+  "file": "tests/critical-wire-unicode.test.ts",
+  "contractFile": "contracts/critical-wire-unicode.contract.ts",
+  "contractFactory": "criticalWireUnicodeEncodeHighSuite",
+  "contractSha256": "614613180284f4dc0563f26f0af1e708500f62954285e5d69991600f78cb3447",
+  "testIds": [
+    "wa.node-unicode/all-scalars-encode/ordinal-1048576-count-4096@2",
+    "wa.node-unicode/all-scalars-encode/ordinal-1052672-count-4096@2",
+    "wa.node-unicode/all-scalars-encode/ordinal-1056768-count-4096@2",
+    "wa.node-unicode/all-scalars-encode/ordinal-1060864-count-4096@2",
+    "wa.node-unicode/all-scalars-encode/ordinal-1064960-count-4096@2",
+    "wa.node-unicode/all-scalars-encode/ordinal-1069056-count-4096@2",
+    "wa.node-unicode/all-scalars-encode/ordinal-1073152-count-4096@2",
+    "wa.node-unicode/all-scalars-encode/ordinal-1077248-count-4096@2",
+    "wa.node-unicode/all-scalars-encode/ordinal-1081344-count-4096@2",
+    "wa.node-unicode/all-scalars-encode/ordinal-1085440-count-4096@2",
+    "wa.node-unicode/all-scalars-encode/ordinal-1089536-count-4096@2",
+    "wa.node-unicode/all-scalars-encode/ordinal-1093632-count-4096@2",
+    "wa.node-unicode/all-scalars-encode/ordinal-1097728-count-4096@2",
+    "wa.node-unicode/all-scalars-encode/ordinal-1101824-count-4096@2",
+    "wa.node-unicode/all-scalars-encode/ordinal-1105920-count-4096@2",
+    "wa.node-unicode/all-scalars-encode/ordinal-1110016-count-2048@2"
+  ],
+  "operations": ["wa.node-unicode.encode-scalars@1"],
+  "familyOperations": [
+    "wa.node-unicode.encode-scalars@1",
+    "wa.node-unicode.decode-packed@1",
+    "wa.node-unicode.generated@1"
+  ],
+  "family": {
+    "id": "wa.critical-wire-unicode",
+    "version": 2,
+    "executionPartitions": 5,
+    "interpretation": "Five bounded execution partitions of one fixed-prefix Unicode/raw-wire property; not five independently verified features.",
+    "validScalarDenominatorPerDirection": 1112064,
+    "wholeCodecCoverage": false
+  },
+  "partition": {
+    "id": "wa.critical-wire-unicode.encode-high",
+    "factory": "criticalWireUnicodeEncodeHighSuite",
+    "direction": "encode",
+    "ordinalStart": 1048576,
+    "ordinalEndExclusive": 1112064,
+    "scalarCount": 63488,
+    "rows": 16
+  },
+  "inputDomains": {
+    "validScalarValues": 1112064,
+    "excludedSurrogateCodePoints": 2048,
+    "maxScalarsPerBatch": 4096,
+    "enumeration": "ordinal ascending, codepoint=ordinal belowD800 elseordinal+800; includes noncharacters/unassigned/NUL",
+    "maxPackedBytes": 65536,
+    "subjectFrameBytes": 256000,
+    "maxExpandedBytes": 2097152,
+    "ordinalStart": 1048576,
+    "ordinalEndExclusive": 1112064,
+    "selectedScalarValues": 63488,
+    "generatedEncodeUnitBound": 1048575,
+    "generatedEncodeWorstCaseUtf8Bytes": 3145725,
+    "generatedDecodeRopeByteBound": 2097152,
+    "generatedDecodeWorstCaseUtf16ObservationBytes": 4194304,
+    "maxExpandedBytesMeaning": "The 2MiB bound describes generated decoder rope input or UTF16 unit representation, not a universal encoded-output bound.",
+    "generatedBoundsScope": "Raw uncompressed literal scenarios only. UTF16unit counts and rope-input bytes are separate from output/decompression bounds."
+  },
+  "oracle": "Independent RFC3629 UTF8 bits + literal WAP raw string/list/length framing, qualified by four published RFC3629\u00a77 examples. Every finite scalar uses exact packed byte equality, not a roundtrip or hash-only comparison.",
+  "oracleProvenance": {
+    "utf8": "https://www.rfc-editor.org/rfc/rfc3629.html#section-3",
+    "knownAnswers": "https://www.rfc-editor.org/rfc/rfc3629.html#section-7",
+    "utf16": "https://www.rfc-editor.org/rfc/rfc2781.html#section-2.1",
+    "publishedUtf8Examples": 4,
+    "byteEquality": "Every valid-scalar packed byte is compared directly in authored TS. Hashes are compact receipt evidence, not the scalar equality oracle.",
+    "largeLengthEvidence": "Size, prefix, suffix and full-output SHA256; not full-byte retention/comparison for generated large strings."
+  },
+  "gaps": [
+    "All sequences of multiple scalars are unbounded; only fixed U2603 prefix plus each single scalar is exhaustive.",
+    "Dictionary/nibble/JID dispatch, standalone BOM policy and caller/server semantics remain separate.",
+    "Malformed UTF16/UTF8 policy is separate characterization, outside valid-scalar numerator.",
+    "Zero-length decoder input is outside current native batch adapter admission; nonempty proper prefixes and same-batch recovery are separately bounded.",
+    "Large length boundary checks use exact size/prefix/suffix + qualifiedSHA256 of full actual output, not universal proof.",
+    "Raw gate/bootstrap/caller/current-revision domains stay unknown even if the finite scalar domain passes.",
+    "This public package includes no vendor source, provider/bootstrap implementation, account data or private execution receipts. Actual source/revision/runtime/context qualification is separate.",
+    "Unknown source/provider/bootstrap/gate domains and unavailable native operations remain explicit gaps or infrastructure errors; no replacement implementation supplies a passing answer.",
+    "Malformed UTF16/UTF8 behavior is separate policy characterization. Native input/output representation mappings must be declared; never normalize observations to the expected answer.",
+    "Only a fixed U2603 prefix followed by each single scalar is finite-exhaustive. String positions, arbitrary sequences, dispatch/callers and server acceptance remain outside that property.",
+    "Compression/decompression expansion and every native allocation/resource path remain unqualified by these raw literal scenarios."
+  ],
+  "coverage": {
+    "authoredFiniteEnumeration": true,
+    "scalarDomainDenominator": 1112064,
+    "selectedInputCount": 63488,
+    "observedMatchingInputs": null,
+    "statement": null,
+    "branch": null,
+    "formalProofs": 0,
+    "executionEvidenceIncluded": false
+  },
+  "executionBoundaries": {
+    "implementation": "Ordinary shared TS assertions/setup/generators; observation-only native adapters receive no expected outcomes.",
+    "availability": "Authored portable source, public CLI selection and metadata only. Actual pinned library/original executions, automatic scheduling, UI and release availability are separate.",
+    "resources": "Effective scalar batch4096, packed input65536B, portable base64<=100000characters and Subject frame256000B. Select one explicit partition per retained receipt.",
+    "missingCapability": "Unsupported operation is binding-unavailable and nonzero CLI exit; missing loader/provider/runtime or unknown fault is execution-error, never a passing rejection."
+  },
+  "migration": {
+    "priorFamilyId": "wa.critical-wire-unicode",
+    "priorVersion": 1,
+    "history": "Historical V1 draft source and failed infrastructure receipts remain unchanged outside this package. Public V2 explicitly partitions the same finite domain and bounds packed-byte/evidence sizes; no V1 result is relabeled as vendor behavior."
+  },
+  "documentation": "docs/critical-wire-unicode.md"
+}

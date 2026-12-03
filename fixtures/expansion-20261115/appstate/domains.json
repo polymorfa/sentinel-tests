@@ -1,0 +1,109 @@
+{
+  "generator": "xorshift32@1",
+  "keySeeds": {
+    "start": 1,
+    "end": 32,
+    "length": 32
+  },
+  "keyIdDevices": [
+    0,
+    1,
+    255,
+    256,
+    65535
+  ],
+  "keyIdEpochs": [
+    0,
+    1,
+    65535,
+    65536,
+    4294967295
+  ],
+  "shortKeyIdLengths": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "indexLengths": [
+    0,
+    1,
+    31,
+    32,
+    33,
+    63,
+    64,
+    65,
+    127,
+    128,
+    255,
+    256
+  ],
+  "macKeyIdLengths": [
+    0,
+    1,
+    31,
+    32,
+    254,
+    255,
+    256
+  ],
+  "ciphertextLengths": [
+    0,
+    1,
+    31,
+    32,
+    64
+  ],
+  "operations": [
+    "set",
+    "remove"
+  ],
+  "collections": [
+    "critical_block",
+    "critical_unblock_low",
+    "regular",
+    "regular_low",
+    "regular_high"
+  ],
+  "snapshotVersions": [
+    0,
+    1,
+    255,
+    256,
+    65535,
+    65536,
+    2147483647,
+    4294967295
+  ],
+  "patchVersions": [
+    0,
+    1,
+    256,
+    4294967295
+  ],
+  "patchValueCounts": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "lthashAlphabet": [
+    "add A",
+    "remove A",
+    "add B",
+    "remove B"
+  ],
+  "lthashWordLength": 3,
+  "lthashCardinality": 64,
+  "authenticatorBitFlips": 256,
+  "keyModes": [
+    "present",
+    "missing",
+    "wrong"
+  ],
+  "gateAssignments": "unknown-blocked",
+  "serverAssignmentObserved": false
+}

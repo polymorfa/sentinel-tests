@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.groups.authority-v1",
+  "version": 1,
+  "file": "tests/expansion-20261115-groups.test.ts",
+  "contractFile": "contracts/expansion-20261115/groups/groups.contract.ts",
+  "contractSha256": "d853d539da55e8399105cb4cedb59c0ba1a3b1a6b03740020ca08c35809e8cdc",
+  "operations": ["wa.groups.local-authority@1"],
+  "testIds": [
+    "wa.groups.authority/DEFAULT-absent@1",
+    "wa.groups.authority/DEFAULT-member@1",
+    "wa.groups.authority/DEFAULT-admin@1",
+    "wa.groups.authority/DEFAULT-superadmin@1",
+    "wa.groups.authority/COMMUNITY-absent@1",
+    "wa.groups.authority/COMMUNITY-member@1",
+    "wa.groups.authority/COMMUNITY-admin@1",
+    "wa.groups.authority/COMMUNITY-superadmin@1",
+    "wa.groups.authority/LINKED_SUBGROUP-absent@1",
+    "wa.groups.authority/LINKED_SUBGROUP-member@1",
+    "wa.groups.authority/LINKED_SUBGROUP-admin@1",
+    "wa.groups.authority/LINKED_SUBGROUP-superadmin@1",
+    "wa.groups.authority/LINKED_ANNOUNCEMENT_GROUP-absent@1",
+    "wa.groups.authority/LINKED_ANNOUNCEMENT_GROUP-member@1",
+    "wa.groups.authority/LINKED_ANNOUNCEMENT_GROUP-admin@1",
+    "wa.groups.authority/LINKED_ANNOUNCEMENT_GROUP-superadmin@1",
+    "wa.groups.authority/LINKED_GENERAL_GROUP-absent@1",
+    "wa.groups.authority/LINKED_GENERAL_GROUP-member@1",
+    "wa.groups.authority/LINKED_GENERAL_GROUP-admin@1",
+    "wa.groups.authority/LINKED_GENERAL_GROUP-superadmin@1"
+  ],
+  "qualification": "authored-contract-pending-original-and-library-execution",
+  "sourceRevision": "whatsapp-1054085650",
+  "gateInventory": {
+    "analyzerVersion": 5,
+    "status": "work-budget-and-provider-blocked",
+    "complete": false,
+    "originalDomains": "unknown",
+    "runtimeTrace": "not-executed"
+  },
+  "uniqueAuthoredCases": 20,
+  "invocations": 320,
+  "contextRepetitions": 0
+}

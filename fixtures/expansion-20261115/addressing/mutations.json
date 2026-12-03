@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "kind": "addressing-mutation-controls",
+  "qualification": "authored-control-binding-mutations-not-library-or-whatsapp-observations",
+  "mutations": [
+    {
+      "id": "pn-lid-digit-equivalence",
+      "description": "Treat equal user digits as the same account regardless of PN/LID/hosted addressing mode",
+      "mustFail": [
+        "wa.identity/same-account-pn-lid-digits-not-equivalent@1",
+        "wa.identity/same-account-cross-family-false@1",
+        "wa.identity/generated-same-account-relation-product@1"
+      ]
+    },
+    {
+      "id": "keep-cus-server",
+      "description": "Do not canonicalize the legacy c.us alias to the s.whatsapp.net wire server",
+      "mustFail": ["wa.identity/source-characterization-parse-cus-alias@1"]
+    },
+    {
+      "id": "keep-zero-device",
+      "description": "Keep an explicit zero device instead of eliding it",
+      "mustFail": [
+        "wa.identity/source-characterization-parse-zero-device-elided@1",
+        "wa.identity/encode-basic@1"
+      ]
+    },
+    {
+      "id": "lenient-validation",
+      "description": "Split any user@server string instead of applying the source grammar",
+      "mustFail": [
+        "wa.identity/source-characterization-reject-invalid@1",
+        "wa.identity/generated-fuzz-parse-seed-1@1"
+      ]
+    },
+    {
+      "id": "hosted-not-normalized",
+      "description": "Keep hosted servers when normalizing to a user identity",
+      "mustFail": ["wa.identity/source-characterization-normalize-hosted-to-base-domain@1"]
+    },
+    {
+      "id": "cache-off",
+      "description": "Construct a new Wid for every create call",
+      "mustFail": [
+        "wa.identity/intern-alias-shares-object@1",
+        "wa.identity/intern-clear-replaces-object@1"
+      ]
+    },
+    {
+      "id": "mask-always",
+      "description": "Ignore the synthetic gate assignment and always mask log identities",
+      "mustFail": ["wa.identity/source-characterization-log-string-assignment-000@1"]
+    },
+    {
+      "id": "redact-all-domains",
+      "description": "Redact every user@domain token, including domains the source leaves unredacted",
+      "mustFail": ["wa.identity/source-characterization-redaction-gaps@1"]
+    },
+    {
+      "id": "presence-accepts-pn",
+      "description": "Accept phone-number presence sources as if they were LID users",
+      "mustFail": ["wa.presence/source-characterization-presence-requires-lid-user@1"]
+    },
+    {
+      "id": "chatstate-media-any",
+      "description": "Accept any composing media value as plain typing",
+      "mustFail": ["wa.presence/chatstate-rejects@1"]
+    },
+    {
+      "id": "presence-order-swapped",
+      "description": "Classify enum last-seen values as UserUnavailable",
+      "mustFail": ["wa.presence/presence-user-unavailable@1"]
+    },
+    {
+      "id": "outgoing-keeps-zero-device",
+      "description": "Keep :0 in outgoing chatstate recipients",
+      "mustFail": ["wa.presence/source-characterization-chatstate-build-recipient-conversion@1"]
+    },
+    {
+      "id": "msgkey-direction-participant",
+      "description": "Treat out/in direction markers as participants",
+      "mustFail": ["wa.identity/msg-key-parse@1", "wa.identity/generated-msg-key-product@1"]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "id": "wa.mex-x.retry-backoff",
+  "version": 1,
+  "title": "MEX service retry and backoff state machine",
+  "file": "tests/expansion-20261115-mex.test.ts",
+  "contractFile": "contracts/expansion-20261115/mex/retry-backoff.contract.ts",
+  "contractSha256": "99bff0cd01e77bb6d95c27f797ffb3de444b6d48da671f70a2de684cb87d76ea",
+  "operations": ["wa.mex.retry-backoff@1"],
+  "testIds": [
+    "wa.mex-x.retry-backoff/first-success@1",
+    "wa.mex-x.retry-backoff/first-success-null-value@1",
+    "wa.mex-x.retry-backoff/429-then-success@1",
+    "wa.mex-x.retry-backoff/500-then-success@1",
+    "wa.mex-x.retry-backoff/mex-subclass-429-then-success@1",
+    "wa.mex-x.retry-backoff/three-retries-then-success@1",
+    "wa.mex-x.retry-backoff/four-retryable-exhausted@1",
+    "wa.mex-x.retry-backoff/non-retryable-404@1",
+    "wa.mex-x.retry-backoff/non-retryable-503@1",
+    "wa.mex-x.retry-backoff/retryable-then-non-retryable@1",
+    "wa.mex-x.retry-backoff/other-error-not-retried@1",
+    "wa.mex-x.retry-backoff/retryable-then-other-error@1",
+    "wa.mex-x.retry-backoff/custom-codes-404@1",
+    "wa.mex-x.retry-backoff/custom-codes-excludes-default@1",
+    "wa.mex-x.retry-backoff/custom-codes-empty@1",
+    "wa.mex-x.retry-backoff/mex-subclass-non-retryable@1"
+  ],
+  "properties": [
+    "ServerStatusCodeError and its MexServerStatusCodeError subclass retry only for codes in the retryable set (default 429 and 500).",
+    "At most three retries occur (four attempts); the last retryable error is rethrown unchanged.",
+    "Any other error class is rethrown on its first occurrence without retry.",
+    "Retry gaps follow 1000, 2000 and 4000 ms with zero jitter, measured as lower bounds."
+  ],
+  "gaps": [
+    "Signal/abort propagation is not modeled: runWithBackoff creates an internal AbortController that callers cannot reach.",
+    "Upper timing bounds, timer clamping and background throttling are not asserted.",
+    "Only the newsletter RPC wrapper is modeled; other MEX callers do not retry at this layer."
+  ],
+  "inputDomains": {
+    "cases": 16,
+    "maxAttempts": 4,
+    "codeSets": ["default", "[404]", "[]"],
+    "statusClasses": ["ServerStatusCodeError", "MexServerStatusCodeError"]
+  },
+  "oracle": "Independent finite state-machine model of WAWebNewsletterRpcUtils.runWithBackoff over WAExponentialBackoff/WABackoff/WAExponentialBackoffIterator (minTimeout 1000, factor 2, retries 3, jitter 0) at 1054085650. Timing assertions are lower bounds on real timers, not precise schedules.",
+  "waBoundary": "new-operation",
+  "caseAccounting": {
+    "tests": 16,
+    "groups": [
+      {
+        "prefix": "",
+        "class": "authored",
+        "tests": 16,
+        "note": "state-machine cases"
+      }
+    ],
+    "authored": 16,
+    "generated": 0,
+    "fieldRepetitions": 0,
+    "contextRepetitions": "separate per executed target; see coverage backlog"
+  },
+  "sourceIdentities": {
+    "characterizedRevisions": ["1054085650"],
+    "staticInventory": {
+      "revision": "1054085650",
+      "sourceForm": "cellar-pretty; raw SHA-256 recorded separately",
+      "roots": ["WAWebNewsletterRpcUtils", "WAExponentialBackoff", "WABackoff", "WARetryPromise"],
+      "rootRawSha256": {
+        "WAWebNewsletterRpcUtils": "1e2ae3dc80d9dc796cf4a0ddccc8edc1dd2712c7037953d6c79f7b5d082fa875",
+        "WAExponentialBackoff": "e9a5084d8ebfe6648cb75afcd307aabbab4f51cef8ab5d66b9b7128571763416",
+        "WABackoff": "039c3cfddf4a682a35d04aaec3f479787b470811f2c6866def3d5891d76b1461",
+        "WARetryPromise": "d6be59baf4aa58db80b3855afecdc9dfdf134879ccc69c6fba861dbf99e572da"
+      },
+      "closureModules": 24,
+      "missingModules": ["cr:6640"],
+      "gateKeys": [],
+      "unresolvedCodes": {
+        "missing-module": 1
+      },
+      "complete": false,
+      "totalAssignments": null,
+      "analyzer": {
+        "version": 5,
+        "sourceSha256": "227dc637e157fb8708c4f58e3c7fd821d78fdff3fc3ad7ec48ff6b5818e54f82"
+      }
+    }
+  },
+  "referenceExecutionClass": "new-operation-context-not-yet-prepared",
+  "libraries": {
+    "baileys": {
+      "commit": "81345beb67ca3fb0eb79a2c20cd4ac24da517929",
+      "status": "binding-unavailable"
+    },
+    "zapo": {
+      "commit": "bceb268c846763a2cd0b494da830a54aacdc3818",
+      "status": "binding-unavailable"
+    },
+    "hypermeow": {
+      "commit": "7852ff1c171870a1fe43ce366799a00385572fd9",
+      "status": "binding-unavailable"
+    },
+    "whatsmeow": {
+      "commit": "2fc844fe169316190810ddc7983ce1ce53b99ab5",
+      "status": "binding-unavailable"
+    }
+  },
+  "qualification": {
+    "serverAcceptance": false,
+    "wholeClientOrLibraryCompliance": false,
+    "gateDomainClosed": false,
+    "formalProof": false,
+    "controlSubject": "authored-fixture reference model and 20 named mutations"
+  }
+}
