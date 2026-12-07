@@ -763,8 +763,14 @@
       "version": 1,
       "cases": 39,
       "contract": "contracts/critical-graphql/mex-fatal-error.contract.ts"
+    },
+    {
+      "id": "wa.pqxdh",
+      "version": 2,
+      "cases": 65,
+      "contract": "contracts/pqxdh.contract.ts"
     }
   ],
-  "suiteCount": 127,
-  "caseSelections": 6303
+  "suiteCount": 128,
+  "caseSelections": 6368
 }

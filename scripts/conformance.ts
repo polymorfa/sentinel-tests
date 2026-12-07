@@ -53,6 +53,7 @@ import {
   criticalWireUnicodeEdgesSuite,
 } from '../contracts/critical-wire-unicode.contract.ts';
 import { offlineProtocolSuite } from '../contracts/offline-protocol.contract.ts';
+import { pqxdhSuite } from '../contracts/pqxdh.contract.ts';
 const api = { bytes, contractTest };
 type CatalogEntry =
   | { suite: ContractSuite; path: string }
@@ -230,6 +231,7 @@ const catalog: CatalogEntry[] = [
     suite: criticalGraphQLSuite(api),
     path: 'contracts/critical-graphql/mex-fatal-error.contract.ts',
   },
+  { suite: pqxdhSuite(), path: 'contracts/pqxdh.contract.ts' },
 ];
 export function publicContractInventory() {
   const suites = catalog.map((entry) => {

@@ -2,12 +2,14 @@
 
 TypeScript tests for WhatsApp behavior and the libraries that implement it. They use the `node:test` API under Bun, ordinary assertions, setup/teardown and mocks. Reusable inputs and historical observation metadata live in JSON files under `fixtures/` and `metadata/`.
 
-The [shared contract catalog](metadata/contract-catalog.json) lists 127 selectable suites and 6,303 authored case selections. Cases can repeat a scenario under different contexts. To inspect the catalog without loading an adapter, run:
+The [shared contract catalog](metadata/contract-catalog.json) lists 128 selectable suites and 6,368 authored case selections. Cases can repeat a scenario under different contexts. To inspect the catalog without loading an adapter, run:
 
 ```sh
 bun scripts/conformance.ts --list
 bun scripts/conformance.ts --catalog
 ```
+
+The [PQXDH suite](docs/pqxdh.md) covers synthetic key derivation, Signal framing, Kyber prekey lifecycle and configuration cases.
 
 [Running a shared contract](docs/shared-contract-cli.md) explains how to supply an implementation and collect its results. The historical corpus also contains eight versioned fixtures and 45 suite metadata records (43 WhatsApp and two library suites).
 
